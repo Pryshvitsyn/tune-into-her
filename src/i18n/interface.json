@@ -29,7 +29,8 @@
     "feedbackNotTried": "Didn't try it",
     "history": "Previous days",
     "historyTitle": "Previous guidance",
-    "historyEmpty": "No previous guidance yet."
+    "historyEmpty": "No previous guidance yet.",
+    "periodPrivacy": "Keep her period private. Don’t discuss it with friends, even as a joke or a hint."
   },
   "ru": {
     "advice": "Советы",
@@ -61,7 +62,8 @@
     "feedbackNotTried": "Не пробовал",
     "history": "Предыдущие дни",
     "historyTitle": "Предыдущие рекомендации",
-    "historyEmpty": "Предыдущих рекомендаций пока нет."
+    "historyEmpty": "Предыдущих рекомендаций пока нет.",
+    "periodPrivacy": "Не обсуждай её месячные с друзьями — даже в шутку или намёком. Это её личное дело."
   },
   "uk": {
     "advice": "Поради",
@@ -93,7 +95,8 @@
     "feedbackNotTried": "Не пробував",
     "history": "Попередні дні",
     "historyTitle": "Попередні рекомендації",
-    "historyEmpty": "Попередніх рекомендацій поки немає."
+    "historyEmpty": "Попередніх рекомендацій поки немає.",
+    "periodPrivacy": "Не обговорюй її місячні з друзями — навіть жартома чи натяками. Це її особиста справа."
   },
   "it": {
     "advice": "Consigli",
@@ -125,7 +128,8 @@
     "feedbackNotTried": "Non l'ho provato",
     "history": "Giorni precedenti",
     "historyTitle": "Consigli precedenti",
-    "historyEmpty": "Non ci sono ancora consigli precedenti."
+    "historyEmpty": "Non ci sono ancora consigli precedenti.",
+    "periodPrivacy": "Le sue mestruazioni sono una cosa privata. Non parlarne con gli amici, nemmeno per scherzo o con allusioni."
   },
   "fr": {
     "advice": "Conseils",
@@ -157,7 +161,8 @@
     "feedbackNotTried": "Je ne l’ai pas essayé",
     "history": "Jours précédents",
     "historyTitle": "Conseils précédents",
-    "historyEmpty": "Il n’y a pas encore de conseils précédents."
+    "historyEmpty": "Il n’y a pas encore de conseils précédents.",
+    "periodPrivacy": "Ses règles relèvent de sa vie privée. N’en parle pas avec tes amis, même sur le ton de la plaisanterie ou par allusion."
   },
   "es": {
     "advice": "Consejos",
@@ -189,7 +194,8 @@
     "feedbackNotTried": "No la probé",
     "history": "Días anteriores",
     "historyTitle": "Recomendaciones anteriores",
-    "historyEmpty": "Aún no hay recomendaciones anteriores."
+    "historyEmpty": "Aún no hay recomendaciones anteriores.",
+    "periodPrivacy": "Su menstruación es algo privado. No la comentes con tus amistades, ni en broma ni con indirectas."
   },
   "de": {
     "advice": "Tipps",
@@ -221,7 +227,8 @@
     "feedbackNotTried": "Nicht ausprobiert",
     "history": "Frühere Tage",
     "historyTitle": "Frühere Hinweise",
-    "historyEmpty": "Noch keine früheren Hinweise vorhanden."
+    "historyEmpty": "Noch keine früheren Hinweise vorhanden.",
+    "periodPrivacy": "Ihre Periode ist ihre Privatsache. Sprich im Freundeskreis nicht darüber, auch nicht im Scherz oder durch Andeutungen."
   },
   "hi": {
     "advice": "सुझाव",
@@ -253,7 +260,8 @@
     "feedbackNotTried": "आजमाया नहीं",
     "history": "पिछले दिन",
     "historyTitle": "पिछले सुझाव",
-    "historyEmpty": "अभी तक कोई पिछला सुझाव नहीं है।"
+    "historyEmpty": "अभी तक कोई पिछला सुझाव नहीं है।",
+    "periodPrivacy": "उसके पीरियड्स उसकी निजी बात हैं। दोस्तों से इनका ज़िक्र मत करो, मज़ाक या इशारों में भी नहीं।"
   },
   "zh-Hans": {
     "advice": "建议",
@@ -285,7 +293,8 @@
     "feedbackNotTried": "没有尝试",
     "history": "此前几天",
     "historyTitle": "此前建议",
-    "historyEmpty": "还没有此前建议。"
+    "historyEmpty": "还没有此前建议。",
+    "periodPrivacy": "她的月经是她的隐私。不要跟朋友谈论，也不要拿这件事开玩笑或暗示别人。"
   },
   "ms": {
     "advice": "Nasihat",
@@ -317,7 +326,8 @@
     "feedbackNotTried": "Belum cuba",
     "history": "Hari sebelumnya",
     "historyTitle": "Cadangan sebelumnya",
-    "historyEmpty": "Belum ada cadangan sebelumnya."
+    "historyEmpty": "Belum ada cadangan sebelumnya.",
+    "periodPrivacy": "Haidnya ialah hal peribadi. Jangan bincangkannya dengan kawan-kawan, walaupun sekadar bergurau atau memberi bayangan."
   },
   "mbf": {
     "advice": "Nasihat",
@@ -349,6 +359,7 @@
     "feedbackNotTried": "Belum cuba",
     "history": "Hari dulu",
     "historyTitle": "Nasihat dulu",
-    "historyEmpty": "Belum ada nasihat dulu."
+    "historyEmpty": "Belum ada nasihat dulu.",
+    "periodPrivacy": "Dia punya haid hal peribadi. Jangan cerita sama kawan-kawan, bergurau atau kasi hint pun jangan."
   }
 }

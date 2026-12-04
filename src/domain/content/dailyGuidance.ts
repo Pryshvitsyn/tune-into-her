@@ -9,11 +9,13 @@ export function dailyReminders(date: DateOnly, language: SupportedLanguage) {
     { id: "listen", text: c.listen },
     { id: "wellbeing", text: c.wellbeing },
     { id: "ask", text: c.ask },
+    { id: "periodPrivacy", text: c.periodPrivacy },
   ];
   const thanks = {
     id: "gratitude",
     text: day % 2 === 0 ? c.gratitude : c.thanks,
   };
-  const lines = [attention[day % 3]!, attention[(day + 1) % 3]!, thanks];
+  const index = ((day % attention.length) + attention.length) % attention.length;
+  const lines = [attention[index]!, attention[(index + 1) % attention.length]!, thanks];
   return lines.slice(day % 3).concat(lines.slice(0, day % 3));
 }
