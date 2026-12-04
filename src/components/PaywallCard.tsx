@@ -6,22 +6,24 @@ import { ActivityIndicator, Alert, Platform, Pressable, StyleSheet, View } from 
 import type { SupportedLanguage } from '../config/constants';
 import { useApp } from '../context/AppContext';
 import { type StoreOffer } from '../services/purchases';
-import { spacing, type Palette } from '../theme';
+import { radius, spacing, type Palette } from '../theme';
 import { typographyForLanguage } from '../theme/typography';
 import { useTheme } from '../theme/useTheme';
 
 import { AppText as Text } from './AppText';
 import { Button } from './Button';
 
-export function PaywallCard(props: { onUnlocked?(): void }) {
+interface PaywallCardProps { fromSettings?: boolean; onUnlocked?(): void }
+
+export function PaywallCard(props: PaywallCardProps) {
   const { dataScope } = useApp();
   return <ScopedPaywallCard key={dataScope} {...props} />;
 }
 
-function ScopedPaywallCard({ onUnlocked }: { onUnlocked?(): void }) {
+function ScopedPaywallCard({ fromSettings = false, onUnlocked }: PaywallCardProps) {
   const { colors } = useTheme();
   const { t } = useTranslation();
-  const { entitlement, appTrial, startAppTrial, refreshEntitlement, preferences, purchases } = useApp();
+  const { entitlement, appTrial, startAppTrial, refreshEntitlement, preferences, purchases, qaActive } = useApp();
   const styles = makeStyles(colors, preferences.language);
   const [offers, setOffers] = useState<StoreOffer[]>([]);
   const [selected, setSelected] = useState<'monthly' | 'annual'>('annual');
@@ -33,6 +35,10 @@ function ScopedPaywallCard({ onUnlocked }: { onUnlocked?(): void }) {
   const offerRequest = useRef(0);
   const proceed = () => onUnlocked ? onUnlocked() : router.replace('/today');
   const date = (value: string) => new Date(value).toLocaleString(preferences.language === 'mbf' ? 'ms' : preferences.language);
+  const expired = !entitlement.isActive && appTrial.status === 'expired';
+  const invitation = !entitlement.isActive && !appTrial.isActive && !expired && !appTrial.startedAt;
+  const changeable = entitlement.isActive && entitlement.source === 'google' && Platform.OS === 'android';
+  const showStore = changeable || (!entitlement.isActive && (fromSettings || appTrial.isActive || expired));
   const source = entitlement.source === 'web' ? 'RevenueCat' : entitlement.source === 'apple' ? 'Apple' : entitlement.source === 'google' ? 'Google Play' : t('common.notSet');
 
   const loadOffers = useCallback(async () => {
@@ -53,9 +59,11 @@ function ScopedPaywallCard({ onUnlocked }: { onUnlocked?(): void }) {
   }, [purchases]);
   useEffect(() => {
     mounted.current = true;
-    void Promise.resolve().then(loadOffers);
-    return () => { mounted.current = false; };
-  }, [loadOffers]);
+    offerRequest.current++;
+    let current = true;
+    if (showStore) void Promise.resolve().then(() => { if (current) return loadOffers(); });
+    return () => { current = false; mounted.current = false; };
+  }, [loadOffers, showStore]);
 
   // A ref closes the gap before React re-renders a disabled button.
   const act = async (action: () => Promise<void>) => {
@@ -92,16 +100,17 @@ function ScopedPaywallCard({ onUnlocked }: { onUnlocked?(): void }) {
     if (state.isActive) proceed();
     else Alert.alert(t('billing.trialUnavailable'));
   };
-  const changeable = entitlement.isActive && entitlement.source === 'google' && Platform.OS === 'android';
-  const planChoices = offers.map(offer => <Pressable key={offer.plan} accessibilityRole="radio" accessibilityState={{ checked: selected === offer.plan, disabled: working }} disabled={working} onPress={() => setSelected(offer.plan)} style={[styles.plan, selected === offer.plan && { borderColor: colors.primary }]}>
-    <View style={styles.planIdentity}>
+  const planChoices = offers.map(offer => (
+    <Pressable key={offer.plan} testID={`billing-plan-${offer.plan}`} accessibilityRole="radio"
+      accessibilityState={{ checked: selected === offer.plan, disabled: working }} disabled={working}
+      onPress={() => setSelected(offer.plan)} style={[styles.plan, selected === offer.plan && styles.selectedPlan]}>
       <View style={styles.radio} accessible={false}>
         {selected === offer.plan ? <View style={styles.radioDot} /> : null}
       </View>
       <Text style={styles.planLabel}>{t(`billing.${offer.plan}`)}</Text>
-    </View>
-    <Text style={[styles.price, styles.planPrice]}>{offer.localizedPrice} / {t(`billing.${offer.plan}`)}</Text>
-  </Pressable>);
+      <Text style={styles.price}>{offer.localizedPrice} / {t(`billing.${offer.plan}`)}</Text>
+    </Pressable>
+  ));
   const changePlan = async () => {
     const offer = offers.find(item => item.plan === selected);
     if (!offer) return;
@@ -112,20 +121,23 @@ function ScopedPaywallCard({ onUnlocked }: { onUnlocked?(): void }) {
     if (result === 'pending') Alert.alert(t('billing.pending'));
     else if (result !== 'cancelled') Alert.alert(t('billing.changeTerms'));
   };
-  const retry = async () => { await Promise.all([loadOffers(), refreshEntitlement()]); };
+  const retry = async () => {
+    await Promise.all([refreshEntitlement(), showStore ? loadOffers() : undefined]);
+  };
+  const trialUnavailable = !entitlement.isActive && appTrial.status === 'unavailable';
+  const retryButton = <Button testID="billing-retry" label={t('common.retry')} disabled={working} variant="secondary" onPress={() => void act(retry)} />;
   const offeringStatus = <>
     {loading && <ActivityIndicator color={colors.primary} accessibilityLabel={t('paywall.loading')} />}
-    {error && <>
-      <Text style={styles.meta}>{t('paywall.unavailable')}</Text>
-    </>}
-    {(error || (!entitlement.isActive && appTrial.status === 'unavailable')) && <Button testID="billing-retry" label={t('common.retry')} disabled={working} variant="secondary" onPress={() => void act(retry)} />}
+    {error && <Text style={styles.meta}>{t('paywall.unavailable')}</Text>}
+    {(error || trialUnavailable) && retryButton}
   </>;
   const status = entitlement.status === 'active_ending' ? 'activeEnding' : entitlement.status === 'billing_issue' ? 'billingIssue' : entitlement.status === 'active_trial' ? 'activeTrial' : 'activePaid';
 
   return <View style={styles.card}>
-    {entitlement.isMock && <Text style={styles.mock}>{t('paywall.mock')}</Text>}
-    <Text style={styles.title}>{t('paywall.title')}</Text>
-    <Text style={styles.body}>{t('paywall.body')}</Text>
+    {entitlement.isMock && !qaActive && <Text style={styles.mock}>{t('paywall.mock')}</Text>}
+    <Text testID="billing-heading" accessibilityRole="header" style={styles.title}>
+      {t(invitation ? 'billing.inviteTitle' : expired ? 'billing.expiredTitle' : 'subscription.title')}
+    </Text>
     {entitlement.isActive ? <>
       <Text style={styles.price}>{t(`subscription.${status}`, { date: entitlement.expirationDate ? date(entitlement.expirationDate) : '' })}</Text>
       {entitlement.expirationDate && <Text style={styles.meta}>{t('billing.paidUntil', { date: date(entitlement.expirationDate) })}</Text>}
@@ -141,27 +153,33 @@ function ScopedPaywallCard({ onUnlocked }: { onUnlocked?(): void }) {
       </>}
       <Button disabled={working} label={t('common.continue')} variant="secondary" onPress={proceed} />
     </> : <>
-      <Text style={styles.body}>{t('billing.trialPolicy')}</Text>
-      {appTrial.isActive && appTrial.expiresAt ? <>
-        <Text style={styles.price}>{t('billing.trialActive', { date: date(appTrial.expiresAt) })}</Text>
-        {appTrial.verification === 'cached' && <Text style={styles.meta}>{t('billing.cached')}</Text>}
-        <Button disabled={working} label={t('common.continue')} onPress={proceed} />
-      </> : appTrial.status === 'expired' ? <Text style={styles.body}>{t('billing.trialExpired')}</Text> : <>
-        {appTrial.status === 'unavailable' && <>
-          <Text style={styles.meta}>{t('billing.trialUnavailable')}</Text>
-        </>}
+      {invitation && <>
+        <Text style={styles.body}>{t('billing.inviteBody')}</Text>
+        <Text style={styles.note}>{t('billing.inviteTerms')}</Text>
         <Button testID="billing-start-trial" disabled={working || !preferences.onboardingComplete} label={t('billing.start')} onPress={() => void act(begin)} />
       </>}
-      {offeringStatus}
-      {planChoices}
-      {offers.length > 0 && <>
-        <Text style={styles.meta}>{t('billing.chargeNow')}</Text>
-        <Text style={styles.meta}>{t('billing.renewal', { source: Platform.OS === 'ios' ? 'Apple' : 'Google Play' })}</Text>
-        <Button label={t('paywall.continue')} disabled={working || !offers.some(offer => offer.plan === selected)} onPress={() => void act(buy)} />
+      {expired && <Text testID="billing-expired" style={styles.body}>{t('billing.trialExpired')}</Text>}
+      {appTrial.isActive && appTrial.expiresAt && <>
+        <Text style={styles.price}>{t('billing.trialActive', { date: date(appTrial.expiresAt) })}</Text>
+        {appTrial.verification === 'cached' && <Text style={styles.meta}>{t('billing.cached')}</Text>}
+        <Button disabled={working} label={t('common.continue')} variant="secondary" onPress={proceed} />
+      </>}
+      {trialUnavailable && <>
+        <Text style={styles.meta}>{t('billing.trialUnavailable')}</Text>
+        {!showStore && retryButton}
+      </>}
+      {showStore && <>
+        {offeringStatus}
+        {planChoices}
+        {offers.length > 0 && <>
+          <Text style={styles.meta}>{t('billing.chargeNow')}</Text>
+          <Text style={styles.meta}>{t('billing.renewal', { source: Platform.OS === 'ios' ? 'Apple' : 'Google Play' })}</Text>
+          <Button testID="billing-subscribe" label={t('billing.subscribe')} disabled={working || !offers.some(offer => offer.plan === selected)} onPress={() => void act(buy)} />
+        </>}
       </>}
     </>}
     <Button testID="billing-restore" disabled={working} label={t('paywall.restore')} variant="ghost" onPress={() => void act(restore)} />
-    <Text style={styles.meta}>{t('billing.restoreWeb')}</Text>
+    {(fromSettings || !invitation) && <Text style={styles.meta}>{t('billing.restoreWeb')}</Text>}
     <View style={styles.links}>
       <Pressable accessibilityRole="link" style={styles.legalHit} onPress={() => router.push('/terms')}><Text style={styles.link}>{t('paywall.terms')}</Text></Pressable>
       <Pressable accessibilityRole="link" style={styles.legalHit} onPress={() => router.push('/privacy')}><Text style={styles.link}>{t('paywall.privacy')}</Text></Pressable>
@@ -171,19 +189,19 @@ function ScopedPaywallCard({ onUnlocked }: { onUnlocked?(): void }) {
 const makeStyles = (colors: Palette, language: SupportedLanguage) => {
   const typography = typographyForLanguage(language);
   return StyleSheet.create({
-    card: { alignSelf: 'stretch', backgroundColor: 'transparent', paddingTop: spacing.sm, paddingBottom: spacing.lg, gap: 20 },
+    card: { width: '100%', maxWidth: 480, flexGrow: 1, alignSelf: 'center', justifyContent: 'center', paddingVertical: spacing.md, gap: 20 },
     mock: { ...typography, color: colors.danger, fontSize: 12, lineHeight: 18, letterSpacing: 0.5, textAlign: 'center' },
-    title: { ...typography, color: colors.text, fontSize: 32, lineHeight: 39, textAlign: 'center', marginBottom: 2 },
+    title: { ...typography, color: colors.text, fontSize: 32, lineHeight: 38, textAlign: 'center', marginBottom: 2 },
     body: { ...typography, color: colors.secondary, fontSize: 17, lineHeight: 25, textAlign: 'center' },
+    note: { ...typography, color: colors.secondary, fontSize: 16, lineHeight: 24, textAlign: 'center' },
     price: { ...typography, color: colors.text, fontSize: 20, lineHeight: 27, textAlign: 'center' },
     meta: { ...typography, color: colors.secondary, fontSize: 14, lineHeight: 21, textAlign: 'center' },
-    plan: { minHeight: 88, borderTopWidth: StyleSheet.hairlineWidth, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: colors.border, paddingVertical: spacing.md, gap: 12, flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center' },
-    planIdentity: { flexDirection: 'row', alignItems: 'center', gap: 10, flexShrink: 1 },
-    planLabel: { ...typography, color: colors.text, fontSize: 18, lineHeight: 25, flexShrink: 1 },
-    planPrice: { flexGrow: 1, flexShrink: 1, flexBasis: 150, textAlign: 'right' },
+    plan: { width: '100%', alignItems: 'center', justifyContent: 'center', padding: spacing.md, gap: spacing.xs, borderWidth: 1, borderRadius: radius.md, borderColor: colors.border, backgroundColor: colors.card },
+    selectedPlan: { borderColor: colors.primary },
+    planLabel: { ...typography, color: colors.text, fontSize: 18, lineHeight: 25, textAlign: 'center' },
     radio: { width: 20, height: 20, borderRadius: 10, borderWidth: 1, borderColor: colors.primary, alignItems: 'center', justifyContent: 'center' },
     radioDot: { width: 8, height: 8, borderRadius: 4, backgroundColor: colors.primary },
-    links: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', columnGap: spacing.lg, rowGap: spacing.xs },
+    links: { alignItems: 'center', gap: spacing.xs },
     legalHit: { minHeight: 44, minWidth: 88, maxWidth: '100%', flexShrink: 1, justifyContent: 'center', alignItems: 'center', paddingHorizontal: spacing.sm, paddingVertical: spacing.xs },
     link: { ...typography, color: colors.primary, fontSize: 16, lineHeight: 23, textDecorationLine: 'underline', textAlign: 'center' },
   });

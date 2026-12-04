@@ -65,7 +65,7 @@ describe('isolated internal QA', () => {
     await selectDailyCue({ date: nextDate, phase: estimateCycle({ ...settings, currentLocalDate: nextDate }).estimatedPhase, settings, store: after.memorySelectionStore });
     expect((await after.memorySelectionStore.readAll()).map(item => item.date)).toEqual([oldDate, nextDate]);
   });
-  it('uses the real trial evaluator for explicit start and exact 14x24-hour expiry without a purchase', async () => {
+  it('uses the real trial evaluator for explicit start and exact 30-day expiry without a purchase', async () => {
     const session = createInternalQASession(true, 'true'); await session.startScenario('trial-not-started');
     expect(active(session).trialStartRequests()).toBe(0);
     const started = await session.startAppTrial();
@@ -76,7 +76,7 @@ describe('isolated internal QA', () => {
     expect(active(session).entitlement.isActive).toBe(false);
     expect(active(session).trialStartRequests()).toBe(1);
   });
-  it.each([['trial-begin', true, 0], ['trial-middle', true, 7 * QA_DAY_MS], ['trial-expired', false, APP_TRIAL_MS]] as const)('loads %s from an isolated server fixture', async (scenario, isActive, elapsed) => {
+  it.each([['trial-begin', true, 0], ['trial-middle', true, 15 * QA_DAY_MS], ['trial-expired', false, APP_TRIAL_MS]] as const)('loads %s from an isolated server fixture', async (scenario, isActive, elapsed) => {
     const session = createInternalQASession(true, 'true'); await session.startScenario(scenario);
     expect(active(session).appTrial.isActive).toBe(isActive);
     expect(active(session).nowMs - Date.parse(active(session).appTrial.startedAt!)).toBe(elapsed);

@@ -35,7 +35,7 @@ export default function OnboardingScreenRoute() {
 
 function OnboardingScreen() {
   const { colors, dark } = useTheme();
-  const { preferences, cycleSettings, updatePreferences, setCycleSettings, now, qaActive } = useApp();
+  const { preferences, cycleSettings, updatePreferences, setCycleSettings, now, qaActive, hasAccess } = useApp();
   const styles = makeStyles(colors);
   const type = typographyForLanguage(preferences.language);
   const { fontScale } = useWindowDimensions();
@@ -85,7 +85,7 @@ function OnboardingScreen() {
       onboardingComplete: true, reminderEnabled: enabled,
       reminderHour: reminderTime.getHours(), reminderMinute: reminderTime.getMinutes(),
     }, true);
-    router.replace('/paywall');
+    router.replace(hasAccess ? '/today' : '/paywall');
   };
   const advance = async () => {
     if (busy.current) return;

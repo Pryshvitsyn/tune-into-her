@@ -1,12 +1,11 @@
-import { Header } from "../src/components/Header";
-import { PaywallCard } from "../src/components/PaywallCard";
-import { Screen } from "../src/components/Screen";
+import { Redirect } from 'expo-router';
+
+import { PaywallCard } from '../src/components/PaywallCard';
+import { Screen } from '../src/components/Screen';
+import { useApp } from '../src/context/AppContext';
 
 export default function PaywallScreen() {
-  return (
-    <Screen>
-      <Header title="" />
-      <PaywallCard />
-    </Screen>
-  );
+  const { hasAccess } = useApp();
+  if (hasAccess) return <Redirect href="/today" />;
+  return <Screen><PaywallCard /></Screen>;
 }

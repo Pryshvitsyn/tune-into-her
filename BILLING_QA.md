@@ -171,7 +171,7 @@ These delivery distinctions were rechecked against [Apple's current sandbox inst
 
 Paid acceptance requires confirmed `CustomerInfo.entitlements.active.full_access`, the
 expected product, sandbox status, expiration/renewal and successful verification. Today
-being visible is insufficient: the independent 14-day app trial may still allow it. Paid
+being visible is insufficient: the independent 30-day app trial may still allow it. Paid
 expiry must not erase that trial or saved data; locked-flow acceptance additionally requires
 the app trial to be expired using the existing isolated scenario, not a personal-device
 clock or persisted-date alteration. Preserve actual native localized prices; never hardcode
@@ -263,13 +263,13 @@ npx expo-doctor
 
 The backend has its own local persistent-store/typecheck instructions in
 [backend/README](backend/README.md). Trial tests use controlled clocks and an isolated test
-repository; they never wait fourteen real days or modify another product's database.
+repository; they never wait thirty real days or modify another product's database.
 
 ## Scenario matrix
 
 | Scenario | Local verification route | Required native/provider result |
 | --- | --- | --- |
-| First trial, concurrent/repeated start, exact 14×24h expiry | AppTrialService and backend controlled-clock tests | Fresh native install → onboarding → explicit start; same server interval after restart/re-onboarding |
+| First trial, concurrent/repeated start, exact 30 × 24 hour expiry | AppTrialService and backend controlled-clock tests | Fresh native install → onboarding → explicit start; same server interval after restart/re-onboarding |
 | Migration/timezone/clock rollback/offline | No import of old premium flag; UTC interval and bounded-cache tests | Existing install and OS date/zone changes; offline cache expires without extending term |
 | Trial expiry without purchase | Trial/access rule tests; no purchase call in start path | No store sheet/card/renewal created; user data retained and settings/privacy/restore accessible |
 | Monthly/annual mapping and prices | Package/period fixtures, unknown/mismatched period rejected | Actual offering contains both; total price/currency/period matches confirmation sheet; annual billed in one payment |
@@ -349,7 +349,7 @@ No such artifact/device check has completed here.
 
 For applicable newer personal Google accounts, the [12-tester closed-test requirement](https://support.google.com/googleplay/android-developer/answer/14151465)
 requires continuous opt-in for fourteen days followed by an application for production
-access. It is independent of the app's fourteen-day guest access. Internal testing alone
+access. It is independent of the app's thirty-day guest access. Internal testing alone
 does not satisfy it.
 
 ## Review and remaining actions

@@ -1,8 +1,14 @@
 # TASKS
 
-Updated: 2026-11-23 (Europe/Rome)
+Updated: 2026-12-04 (Europe/Rome)
 
-## CURRENT — GitHub recovery backup (2026-11-23)
+## Current release task — 30 days of card-free access
+
+- [x] Implement the invitation, voluntary purchase after expiry and the 30-day server policy on the November 23 baseline.
+- [ ] Deploy the versioned trial Worker to the target environment and verify a new grant and an existing grant against that endpoint.
+- [ ] Verify the updated app on native iOS and Android and run real sandbox purchase, cancellation and restore before distribution.
+
+## GitHub recovery backup (2026-11-23)
 
 - [x] Receive explicit authorization for a named backup branch and a separate encrypted copy
   covering builds, archives and keys; preserve store/production restrictions.

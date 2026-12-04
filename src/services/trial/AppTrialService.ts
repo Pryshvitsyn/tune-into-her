@@ -22,7 +22,8 @@ interface Options {
   clock?: { now(): number; monotonic(): number };
   allowLocalhost?: boolean;
 }
-export const APP_TRIAL_MS = 14 * 24 * 60 * 60 * 1000;
+const LEGACY_TRIAL_MS = 14 * 24 * 60 * 60 * 1000;
+export const APP_TRIAL_MS = 30 * 24 * 60 * 60 * 1000;
 export const APP_TRIAL_OFFLINE_MS = 24 * 60 * 60 * 1000;
 const bytesToHex = (bytes: Uint8Array) => Array.from(bytes, byte => byte.toString(16).padStart(2, '0')).join('');
 const unavailable = (error: string): AppTrialState => ({ status: 'unavailable', isActive: false, verification: 'unavailable', error });
@@ -65,7 +66,7 @@ export class AppTrialService {
       if (cached) {
         try {
           const value = JSON.parse(cached) as TrialCache;
-          if (value.version === 1 && this.validResponse(value.response) && Number.isFinite(value.requestDurationMs) && value.requestDurationMs >= 0 && Number.isFinite(value.deviceAt) && Number.isFinite(value.lastDeviceAt) && typeof value.invalidClock === 'boolean') this.cache = value;
+          if (value.version === 1 && this.validResponse(value.response, true) && Number.isFinite(value.requestDurationMs) && value.requestDurationMs >= 0 && Number.isFinite(value.deviceAt) && Number.isFinite(value.lastDeviceAt) && typeof value.invalidClock === 'boolean') this.cache = value;
         } catch { /* Invalid cache never grants access; refresh from authenticated server. */ }
       }
     })().catch(error => {
@@ -76,10 +77,13 @@ export class AppTrialService {
     });
     return this.initialized;
   }
-  private validResponse(value: TrialResponse): boolean {
+  private validResponse(value: TrialResponse, allowLegacyCache = false): boolean {
     if (!value || value.environment !== this.options.environment || !Number.isFinite(Date.parse(value.serverNow))) return false;
     if (value.startedAt === null && value.expiresAt === null) return true;
-    return typeof value.startedAt === 'string' && typeof value.expiresAt === 'string' && Number.isFinite(Date.parse(value.startedAt)) && Date.parse(value.expiresAt) - Date.parse(value.startedAt) === APP_TRIAL_MS && Date.parse(value.startedAt) <= Date.parse(value.serverNow);
+    if (typeof value.startedAt !== 'string' || typeof value.expiresAt !== 'string') return false;
+    const start = Date.parse(value.startedAt);
+    const duration = Date.parse(value.expiresAt) - start;
+    return start <= Date.parse(value.serverNow) && (duration >= APP_TRIAL_MS || (allowLegacyCache && duration === LEGACY_TRIAL_MS));
   }
   private async evaluate(verification: 'verified' | 'cached'): Promise<AppTrialState> {
     const cache = this.cache;
@@ -97,6 +101,12 @@ export class AppTrialService {
     const estimatedNow = serverNow + cache.requestDurationMs + elapsed;
     const expiration = Date.parse(response.expiresAt);
     const dates = { startedAt: response.startedAt, expiresAt: response.expiresAt };
+    // A cached v1 response cannot confirm the extra days. Ask the server instead
+    // of presenting a purchase prompt while the upgraded grant could still be active.
+    const start = Date.parse(response.startedAt);
+    if (expiration - start === LEGACY_TRIAL_MS && estimatedNow >= expiration && estimatedNow < start + APP_TRIAL_MS) {
+      return { ...unavailable('TRIAL_REVERIFY_REQUIRED'), ...dates };
+    }
     if (estimatedNow >= expiration) return { ...dates, status: 'expired', isActive: false, verification };
     const validForMs = Math.min(expiration, serverNow + APP_TRIAL_OFFLINE_MS) - estimatedNow;
     if (validForMs <= 0) return { ...unavailable('TRIAL_OFFLINE_CACHE_EXPIRED'), ...dates };
@@ -115,7 +125,7 @@ export class AppTrialService {
       const timeout = setTimeout(() => controller.abort(), 10_000);
       let result: Response;
       try {
-        result = await (this.options.fetch ?? fetch)(`${this.options.endpoint.replace(/\/$/, '')}/v1/trial`, {
+        result = await (this.options.fetch ?? fetch)(`${this.options.endpoint.replace(/\/$/, '')}/v2/trial`, {
           method: start ? 'POST' : 'GET',
           headers: { Authorization: `Bearer ${this.credentials!.secret}`, 'X-Trial-Identity': this.credentials!.id, 'X-App-Environment': this.options.environment!, ...(start ? { 'Content-Type': 'application/json' } : {}) },
           ...(start ? { body: '{}' } : {}),
@@ -124,7 +134,7 @@ export class AppTrialService {
       } finally { clearTimeout(timeout); }
       if (!result.ok) {
         // Authentication/configuration failure invalidates cache; network/5xx may use bounded cache.
-        if (result.status < 500) { this.cache = undefined; await this.options.storage.setItem(this.storageKey, 'null'); return unavailable('TRIAL_VERIFICATION_REJECTED'); }
+        if (result.status < 500 && result.status !== 404 && result.status !== 429) { this.cache = undefined; await this.options.storage.setItem(this.storageKey, 'null'); return unavailable('TRIAL_VERIFICATION_REJECTED'); }
         throw new Error('TRIAL_NETWORK_ERROR');
       }
       const value = await result.json() as TrialResponse;

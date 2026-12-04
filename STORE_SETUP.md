@@ -147,7 +147,9 @@ RevenueCat/Stripe. Review each provider's current disclosure guidance and hostin
 logs before answering Apple App Privacy and Play Data Safety. Do not declare that the app
 has no backend or no purchase/identifier processing. No advertising/behavioral analytics is added.
 
-Review notes: complete onboarding, then explicitly start 14 days of full app access. No
+The December 4 client requires the updated Worker with `/v2/trial`. Deploy and verify the sandbox Worker before native QA, then confirm the production endpoint before distribution. The November sandbox receipts cover `/v1/trial`.
+
+Review notes: complete onboarding, then explicitly start 30 days of full app access. No
 card, registration or subscription is required and there is no charge at expiry. A separate
 voluntary monthly or annual purchase renews under the selected platform's terms; an early
 purchase can charge immediately. Settings, privacy, restore and management remain reachable

@@ -10,7 +10,7 @@ approval, signing, and store facts.
 | Android identifier | `com.pryshvitsyn.tuneintoher` preserved | Confirm the existing Play record and signing; do not replace a registered package for cosmetic alignment. | BLOCKED |
 | Signing | Team/project files present | Use authorized Apple credentials, profile, device or TestFlight route; record successful signed build. | BLOCKED |
 | Google account | No verified release account evidence | Confirm current Play policy/account-type eligibility for cycle-related product features. | BLOCKED |
-| Subscription model | Owner approved 2026-11-13: 14-day server app access, then voluntary EUR 3.99 monthly / EUR 24.99 annual base targets | Approved; implementation and external store tests are separate. Use [canonical billing checklist](../STORE_SETUP.md). | EXTERNAL QA BLOCKED |
+| Subscription model | Owner approved 2026-12-04: 30-day server app access, then voluntary EUR 3.99 monthly / EUR 24.99 annual base targets | Approved; implementation and external store tests are separate. Use [canonical billing checklist](../STORE_SETUP.md). | EXTERNAL QA BLOCKED |
 | RevenueCat | Mock development mode and abstraction exist | Configure public platform SDK keys, `full_access` entitlement, verified packages/offering, then sandbox-test purchase/restore/cancel. | BLOCKED |
 | Legal/support | Placeholder/blank support and legal identifiers remain | Supply monitored support address, terms URL/text, privacy URL/text, seller identity, and review localized legal copy. | BLOCKED |
 | Privacy declarations | Local-first design/manifest exist | Complete Apple/Google data-safety/privacy submissions with owner/legal review; do not infer completeness from a manifest. | BLOCKED |

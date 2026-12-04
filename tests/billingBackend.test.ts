@@ -19,7 +19,7 @@ function setup() {
     return statement;
   } } };
   const headers = { Authorization: `Bearer ${'a'.repeat(64)}`, 'X-Trial-Identity': 'b'.repeat(32), 'X-App-Environment': 'sandbox' };
-  const request = (method: 'GET' | 'POST' = 'GET', body?: string, custom = headers) => new Request('https://trial.example.test/v1/trial', { method, headers: custom, ...(body ? { body } : {}) });
+  const request = (method: 'GET' | 'POST' = 'GET', body?: string, custom = headers) => new Request('https://trial.example.test/v2/trial', { method, headers: custom, ...(body ? { body } : {}) });
   return { database, env, headers, request };
 }
 describe('persistent trial backend', () => {
@@ -44,8 +44,22 @@ describe('persistent trial backend', () => {
     const values = await Promise.all(results.map(r => r.json()));
     expect(values[0].expiresAt).toBe(values[1].expiresAt);
     const later = await (await handle(x.request('POST', '{}'), x.env, now + 86_400_000)).json();
-    expect(Date.parse(later.expiresAt) - Date.parse(later.startedAt)).toBe(14 * 24 * 60 * 60 * 1000);
+    expect(Date.parse(later.expiresAt) - Date.parse(later.startedAt)).toBe(30 * 24 * 60 * 60 * 1000);
     expect(later.startedAt).toBe(new Date(now).toISOString());
+    expect(x.database.prepare('SELECT COUNT(*) AS n FROM app_trials').get()?.n).toBe(1);
+  });
+  it('upgrades persisted v1 grants on read without restarting them or changing the old client contract', async () => {
+    const x = setup();
+    const day = 86_400_000;
+    const legacy = (method: string) => new Request('https://trial.example.test/v1/trial', { method, headers: x.headers });
+    const first = await (await handle(legacy('POST'), x.env, now)).json();
+    expect(Date.parse(first.expiresAt)).toBe(now + 14 * day);
+    for (const daysSinceStart of [5, 15, 30, 45]) {
+      const current = await (await handle(x.request(), x.env, now + daysSinceStart * day)).json();
+      expect(current.startedAt).toBe(first.startedAt);
+      expect(Date.parse(current.expiresAt)).toBe(now + 30 * day);
+    }
+    expect((await (await handle(legacy('GET'), x.env, now + 15 * day)).json()).expiresAt).toBe(first.expiresAt);
     expect(x.database.prepare('SELECT COUNT(*) AS n FROM app_trials').get()?.n).toBe(1);
   });
   it('rejects App User ID alone, guessed credentials and mismatched environment', async () => {

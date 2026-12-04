@@ -1,6 +1,6 @@
 # Terms draft — owner and legal review required
 
-Updated: 2026-11-21. Provider: REPLACE_WITH_OWNER_LEGAL_NAME
+Updated: 2026-12-04. Provider: REPLACE_WITH_OWNER_LEGAL_NAME
 Contact: REPLACE_WITH_SUPPORT_CONTACT
 Effective date: REPLACE_WITH_EFFECTIVE_DATE
 
@@ -18,7 +18,7 @@ to pressure, monitor or make decisions for another person.
 
 ## Card-free access and voluntary purchases
 
-After setup, the user can explicitly start fourteen consecutive 24-hour periods of
+After setup, the user can explicitly start thirty consecutive 24-hour periods of
 application access. Starting this access does not require a card, app account or
 subscription. It does not open a store purchase or create an automatic charge at expiry.
 The trial service fixes the known start and end dates once; restarting the app or

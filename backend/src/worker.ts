@@ -14,7 +14,10 @@ export interface Env {
   REVENUECAT_APP_IDS?: string;
 }
 interface TrialRow { credential_hash: string; started_at: number; expires_at: number }
-const TRIAL_MS = 14 * 24 * 60 * 60 * 1000;
+// The original schema and clients require this field to be exactly 14 days.
+const LEGACY_TRIAL_MS = 14 * 24 * 60 * 60 * 1000;
+const TRIAL_MS = 30 * 24 * 60 * 60 * 1000;
+const isTrialPath = (path: string) => path === '/v1/trial' || path === '/v2/trial';
 const encoder = new TextEncoder();
 const hex = (bytes: ArrayBuffer) => Array.from(new Uint8Array(bytes), byte => byte.toString(16).padStart(2, '0')).join('');
 const hash = async (value: string) => hex(await crypto.subtle.digest('SHA-256', encoder.encode(value)));
@@ -73,7 +76,7 @@ export async function handle(request: Request, env: Env, now = Date.now()): Prom
     const path = new URL(request.url).pathname;
     if (path === '/health' && request.method === 'GET') return response({ ok: true });
     if (path === '/v1/webhooks/revenuecat' && request.method === 'POST') return await webhook(request, env, now);
-    if (path !== '/v1/trial' || !['GET', 'POST'].includes(request.method)) return response({ error: 'NOT_FOUND' }, 404);
+    if (!isTrialPath(path) || !['GET', 'POST'].includes(request.method)) return response({ error: 'NOT_FOUND' }, 404);
     if (request.headers.get('X-App-Environment') !== env.ENVIRONMENT) return response({ error: 'ENVIRONMENT_MISMATCH' }, 400);
     const id = request.headers.get('X-Trial-Identity') ?? '';
     const credential = /^Bearer ([a-f0-9]{64})$/.exec(request.headers.get('Authorization') ?? '')?.[1] ?? '';
@@ -86,11 +89,16 @@ export async function handle(request: Request, env: Env, now = Date.now()): Prom
       const raw = new TextDecoder().decode(bytes);
       if (raw && raw !== '{}') return response({ error: 'UNEXPECTED_BODY' }, 400);
       await env.DB.prepare('INSERT INTO app_trials (environment, identity, credential_hash, started_at, expires_at) VALUES (?, ?, ?, ?, ?) ON CONFLICT(environment, identity) DO NOTHING')
-        .bind(env.ENVIRONMENT, id, credentialHash, now, now + TRIAL_MS).run();
+        .bind(env.ENVIRONMENT, id, credentialHash, now, now + LEGACY_TRIAL_MS).run();
     }
     const row = await env.DB.prepare('SELECT credential_hash, started_at, expires_at FROM app_trials WHERE environment = ? AND identity = ?').bind(env.ENVIRONMENT, id).first<TrialRow>();
     if (row && !await equalSecret(row.credential_hash, credentialHash)) return response({ error: 'UNAUTHORIZED' }, 401);
-    return response({ environment: env.ENVIRONMENT, serverNow: new Date(now).toISOString(), startedAt: row ? new Date(row.started_at).toISOString() : null, expiresAt: row ? new Date(row.expires_at).toISOString() : null });
+    const status = { environment: env.ENVIRONMENT, serverNow: new Date(now).toISOString() };
+    if (!row) return response({ ...status, startedAt: null, expiresAt: null });
+    // Both protocol versions use the same persistent grant. A retry or an update
+    // cannot move its start, and a longer recorded promise always survives.
+    const expiresAt = path === '/v2/trial' ? Math.max(row.expires_at, row.started_at + TRIAL_MS) : row.expires_at;
+    return response({ ...status, startedAt: new Date(row.started_at).toISOString(), expiresAt: new Date(expiresAt).toISOString() });
   } catch {
     // No credential, payload or identity logging. 503 asks the sender to retry.
     return response({ error: 'TEMPORARILY_UNAVAILABLE' }, 503);
@@ -100,7 +108,7 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     // Cloudflare supplies this header. Keep raw IP addresses out of application
     // storage/logs; these short-lived, approximate edge counters are not identity.
-    if (new URL(request.url).pathname === '/v1/trial' && env.TRIAL_RATE_LIMITER) {
+    if (isTrialPath(new URL(request.url).pathname) && env.TRIAL_RATE_LIMITER) {
       try {
         const key = await hash(`${env.ENVIRONMENT}:${request.headers.get('CF-Connecting-IP') ?? 'unknown'}`);
         if (!(await env.TRIAL_RATE_LIMITER.limit({ key })).success) {

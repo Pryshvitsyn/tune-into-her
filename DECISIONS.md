@@ -1,4 +1,9 @@
 # DECISIONS
+
+## 2026-12-04 — thirty days before a voluntary subscription
+
+The owner extended the card-free app trial to 30 consecutive days from its original explicit start. The invitation opens Today directly. The month and year plans are voluntary store purchases. Center the invitation and paywall using the existing app typography and themes.
+
 ## D-006 — Release owner and start
 Date: 2026-11-08 (Sunday, Europe/Rome)
 Status: APPROVED

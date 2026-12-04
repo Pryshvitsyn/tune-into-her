@@ -1,6 +1,6 @@
 # Tune Into Her isolated trial backend
 
-Sandbox deployed and HTTP-verified on 2026-11-21; **production is not provisioned or deployed**. This service has no cycle, advice,
+The 14-day v1 sandbox was deployed and HTTP-verified on 2026-11-21. The 30-day v2 route needs a Worker deployment before updated clients can use it. Production is not provisioned or deployed. This service has no cycle, advice,
 relationship, analytics or advertising data. Paid access remains RevenueCat
 CustomerInfo's `full_access`; this database never synthesizes a paid entitlement.
 
@@ -31,14 +31,19 @@ SDK callback or a server webhook. Only the explicit app action calls POST.
 
 ## API and identity
 
-- `GET /v1/trial`: status; unknown identity returns an unstarted trial.
-- `POST /v1/trial`, body exactly `{}`: start, or return original immutable dates.
+- `GET /v2/trial`: status; unknown identity returns an unstarted trial.
+- `POST /v2/trial`, body exactly `{}`: start, or return original immutable dates.
 - Headers: `X-Trial-Identity` = random 128-bit pseudonym; `Authorization: Bearer`
   followed by a separate random 256-bit credential; `X-App-Environment` =
   `sandbox` or `production`. The pseudonym is independent of RevenueCat App User ID.
 - Server stores a SHA-256 credential hash, fixed start and expiry in UTC, environment
   and identity. Time comes from the server. SQL primary key `(environment, identity)`
-  makes concurrent starts idempotent; expiry is exactly start + 1,209,600,000 ms.
+  makes concurrent starts idempotent. v2 returns 30 × 24 hours (2,592,000,000 ms)
+  from the original start, including for previously started or expired v1 grants.
+  If a later expiry was already recorded, v2 preserves it. The original D1 column
+  and `/v1/trial` response retain the original 14-day contract for older binaries,
+  which reject any other interval. v2 derives the new deadline from the same
+  durable timestamps, so deployment needs no schema migration or record rewrite.
 - Missing/wrong credentials: 401; wrong environment: 400; transient DB error: 503.
   Responses disable HTTP caching. No credential/body/identity is logged by this code.
 - SecureStore retains the credential/cache under `tih.trial-credential.v1.<env>` and
@@ -95,7 +100,7 @@ Preview EAS now contains only the public sandbox URL; production variables are u
    production before `wrangler deploy --env production`. Verify the health endpoint,
    environment rejection, repeat start, UTC boundary and database restart/retention.
 6. Put the corresponding HTTPS base URL and matching billing environment in EAS;
-   no trailing endpoint path is needed (`/v1/trial` is appended by the client).
+   no trailing endpoint path is needed (`/v2/trial` is appended by the updated client).
 
 Verify pricing, data region, data processing terms, backup/retention and abuse
 controls before production. Deleting trial records permits another trial; document
@@ -144,7 +149,7 @@ Focused tests use controlled clocks, real SQLite statements, concurrent starts,
 wrong credentials/env/body, cache TTL/rollback/restart, exact UTC expiry, delayed
 webhooks, raw-body HMAC/timestamp authentication, duplicates and DB failure. Local
 HTTP start → process restart → GET/repeated POST was also verified with unchanged
-server dates. Cloud sandbox HTTPS checks, repeated starts, wrong/missing credentials, environment/time-payload rejection and persistence after Worker redeployment now pass; see [current release proof](../release/RELEASE_PREPARATION.md). Offline/expiry controlled-clock tests remain distinct from native/store purchase proof.
+server dates. The v1 cloud sandbox historically passed HTTPS, repeated starts, wrong/missing credentials, environment/time-payload rejection and persistence after Worker redeployment; see [current release proof](../release/RELEASE_PREPARATION.md). Offline/expiry controlled-clock tests remain distinct from native/store purchase proof.
 
 Official references checked 13 November 2026:
 [Cloudflare D1 API](https://developers.cloudflare.com/d1/worker-api/d1-database/),

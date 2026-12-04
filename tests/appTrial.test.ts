@@ -42,9 +42,9 @@ describe('server-authoritative app trial', () => {
     const ids = x.requests.map(r => (r.headers as Record<string, string>)['X-Trial-Identity']);
     expect(new Set(ids).size).toBe(1);
   });
-  it('expires at the exact 14x24-hour UTC boundary', async () => {
+  it('expires at the exact 30x24-hour UTC boundary', async () => {
     const x = setup(); await x.service.start();
-    x.advance(APP_TRIAL_MS - 1);
+    x.advance(30 * 86_400_000 - 1);
     expect(await x.service.getState()).toMatchObject({ status: 'active', validForMs: 1 });
     x.advance(1);
     expect(await x.service.getCachedState()).toMatchObject({ status: 'expired', isActive: false });
@@ -91,6 +91,30 @@ describe('server-authoritative app trial', () => {
     const x = setup(); await x.service.start(); x.advance(APP_TRIAL_OFFLINE_MS); x.setOnline(false);
     expect((await new AppTrialService(x.options).getState()).isActive).toBe(false);
   });
+  it('honors a legacy offline cache until its verified end, then requires online confirmation of the extension', async () => {
+    const x = setup();
+    await x.service.start();
+    x.advance(14 * 86_400_000 - 60_000);
+    await x.service.getState();
+    const key = 'tih.trial-cache.v1.sandbox';
+    const old = JSON.parse(x.memory.get(key)!);
+    old.response.expiresAt = new Date(initial + 14 * 86_400_000).toISOString();
+    x.memory.set(key, JSON.stringify(old));
+    x.setOnline(false);
+    const upgraded = new AppTrialService(x.options);
+    expect(await upgraded.getState()).toMatchObject({ status: 'active', verification: 'cached', validForMs: 60_000 });
+    x.advance(60_000);
+    expect(await upgraded.getCachedState()).toMatchObject({ status: 'unavailable', error: 'TRIAL_REVERIFY_REQUIRED' });
+    x.setOnline(true);
+    expect(await upgraded.getState()).toMatchObject({ status: 'active', startedAt: old.response.startedAt, expiresAt: new Date(initial + 30 * 86_400_000).toISOString() });
+    expect(x.starts()).toBe(1);
+  });
+  it('honors a later expiration confirmed by the server', async () => {
+    const x = setup();
+    const expiresAt = new Date(initial + 35 * 86_400_000).toISOString();
+    const fetch = async () => Response.json({ environment: 'sandbox', serverNow: new Date(initial).toISOString(), startedAt: new Date(initial).toISOString(), expiresAt });
+    expect(await new AppTrialService({ ...x.options, fetch }).getState()).toMatchObject({ isActive: true, expiresAt });
+  });
   it('never grants a local-only legacy premium flag a trial', async () => {
     const x = setup(); x.memory.set('partner-cycle:entitlement-cache:v1', JSON.stringify({ isPremium: true })); x.setOnline(false);
     expect((await x.service.getState()).isActive).toBe(false);
@@ -114,9 +138,9 @@ describe('server-authoritative app trial', () => {
     expect(x.memory.get('tih.trial-credential.v1.sandbox')).toBe('{broken');
     expect(x.requests).toHaveLength(0);
   });
-  it('rejects wrong environment and invalid server durations', async () => {
+  it.each([['production', 30], ['sandbox', 14], ['sandbox', 29]])('rejects invalid current response (%s, %i days)', async (environment, days) => {
     const x = setup();
-    const badFetch = (async () => Response.json({ environment: 'production', serverNow: new Date(initial).toISOString(), startedAt: new Date(initial).toISOString(), expiresAt: new Date(initial + APP_TRIAL_MS * 2).toISOString() })) as typeof fetch;
+    const badFetch = (async () => Response.json({ environment, serverNow: new Date(initial).toISOString(), startedAt: new Date(initial).toISOString(), expiresAt: new Date(initial + Number(days) * 86_400_000).toISOString() })) as typeof fetch;
     expect(await new AppTrialService({ ...x.options, fetch: badFetch }).start()).toMatchObject({ isActive: false, error: 'TRIAL_INVALID_RESPONSE' });
   });
   it('fails closed for missing config and non-HTTPS remote endpoints', async () => {

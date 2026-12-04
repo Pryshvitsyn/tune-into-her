@@ -100,7 +100,7 @@ a native process restart. Verify real persisted appearance separately after endi
 | Returning / cycle 1, 7, 14, 21, 28 | Actual date-only engine from confirmed synthetic 2026-11-03 start, 28/5 lengths |
 | 07:59 | Existing guidance stays on the previous date; **next local 08:00** advances the synthetic clock and guidance key |
 | App access not started | Existing explicit start button; status reads must not start a grant |
-| App access beginning / day 7 / expiry | Existing AppTrialService with a private fake transport and exact14×24h UTC grant |
+| App access beginning / 15 days elapsed / expiry | Existing AppTrialService with a private fake transport and exact 30 × 24 hour UTC grant |
 | Paid active / cancelled / expired | Existing MockPurchaseService; cancelled access remains until its paid term ends |
 | Store unavailable | Existing offering error and navigation; **make mock store available** then use the existing Retry |
 | Restore | Initially inactive; use the existing Restore button to obtain only the configured mock entitlement |

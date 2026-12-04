@@ -223,7 +223,7 @@ Local Expo Notifications. RevenueCat purchase abstraction; ordinary mock access 
 the development gate. The explicit private Founder artifact uses the same memory mock
 through its isolated build wrapper; normal production has no fixture access.
 Stores process native purchases; RevenueCat resolves signed CustomerInfo/full_access.
-AppTrialService independently resolves an explicit server-started 14×24h grant.
+AppTrialService independently resolves an explicit server-started 30 × 24 hour grant.
 AppContext exposes paid state and app-trial state separately; Today uses their OR, with
 foreground/deadline/clock checks and a maximum24h offline grant bounded by known expiry.
 Monthly/annual offerings use exact periods and base plans; no automatic store introductory

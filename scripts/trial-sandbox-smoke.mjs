@@ -3,7 +3,7 @@ import { lstat, open, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const INTERVAL = 14 * 24 * 60 * 60 * 1000;
+const INTERVAL = 30 * 24 * 60 * 60 * 1000;
 export async function smokeTrial({ url, stateFile, allowLocal = false, fetchImpl = fetch }) {
   const base = new URL(url);
   const local = ['localhost', '127.0.0.1', '[::1]'].includes(base.hostname);
@@ -30,20 +30,20 @@ export async function smokeTrial({ url, stateFile, allowLocal = false, fetchImpl
     return response.json();
   };
   await request('/health', 'GET', 200);
-  const before = await request('/v1/trial', 'GET', 200);
+  const before = await request('/v2/trial', 'GET', 200);
   if (!resumed && (before.startedAt !== null || before.expiresAt !== null)) throw new Error('Fresh test identity unexpectedly has a trial.');
-  const started = await request('/v1/trial', 'POST', 200, '{}');
-  if (started.environment !== 'sandbox' || Date.parse(started.expiresAt) - Date.parse(started.startedAt) !== INTERVAL || !Number.isFinite(Date.parse(started.serverNow))) throw new Error('Sandbox must return its exact server-controlled 14-day interval.');
-  for (const next of [await request('/v1/trial', 'POST', 200, '{}'), await request('/v1/trial', 'GET', 200)]) {
+  const started = await request('/v2/trial', 'POST', 200, '{}');
+  if (started.environment !== 'sandbox' || Date.parse(started.expiresAt) - Date.parse(started.startedAt) !== INTERVAL || !Number.isFinite(Date.parse(started.serverNow))) throw new Error('Sandbox must return its exact server-controlled 30-day interval.');
+  for (const next of [await request('/v2/trial', 'POST', 200, '{}'), await request('/v2/trial', 'GET', 200)]) {
     if (next.startedAt !== started.startedAt || next.expiresAt !== started.expiresAt) throw new Error('Known trial interval changed across repeated requests.');
   }
   if (before.startedAt !== null && (before.startedAt !== started.startedAt || before.expiresAt !== started.expiresAt)) throw new Error('Restart extended the persisted known trial.');
-  await request('/v1/trial', 'GET', 401, undefined, { ...headers, Authorization: '' });
+  await request('/v2/trial', 'GET', 401, undefined, { ...headers, Authorization: '' });
   const wrongCredential = (state.credential === 'f'.repeat(64) ? 'e' : 'f').repeat(64);
-  await request('/v1/trial', 'GET', 401, undefined, { ...headers, Authorization: `Bearer ${wrongCredential}` });
-  await request('/v1/trial', 'GET', 400, undefined, { ...headers, 'X-App-Environment': 'production' });
-  await request('/v1/trial', 'POST', 400, '{"clientNow":0}');
-  return { status: 'PASS_SANDBOX_HTTP', resumedPrivateIdentity: resumed, requests, exactFourteenDayInterval: true, repeatsAndRestartDoNotExtendKnownInterval: true, wrongOrMissingCredentialRejected: true, productionEnvironmentRejected: true, clientTimestampRejected: true, noCardOrStorePurchaseRequested: true, privateStatePrinted: false, limits: ['No real 14-day wait, server process restart, offline native cache or store purchase is inferred from this HTTP smoke. Controlled-clock expiry/offline tests remain separate.'] };
+  await request('/v2/trial', 'GET', 401, undefined, { ...headers, Authorization: `Bearer ${wrongCredential}` });
+  await request('/v2/trial', 'GET', 400, undefined, { ...headers, 'X-App-Environment': 'production' });
+  await request('/v2/trial', 'POST', 400, '{"clientNow":0}');
+  return { status: 'PASS_SANDBOX_HTTP', resumedPrivateIdentity: resumed, requests, exactThirtyDayInterval: true, repeatsAndRestartDoNotExtendKnownInterval: true, wrongOrMissingCredentialRejected: true, productionEnvironmentRejected: true, clientTimestampRejected: true, noCardOrStorePurchaseRequested: true, privateStatePrinted: false, limits: ['No real 30-day wait, server process restart, offline native cache or store purchase is inferred from this HTTP smoke. Controlled-clock expiry/offline tests remain separate.'] };
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
