@@ -15,6 +15,7 @@ import { AdviceBlocks } from "../src/components/AdviceBlocks";
 import { AppText as Text } from '../src/components/AppText';
 import { Button } from "../src/components/Button";
 import { FeedbackControl } from "../src/components/FeedbackControl";
+import { PaywallCard } from "../src/components/PaywallCard";
 import { Screen } from "../src/components/Screen";
 import { useApp } from "../src/context/AppContext";
 import { getLocalizedCue } from "../src/domain/content/contentRepository";
@@ -39,7 +40,7 @@ function TodayScreen() {
   const { colors, dark } = useTheme();
   const { reportScreenReady, reportScreenNotReady } = useLaunchPresentation();
   const { width } = useWindowDimensions();
-  const { ready, cycleSettings, preferences, hasAccess, entitlement, qaActive, dataScope, now, selectionStore } = useApp();
+  const { ready, cycleSettings, preferences, hasAccess, entitlement, appTrial, qaActive, dataScope, now, selectionStore } = useApp();
   const entry = todayEntry({ ready, onboardingComplete: preferences.onboardingComplete, hasCycleSettings: Boolean(cycleSettings), hasAccess });
   const guidanceAllowed = entry === 'guidance';
   const [wallClock, setWallClock] = useState(now);
@@ -109,6 +110,9 @@ function TodayScreen() {
         </View> : <ActivityIndicator color={colors.primary} />}
       </Screen>
     );
+  if (entry === 'locked' && appTrial.status === 'expired') {
+    return <Screen><PaywallCard /></Screen>;
+  }
   const current = selection?.key === selectionKey ? selection : null;
   const failed = current?.failed;
   const cue = current?.id

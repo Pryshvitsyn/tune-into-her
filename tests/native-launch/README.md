@@ -236,7 +236,7 @@ route through the normal native URL/Settings entry:
 - `testInternalQAAppTrialFixturesExplicitCardFreeStartAndExactExpiry`: seeded beginning,
   middle and expired access; then explicitly taps `billing-start-trial` **only after**
   selecting `trial-not-started` and checking active mock disclosure. It advances the
-  private14-day grant to its exact expiry, requires inactive store access and locked
+  private 30-day grant to its exact expiry, requires inactive store access and locked
   Today. This is native mock-path proof, not a server/store transaction or charge proof.
 - `testInternalQAPaidActiveCancelledAndExpiredFixtures`: active/cancelled-within-term
   retain mock guidance; expired locks. Existing Subscription statuses and Manage

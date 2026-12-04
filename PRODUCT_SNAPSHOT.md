@@ -1,6 +1,6 @@
 # PRODUCT SNAPSHOT
 
-Updated: 2026-11-23 (Europe/Rome)
+Updated: 2026-12-04 (Europe/Rome)
 
 ## GOAL
 
@@ -9,7 +9,11 @@ guidance app with respectful estimated-cycle context, preserved daily history, a
 V4 sphere presentation, and explicit safety/release boundaries. It is not a medical,
 fertility, or mood-prediction product.
 
-## STATE
+## December 4 update — free access and subscriptions
+
+The candidate extends the guest trial to 30 days from its original explicit start, with a centered invitation and native monthly/annual purchase screens in the existing themes. Current behavior and pricing are in [MONETIZATION.md](MONETIZATION.md). November evidence below documents the earlier version. The updated Worker must serve the new trial route before distributing this client.
+
+## STATE — November 23 baseline
 
 - Current backup branch: `codex/backup/tune-into-her-20261123`, created from verified`ca62e70`.
   Previous `codex/release-preparation-20261121` and all earlier baselines remain intact.

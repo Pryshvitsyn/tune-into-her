@@ -10,7 +10,7 @@ version. Restart the app and retry when a connection is available. A network err
 not mean that a payment was made. Check the original store's purchase history before
 trying to purchase again; use the app's restore and subscription-management actions.
 
-The card-free fourteen-day access starts only when you explicitly choose to start it.
+The card-free thirty-day access starts only when you explicitly choose to start it.
 It does not require a card or automatically create a paid subscription at expiry.
 
 ## Cancellation, refund and restoration

@@ -39,7 +39,7 @@ an authorization to merge, deploy, configure production billing, or publish.
 
 ## BLOCKED — owner or external evidence required
 
-- [APPROVED 2026-11-13] Standalone 14-day app access; monthly/annual subscriptions
+- [APPROVED 2026-12-04] Standalone 30-day app access; monthly/annual subscriptions
   with EUR 3.99/24.99 base targets. [Billing setup](../STORE_SETUP.md) lists actual
   catalog/configuration and sandbox-test blockers; source IDs are not console evidence.
 - [BLOCKED] Provide Apple/Google/RevenueCat account access, configured app records,

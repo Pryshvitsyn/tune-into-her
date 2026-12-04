@@ -1,11 +1,11 @@
 # Monetization contract
 
-Approved by the owner's 2026-11-13 request. This replaces prior undecided source/docs
+Approved on 2026-11-13. The owner extended the card-free period to 30 days on 2026-12-04. This replaces prior undecided source/docs
 billing terms for new configuration; existing store agreements require migration review.
 
 ## Product/access policy
 
-Free download. Explicitly start **14 × 24 hours** of full application access after
+Free download. Explicitly start **30 × 24 hours** of full application access after
 onboarding, when the first Today can be shown. No card, mandatory account, store offer or
 subscription is created by starting it. No automatic charge follows expiry. Monthly and
 annual purchases are voluntary and grant the same `full_access`; eurozone base targets

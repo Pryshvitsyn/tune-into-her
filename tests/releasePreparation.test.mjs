@@ -81,7 +81,7 @@ describe('sandbox verification across persisted test identity', () => {
       const first = await smokeTrial({ url: 'https://trial.fixture.test', stateFile, fetchImpl });
       const second = await smokeTrial({ url: 'https://trial.fixture.test', stateFile, fetchImpl });
       expect(first.resumedPrivateIdentity).toBe(false); expect(second.resumedPrivateIdentity).toBe(true);
-      expect(first.requests).toBe(9); expect(second.exactFourteenDayInterval).toBe(true);
+      expect(first.requests).toBe(9); expect(second.exactThirtyDayInterval).toBe(true);
       expect(db.prepare('SELECT COUNT(*) AS n FROM app_trials').get().n).toBe(1);
       const identity = JSON.parse(readFileSync(stateFile, 'utf8'));
       expect(JSON.stringify([first, second])).not.toContain(identity.credential);

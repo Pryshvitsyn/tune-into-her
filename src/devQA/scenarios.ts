@@ -11,9 +11,9 @@ export const QA_SCENARIOS = [
   ...([1, 7, 14, 21, 28] as const).map(day => ({ id: `cycle-${day}` as const, label: `Cycle day ${day}` })),
   { id: 'before-0800', label: 'Daily content — 07:59 before 08:00' },
   { id: 'trial-not-started', label: 'App access — explicit start not yet pressed' },
-  { id: 'trial-begin', label: '14-day app access — beginning' },
-  { id: 'trial-middle', label: '14-day app access — day 7' },
-  { id: 'trial-expired', label: '14-day app access — exact expiry' },
+  { id: 'trial-begin', label: '30-day app access — beginning' },
+  { id: 'trial-middle', label: '30-day app access — halfway' },
+  { id: 'trial-expired', label: '30-day app access — exact expiry' },
   { id: 'paid-active', label: 'Paid access — active' },
   { id: 'paid-cancelled', label: 'Paid access — cancelled, still within paid term' },
   { id: 'paid-expired', label: 'Paid access — expired' },
@@ -49,6 +49,7 @@ export function makeQAScenario(id: QAScenarioId): QAScenario {
   let trialElapsedMs: number | null = 7 * QA_DAY_MS;
   if (id === 'fresh' || id === 'trial-not-started') trialElapsedMs = null;
   if (id === 'trial-begin') trialElapsedMs = 0;
+  if (id === 'trial-middle') trialElapsedMs = APP_TRIAL_MS / 2;
   if (['trial-expired', 'paid-active', 'paid-cancelled', 'paid-expired', 'store-unavailable', 'restore'].includes(id)) trialElapsedMs = APP_TRIAL_MS;
   const purchase: MockPurchaseScenario = { entitlement: inactive };
   if (id === 'paid-active') purchase.entitlement = active;

@@ -76,9 +76,11 @@ extension LaunchUIQA {
     finalPassTapFixed(app.buttons["Continue"], expecting: reminder, in: app)
     XCTAssertTrue(reminder.waitForExistence(timeout: 5))
     if reminder.value as? String == "1" { releaseTap(reminder, in: app) }
-    let start = app.buttons["Start 14 days free"].firstMatch
+    let start = app.buttons["billing-start-trial"].firstMatch
     finalPassTapFixed(app.buttons["Open today"], expecting: start, in: app)
     XCTAssertTrue(start.waitForExistence(timeout: 20))
+    XCTAssertFalse(app.buttons["billing-subscribe"].firstMatch.exists)
+    XCTAssertFalse(app.descendants(matching: .any)["billing-plan-monthly"].firstMatch.exists)
     requireNormalRelease(app)
     releaseCapture(app, "02-explicit-card-free-start")
     releaseTap(start, in: app) // Real isolated Cloudflare sandbox guest trial, no store purchase.
@@ -274,8 +276,7 @@ extension LaunchUIQA {
     let row = app.buttons.matching(NSPredicate(format: "label BEGINSWITH %@", "Subscription")).firstMatch
     finalPassReveal(row, in: app)
     finalPassTapFixed(row, expecting: app.buttons["billing-restore"].firstMatch, in: app)
-    let unavailable = app.staticTexts["The store offer could not be loaded. No price or trial has been assumed."].firstMatch
-    let monthly = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "Monthly")).firstMatch
+    let monthly = app.descendants(matching: .any)["billing-plan-monthly"].firstMatch
     let retry = app.buttons["billing-retry"].firstMatch
     let end = Date().addingTimeInterval(50)
     while !retry.exists && !monthly.exists && Date() < end { RunLoop.current.run(until: Date().addingTimeInterval(0.3)) }
