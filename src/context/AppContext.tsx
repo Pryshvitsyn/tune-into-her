@@ -22,6 +22,7 @@ import { appTrialService, type AppTrialState, type AppTrialService } from '../se
 import { AsyncFeedbackStore } from '../storage/AsyncFeedbackStore';
 import { AsyncSelectionStore } from '../storage/AsyncSelectionStore';
 import { LocalManualCycleProvider } from '../storage/LocalManualCycleProvider';
+import { buildSuffix } from '../storage/testBuild';
 import { storageKeys } from '../storage/keys';
 import { defaultPreferences, loadPreferences, savePreferences, type Preferences } from '../storage/preferences';
 
@@ -101,6 +102,8 @@ export function AppProvider({ children }: PropsWithChildren) {
     if (qaActive) return;
     let disposed = false;
     void Promise.all([loadPreferences(), cycleProvider.get()]).then(async ([savedPreferences, savedCycle]) => {
+      if (disposed) return;
+      if (buildSuffix && !savedPreferences?.onboardingComplete) await notificationScheduler.cancelAll().catch(() => undefined);
       if (disposed) return;
       const confirmed = savedPreferences?.cycleConfirmed === true && savedPreferences.onboardingComplete && savedCycle != null;
       const nextPreferences: Preferences = {

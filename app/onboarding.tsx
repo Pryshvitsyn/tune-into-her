@@ -22,6 +22,7 @@ import { toDateOnly, type DateOnly } from '../src/domain/cycle/dateOnly';
 import { getDemoCopy } from '../src/i18n/acceleratedDemo';
 import { localeForLanguage } from '../src/i18n/locale';
 import releaseCopy from '../src/i18n/releaseCopy.json';
+import { buildSuffix, internalBuild } from '../src/storage/testBuild';
 import { DestinationSphere } from '../src/intro/LaunchPresentation';
 import { type Palette } from '../src/theme';
 import { typographyForLanguage } from '../src/theme/typography';
@@ -98,7 +99,7 @@ function OnboardingScreen() {
       disabled={working || !settings} style={styles.nextButton} onPress={() => void advance()} />
   </View>}>
     <View style={styles.progressHeader} accessibilityRole="progressbar" accessibilityValue={{ min: 1, max: 5, now: step }}>
-      <Text style={[styles.progressLabel, type]}>{String(step).padStart(2, '0')} / 05</Text>
+      <Text style={[styles.progressLabel, type]}>{buildSuffix ? 'TestFlight ' + internalBuild + ' · ' : ''}{String(step).padStart(2, '0')} / 05</Text>
       <View style={styles.progressTrack}><View style={[styles.progressFill, { width: `${step / 5 * 100}%` }]} /></View>
     </View>
     {step === 1 ? <View style={styles.center}>

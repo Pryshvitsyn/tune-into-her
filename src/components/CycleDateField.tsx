@@ -62,6 +62,7 @@ export function CycleDateField({ value, onChange, maximumDate, disabled = false 
           style={[styles.sheet, { backgroundColor: colors.card, paddingBottom: Math.max(8, insets.bottom) }]}>
           <ScrollView bounces={false} contentContainerStyle={styles.sheetBody}>
             <AppText ref={heading} accessibilityRole="header" style={[styles.title, { color: colors.text }]}>{t('cycle.lastPeriod')}</AppText>
+            <AppText style={[styles.help, { color: colors.secondary }]}>{t('picker.dateHelp')}</AppText>
             {candidate ? <DateTimePicker themeVariant={dark ? 'dark' : 'light'} value={candidate}
               mode="date" display="inline" locale={locale} maximumDate={maximumDate} style={styles.calendar}
               onChange={(_, date) => { if (date && toDateOnly(date) <= lastDay) setDraft(toDateOnly(date)); }} /> : null}
@@ -83,6 +84,7 @@ const styles = StyleSheet.create({
   triggerLabel: { textAlign: 'center', fontSize: 17, lineHeight: 23 },
   backdrop: { flex: 1, justifyContent: 'flex-end', backgroundColor: 'rgba(15,26,36,0.45)' },
   sheet: { maxHeight: '100%', width: '100%', maxWidth: 480, alignSelf: 'center', borderTopLeftRadius: 24, borderTopRightRadius: 24, overflow: 'hidden' },
+  help: { textAlign: 'center', fontSize: 16, lineHeight: 21, paddingHorizontal: 12 },
   calendar: { alignSelf: 'stretch' },
   sheetBody: { paddingVertical: 8, gap: 6 },
   title: { textAlign: 'center', fontSize: 20, lineHeight: 26, marginHorizontal: 8, marginVertical: 6 },

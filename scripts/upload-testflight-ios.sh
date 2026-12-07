@@ -13,7 +13,7 @@ node scripts/check-ios-trial.mjs
 
 archive_dir="$HOME/Library/Developer/Xcode/Archives/$(date '+%F')"
 mkdir -p "$archive_dir"
-archive="$archive_dir/TuneIntoHer Build 3 $(date '+%H-%M-%S')-$$.xcarchive"
+archive="$archive_dir/TuneIntoHer Build 4 $(date '+%H-%M-%S')-$$.xcarchive"
 options_dir="$(mktemp -d)"
 trap 'rm -rf "$options_dir"' EXIT
 xcodebuild -workspace ios/TuneIntoHer.xcworkspace -scheme TuneIntoHer \
@@ -23,7 +23,7 @@ plist="$archive/Products/Applications/TuneIntoHer.app/Info.plist"
 plist_value() { /usr/libexec/PlistBuddy -c "Print :$1" "$plist"; }
 if [[ "$(plist_value CFBundleIdentifier)" != com.eliogenesis.tuneintoher ||
       "$(plist_value CFBundleShortVersionString)" != 1.0.0 ||
-      "$(plist_value CFBundleVersion)" != 3 ||
+      "$(plist_value CFBundleVersion)" != 4 ||
       ! -s "$archive/Products/Applications/TuneIntoHer.app/main.jsbundle" ]]; then
   echo "Unexpected bundle, version, build number or missing bundled JavaScript. Archive: $archive" >&2
   exit 1
@@ -38,7 +38,7 @@ cat > "$options_dir/ExportOptions.plist" <<'PLIST'
   <key>testFlightInternalTestingOnly</key><true/>
 </dict></plist>
 PLIST
-echo "Verified Tune Into Her 1.0.0 (3). Uploading $archive"
+echo "Verified Tune Into Her 1.0.0 (4). Uploading $archive"
 xcodebuild -exportArchive -archivePath "$archive" -allowProvisioningUpdates \
   -exportPath "$options_dir/export" -exportOptionsPlist "$options_dir/ExportOptions.plist"
-echo 'Upload finished. Check Tune Into Her 1.0.0 (3) in TestFlight after Apple processes it.'
+echo 'Upload finished. Check Tune Into Her 1.0.0 (4) in TestFlight after Apple processes it.'

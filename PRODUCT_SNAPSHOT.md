@@ -1,5 +1,8 @@
 # PRODUCT SNAPSHOT
 
+Build 4 — each iOS sandbox archive starts with its own setup, cycle, history and card-free trial identity. Repeat launches of the same build retain progress. The setup shows the native archive number and the calendar explains the date. Apple signing, upload and device verification pending.
+
+
 ## TestFlight 1.0.0 (3) · 7 December 2026
 
 App Store Connect shows builds 1 and 2. Build 3 source is based on the tested five-step branch at `1acb1fc`. Setup and Today use measured space for the sphere, with scroll access for large type. The iOS cycle date opens a separate native month picker. In a completed sandbox installation, Settings → Preview setup opens the five steps with temporary dates and reminders. The public catalogue and the 08:00 advice boundary are preserved. The archive uses the target’s build number.

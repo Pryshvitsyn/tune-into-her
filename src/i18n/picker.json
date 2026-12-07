@@ -6,7 +6,8 @@
     "hour": "Hour (24-hour)",
     "minute": "Minute",
     "selectDate": "Select date",
-    "previewSetup": "Preview setup"
+    "previewSetup": "Preview setup",
+    "dateHelp": "Choose the first day of the most recent period, then tap Done."
   },
   "it": {
     "day": "Giorno",
@@ -15,7 +16,8 @@
     "hour": "Ora (24 ore)",
     "minute": "Minuti",
     "selectDate": "Scegli la data",
-    "previewSetup": "Anteprima della configurazione"
+    "previewSetup": "Anteprima della configurazione",
+    "dateHelp": "Scegli il primo giorno dell’ultima mestruazione e tocca Fine."
   },
   "es": {
     "day": "Día",
@@ -24,7 +26,8 @@
     "hour": "Hora (24 horas)",
     "minute": "Minutos",
     "selectDate": "Elegir fecha",
-    "previewSetup": "Ver la configuración inicial"
+    "previewSetup": "Ver la configuración inicial",
+    "dateHelp": "Elige el primer día de la última menstruación y toca Listo."
   },
   "ru": {
     "day": "День",
@@ -33,7 +36,8 @@
     "hour": "Часы (24 часа)",
     "minute": "Минуты",
     "selectDate": "Выбрать дату",
-    "previewSetup": "Посмотреть настройку"
+    "previewSetup": "Посмотреть настройку",
+    "dateHelp": "Выберите первый день последней менструации и нажмите «Готово»."
   },
   "uk": {
     "day": "День",
@@ -42,7 +46,8 @@
     "hour": "Години (24 години)",
     "minute": "Хвилини",
     "selectDate": "Вибрати дату",
-    "previewSetup": "Переглянути налаштування"
+    "previewSetup": "Переглянути налаштування",
+    "dateHelp": "Виберіть перший день останньої менструації та натисніть «Готово»."
   },
   "fr": {
     "day": "Jour",
@@ -51,7 +56,8 @@
     "hour": "Heure (24 heures)",
     "minute": "Minutes",
     "selectDate": "Choisir la date",
-    "previewSetup": "Aperçu de la configuration"
+    "previewSetup": "Aperçu de la configuration",
+    "dateHelp": "Choisissez le premier jour des dernières règles et validez."
   },
   "de": {
     "day": "Tag",
@@ -60,7 +66,8 @@
     "hour": "Stunde (24 Stunden)",
     "minute": "Minute",
     "selectDate": "Datum wählen",
-    "previewSetup": "Einrichtung ansehen"
+    "previewSetup": "Einrichtung ansehen",
+    "dateHelp": "Wähle den ersten Tag der letzten Periode und bestätige."
   },
   "hi": {
     "day": "दिन",
@@ -69,7 +76,8 @@
     "hour": "घंटा (24 घंटे)",
     "minute": "मिनट",
     "selectDate": "तारीख चुनें",
-    "previewSetup": "सेटअप का पूर्वावलोकन"
+    "previewSetup": "सेटअप का पूर्वावलोकन",
+    "dateHelp": "पिछली माहवारी का पहला दिन चुनें और पुष्टि करें।"
   },
   "zh-Hans": {
     "day": "日",
@@ -78,7 +86,8 @@
     "hour": "小时（24小时制）",
     "minute": "分钟",
     "selectDate": "选择日期",
-    "previewSetup": "预览初始设置"
+    "previewSetup": "预览初始设置",
+    "dateHelp": "选择最近一次月经的第一天，然后点按完成。"
   },
   "ms": {
     "day": "Hari",
@@ -87,7 +96,8 @@
     "hour": "Jam (24 jam)",
     "minute": "Minit",
     "selectDate": "Pilih tarikh",
-    "previewSetup": "Pratonton persediaan"
+    "previewSetup": "Pratonton persediaan",
+    "dateHelp": "Pilih hari pertama haid terakhir, kemudian sahkan."
   },
   "mbf": {
     "day": "Hari",
@@ -96,6 +106,7 @@
     "hour": "Jam (24 jam)",
     "minute": "Minit",
     "selectDate": "Pilih tarikh",
-    "previewSetup": "Tengok cara mula"
+    "previewSetup": "Tengok cara mula",
+    "dateHelp": "Pilih hari pertama haid yang lepas, lepas itu sahkan."
   }
 }

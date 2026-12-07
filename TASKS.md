@@ -1,5 +1,8 @@
 # TASKS
 
+Build 4 — each iOS sandbox archive starts with its own setup, cycle, history and card-free trial identity. Repeat launches of the same build retain progress. The setup shows the native archive number and the calendar explains the date. Apple signing, upload and device verification pending.
+
+
 ## TestFlight build 3 · 7 December 2026
 
 - [x] Implement compact onboarding and Today, the iOS date sheet, package-linked gratitude and the decorative sphere tap. Retain the Android picker.
