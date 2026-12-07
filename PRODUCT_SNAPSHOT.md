@@ -1,5 +1,7 @@
 # PRODUCT SNAPSHOT
 
+Build 2 candidate: explicit blank date entry and one-time reconfirmation of pre-build-2 cycle data; storefront language followed by manual override; top-right theme toggle; direct card-free trial invitation on locked Today. An Xcode archive checks the configured billing environment and reads the deployed v2 trial endpoint.
+
 Updated: 2026-12-04 (Europe/Rome)
 
 ## GOAL

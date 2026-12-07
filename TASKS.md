@@ -1,5 +1,7 @@
 # TASKS
 
+- [ ] TestFlight build 2: deploy sandbox Worker v2, archive with preview billing configuration, check fresh and upgraded installs, date confirmation, storefront language, header theme and 30-day activation on device.
+
 Updated: 2026-12-04 (Europe/Rome)
 
 ## Current release task — 30 days of card-free access

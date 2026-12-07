@@ -11,6 +11,8 @@ import { storageKeys } from "./keys";
 export interface Preferences {
   theme: "light" | "dark";
   onboardingComplete: boolean;
+  cycleConfirmed?: boolean;
+  languageSource?: 'storefront' | 'manual';
   language: SupportedLanguage;
   reminderEnabled: boolean;
   reminderHour: number;
