@@ -8,15 +8,15 @@ import { useTheme } from '../theme/useTheme';
 
 import { AppText as Text } from './AppText';
 
-export function NumberStepper({ label, value, min, max, onChange }: {
-  label: string; value: number; min: number; max: number; onChange(value: number): void;
+export function NumberStepper({ label, value, min, max, onChange, compact = false }: {
+  label: string; value: number; compact?: boolean; min: number; max: number; onChange(value: number): void;
 }) {
   const { colors } = useTheme();
   const styles = makeStyles(colors);
   const { preferences } = useApp();
   const type = typographyForLanguage(preferences.language);
   const { t } = useTranslation();
-  return <View style={styles.row}>
+  return <View style={[styles.row, compact && { paddingVertical: 6 }]}>
     <View style={styles.description}>
       <Text style={[styles.label, type]}>{label}</Text>
       <Text style={[styles.value, type]}>{t('common.days', { count: value })}</Text>

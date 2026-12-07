@@ -1,5 +1,12 @@
 # TASKS
 
+## TestFlight build 3 · 7 December 2026
+
+- [x] Implement compact onboarding and Today, the iOS date sheet, package-linked gratitude and the decorative sphere tap. Retain the Android picker.
+- [x] Give returning sandbox testers access to setup preview from Settings without saving preview edits.
+- [x] Check picker dismissal and confirmation, all five steps, sphere timing, generated content, TypeScript and iOS JS export.
+- [ ] Archive, sign and upload 1.0.0 (3) from the configured Mac. Confirm Apple has processed build 3, then verify the update on iPhone.
+
 - [ ] TestFlight build 2: deploy sandbox Worker v2, archive with preview billing configuration, check fresh and upgraded installs, date confirmation, storefront language, header theme and 30-day activation on device.
 
 Updated: 2026-12-04 (Europe/Rome)

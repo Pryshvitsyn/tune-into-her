@@ -1,80 +1,34 @@
-import type { ReactNode } from "react";
-import { View } from "react-native";
+import type { ReactNode } from 'react';
+import { StyleSheet, View } from 'react-native';
 
-import { useApp } from "../context/AppContext";
-import { dailyReminders } from "../domain/content/dailyGuidance";
-import type { LocalizedCue } from "../domain/content/types";
-import type { DateOnly } from "../domain/cycle/dateOnly";
-import { useInterface } from "../i18n/useInterface";
-import { useTheme } from "../theme/useTheme";
+import { useApp } from '../context/AppContext';
+import { gratitudeForCue } from '../domain/content/dailyGuidance';
+import type { LocalizedCue } from '../domain/content/types';
+import { useInterface } from '../i18n/useInterface';
+import { useTheme } from '../theme/useTheme';
 
-import { AppText as Text } from "./AppText";
+import { AppText as Text } from './AppText';
 
-export function AdviceBlocks({
-  advice,
-  date,
-  sphere,
-}: {
-  advice: LocalizedCue;
-  date: DateOnly;
-  sphere?: ReactNode;
-  presentation?: "onboarding";
-}) {
-  const c = useInterface();
+export function AdviceBlocks({ advice, cueId, sphere }: { advice: LocalizedCue; cueId: string; sphere?: ReactNode }) {
+  const copy = useInterface();
   const { preferences } = useApp();
   const { colors } = useTheme();
-  const blocks = [
-    { title: c.mind, body: advice.context },
-    { title: c.support, body: advice.support },
-    { title: c.do, body: advice.cue },
-  ];
-  const reminders = dailyReminders(date, preferences.language);
-  return (
-    <View>
-      {blocks.map((b, i) => (
-        <View key={b.title}>
-          <View style={{ paddingTop: i === 0 ? 4 : 28, paddingBottom: 10 }}>
-            <Text
-              style={{
-                textAlign: "center",
-                fontSize: 18,
-                lineHeight: 24,
-                fontWeight: "400",
-                color: colors.text,
-                marginBottom: 8,
-              }}
-            >
-              {b.title}
-            </Text>
-            <Text
-              style={{
-                textAlign: "center",
-                fontSize: 17,
-                lineHeight: 25,
-                color: colors.text,
-              }}
-            >
-              {b.body}
-            </Text>
-          </View>
-          <Text
-            style={{
-              textAlign: "center",
-              fontSize: 14,
-              lineHeight: 21,
-              color: colors.secondary,
-              marginBottom: i === 0 && sphere ? 8 : 4,
-            }}
-          >
-            ↳ {reminders[i]!.text}
-          </Text>
-          {i === 0 && sphere ? (
-            <View accessible={false} style={{ alignItems: "center", marginVertical: 2 }}>
-              {sphere}
-            </View>
-          ) : null}
-        </View>
-      ))}
-    </View>
-  );
+  return <View style={styles.blocks}>
+    {[[copy.mind, advice.context], [copy.support, advice.support], [copy.do, advice.cue]].map(([label, body], index) => (
+      <View key={label}>
+        <Text style={[styles.label, { color: colors.secondary }]}>{label}</Text>
+        <Text style={[styles.body, { color: colors.text }]}>{body}</Text>
+        {index === 0 && sphere ? <View accessible={false} style={styles.sphere}>{sphere}</View> : null}
+      </View>
+    ))}
+    <Text style={[styles.thanks, { color: colors.secondary }]}>{gratitudeForCue(cueId, preferences.language)}</Text>
+  </View>;
 }
+
+const styles = StyleSheet.create({
+  blocks: { gap: 8 },
+  label: { fontSize: 14, lineHeight: 18, textAlign: 'center' },
+  body: { fontSize: 16, lineHeight: 21, textAlign: 'center' },
+  thanks: { fontSize: 15, lineHeight: 20, textAlign: 'center' },
+  sphere: { alignItems: 'center' },
+});

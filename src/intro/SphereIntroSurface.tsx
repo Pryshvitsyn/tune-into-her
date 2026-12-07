@@ -12,7 +12,7 @@ import { makeSphereHtml } from './sphereHtml';
 import { advanceSurfaceHandoff, type SurfaceHandoffStage } from './surfaceHandoff';
 import { INTRO_MS, type Circle, type Size, validCircle } from './timeline';
 
-export interface SphereIntroHandle { finish(): void }
+export interface SphereIntroHandle { finish(): void; pulse(): void }
 export type IntroFirstFrame = 'gpu' | 'fallback';
 interface Props {
   view: Size;
@@ -140,7 +140,9 @@ export const SphereIntroSurface = forwardRef<SphereIntroHandle, Props>(function 
     // Before GPU commitment, the already-preloaded original poster owns skip.
     if (frameReady) complete();
   }, [complete,elapsed,frameReady,send]);
-  useImperativeHandle(forwardedRef, () => ({finish}), [finish]);
+  useImperativeHandle(forwardedRef, () => ({ finish, pulse() {
+    if (active && frameReady && !reducedMotion && !failed && !launch) send({ type: 'pulse' });
+  } }), [active, failed, finish, frameReady, launch, reducedMotion, send]);
 
   useEffect(() => {
     alive.current = true;

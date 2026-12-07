@@ -1,8 +1,11 @@
 import { Asset } from 'expo-asset';
 import * as FileSystem from 'expo-file-system/legacy';
 import React, { useEffect, useRef, useState } from 'react';
-import { Image, StyleProp, View, ViewStyle } from 'react-native';
+import { AppState, Image, Pressable, StyleSheet, type StyleProp, View, type ViewStyle } from 'react-native';
 import { WebView } from 'react-native-webview';
+
+import { useLaunchPresentation } from './src/intro/LaunchPresentation';
+import { SPHERE_PULSE_SOURCE } from './src/intro/spherePulse';
 
 const LOOP_SECONDS = 8;
 
@@ -114,7 +117,26 @@ function drawPhase(phase){
   return true;
 }
 
-window.__setSpherePhase=drawPhase;
+${SPHERE_PULSE_SOURCE}
+let motionMs = 0, previousFrame = null, pulseStart = null;
+window.__resetSphereClock = (still) => {
+  previousFrame = null;
+  pulseStart = null;
+  if (still) drawPhase(0);
+};
+window.__pulseSphere = () => { pulseStart = performance.now(); };
+window.__tickSphere = () => {
+  const now = performance.now();
+  if (previousFrame !== null) {
+    motionMs += Math.max(0, now - previousFrame);
+    if (pulseStart !== null) {
+      motionMs += extraSphereTime(now - pulseStart) - extraSphereTime(previousFrame - pulseStart);
+      if (now - pulseStart >= 2500) pulseStart = null;
+    }
+  }
+  previousFrame = now;
+  drawPhase((motionMs % (LOOP_SECONDS * 1000)) / (LOOP_SECONDS * 1000) * Math.PI * 2);
+};
 
 const img=new Image();
 img.onload=()=>{
@@ -142,15 +164,23 @@ img.src=SOURCE;
 
 type Props = {
   size?: number;
+  interactive?: boolean;
   style?: StyleProp<ViewStyle>;
 };
 
-export function TuneIntoHerSphereV4({ size = 340, style }: Props) {
+export function TuneIntoHerSphereV4({ size = 340, style, interactive = false }: Props) {
   const [mountedAt] = useState(() => Date.now());
   const timings = useRef<Record<string, number>>({ T0_COMPONENT_MOUNT: mountedAt });
   const [resources, setResources] = useState<SphereResources | null>(null);
   const [webReady, setWebReady] = useState(false);
   const webViewRef = useRef<WebView>(null);
+
+  const { reducedMotion, destinationSpheresVisible } = useLaunchPresentation();
+  const [foreground, setForeground] = useState(AppState.currentState !== 'background');
+  useEffect(() => {
+    const subscription = AppState.addEventListener('change', state => setForeground(state === 'active'));
+    return () => subscription.remove();
+  }, []);
 
   const mark = (name: string, at: number) => {
     timings.current[name] = at;
@@ -171,28 +201,17 @@ export function TuneIntoHerSphereV4({ size = 340, style }: Props) {
 
   useEffect(() => {
     if (!webReady) return;
-
-    const startedAt = Date.now();
-
-    const pushPhase = () => {
-      const elapsedSeconds = (Date.now() - startedAt) / 1000;
-      const t = elapsedSeconds % LOOP_SECONDS;
-      const phase = (t / LOOP_SECONDS) * Math.PI * 2;
-
-      webViewRef.current?.injectJavaScript(
-        `window.__setSpherePhase(${phase}); true;`
-      );
-    };
-
-    pushPhase();
-    const timer = setInterval(pushPhase, 33);
-
+    webViewRef.current?.injectJavaScript(`window.__resetSphereClock(${reducedMotion ? 'true' : 'false'}); true;`);
+    if (!foreground || reducedMotion || !destinationSpheresVisible) return;
+    const tick = () => webViewRef.current?.injectJavaScript('window.__tickSphere(); true;');
+    tick();
+    const timer = setInterval(tick, 33);
     return () => clearInterval(timer);
-  }, [webReady]);
+  }, [webReady, foreground, reducedMotion, destinationSpheresVisible]);
 
   return (
     <View
-      pointerEvents="none"
+      pointerEvents={interactive ? "auto" : "none"}
       style={[
         {
           width: size,
@@ -241,6 +260,10 @@ export function TuneIntoHerSphereV4({ size = 340, style }: Props) {
           containerStyle={{ backgroundColor: 'transparent' }}
           androidLayerType="hardware"
         />
+      ) : null}
+      {interactive && destinationSpheresVisible && webReady && foreground && !reducedMotion ? (
+        <Pressable accessible={false} testID="onboarding-sphere" style={StyleSheet.absoluteFill}
+          onPress={() => webViewRef.current?.injectJavaScript('window.__pulseSphere(); true;')} />
       ) : null}
     </View>
   );

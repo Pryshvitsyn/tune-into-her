@@ -90,10 +90,10 @@ describe('Android app-language date/time dialogs', () => {
     expect(h.get('android-picker-month-value').props.children).toBe(new Intl.DateTimeFormat(localeForLanguage(language), { month: 'long' }).format(new Date(2024, 1, 29)));
     expect(h.get('android-picker-confirm').props.label).toBe(h.t('common.done'));
     expect(h.get('android-picker-cancel').props.label).toBe(h.t('common.cancel'));
-    for (const label of Object.values(picker[language]).slice(0, 3)) expect(h.all().some(element => element.props.children === label)).toBe(true);
+    for (const label of [picker[language].day, picker[language].month, picker[language].year]) expect(h.all().some(element => element.props.children === label)).toBe(true);
     expect(h.all().some(element => element.type === 'NativePicker')).toBe(false);
     h.render('AndroidDateTimePicker', { mode: 'time', value: new Date(2024, 1, 29, 8, 15), language, onConfirm: vi.fn(), onCancel: vi.fn() });
-    for (const label of Object.values(picker[language]).slice(3)) expect(h.all().some(element => element.props.children === label)).toBe(true);
+    for (const label of [picker[language].hour, picker[language].minute]) expect(h.all().some(element => element.props.children === label)).toBe(true);
   });
 
   it('holds a leap-day draft until Done and clamps it when changing to a non-leap year', async () => {
@@ -146,13 +146,13 @@ describe('Android app-language date/time dialogs', () => {
     const h = await harness('CycleDateField'), onChange = vi.fn();
     const props = { value: null, onChange, maximumDate: new Date(2026, 10, 15) };
     h.render('CycleDateField', props);
-    (h.all().find(e => e.type === 'Button')!.props.onPress as () => void)(); h.render('CycleDateField', props);
+    h.press('cycle-date-open'); h.render('CycleDateField', props);
     expect(h.all().some(e => e.type === 'NativePicker')).toBe(false);
     expect(onChange).not.toHaveBeenCalled();
     const modal = h.all().find(e => e.type === 'AndroidPicker')!;
     (modal.props.onCancel as () => void)(); h.render('CycleDateField', props);
     expect(onChange).not.toHaveBeenCalled();
-    (h.all().find(e => e.type === 'Button')!.props.onPress as () => void)(); h.render('CycleDateField', props);
+    h.press('cycle-date-open'); h.render('CycleDateField', props);
     (h.all().find(e => e.type === 'AndroidPicker')!.props.onConfirm as (date: Date) => void)(new Date(2026, 10, 12));
     expect(onChange).toHaveBeenCalledExactlyOnceWith('2026-11-12');
   });
@@ -171,13 +171,37 @@ describe('Android app-language date/time dialogs', () => {
     expect(h.all().some(element => element.type === 'Modal')).toBe(false);
   });
 
-  it('preserves iOS native spinner candidate/Done/Cancel behavior and selected locale', async () => {
+  it.each(['button', 'system'])('iOS dismissal via %s keeps an empty field empty and rejects future dates', async kind => {
+    const h = await harness('CycleDateField', 'it', 'ios'), onChange = vi.fn();
+    const props = { value: null, onChange, maximumDate: new Date(2026, 2, 29, 6, 15) };
+    const rerender = () => h.render('CycleDateField', props);
+    const picker = () => h.all().find(e => e.type === 'NativePicker')!;
+    const sheet = () => h.all().find(e => e.type === 'Modal')!;
+    rerender();
+    expect(h.get('cycle-date-open').props.accessibilityLabel).toContain(h.t('picker.selectDate'));
+    h.press('cycle-date-open'); rerender();
+    expect(sheet().props.visible).toBe(true);
+    expect((picker().props.value as Date).getTime()).toBeLessThanOrEqual(props.maximumDate.getTime());
+    const select = (date: Date) => (picker().props.onChange as (event: object, d: Date) => void)({}, date);
+    select(new Date(2026, 2, 28, 23, 45)); rerender();
+    select(new Date(2026, 2, 30)); rerender();
+    expect(dateOnly.toDateOnly(picker().props.value as Date)).toBe('2026-03-28');
+    if (kind === 'button') h.press('cycle-date-cancel');
+    else (sheet().props.onRequestClose as () => void)();
+    rerender();
+    expect(sheet().props.visible).toBe(false);
+    expect(onChange).not.toHaveBeenCalled();
+    h.press('cycle-date-open'); rerender();
+    expect(dateOnly.toDateOnly(picker().props.value as Date)).toBe('2026-03-29');
+  });
+
+  it('shows the separate iOS calendar in the chosen locale and applies a date only on Done', async () => {
     const h = await harness('CycleDateField', 'ru', 'ios'), onChange = vi.fn();
     const props = { value: '2026-11-10', onChange, maximumDate: new Date(2026, 10, 15) };
     h.render('CycleDateField', props);
-    (h.all().find(e => e.type === 'Button')!.props.onPress as () => void)(); h.render('CycleDateField', props);
+    h.press('cycle-date-open'); h.render('CycleDateField', props);
     const native = h.all().find(e => e.type === 'NativePicker')!;
-    expect(native.props).toMatchObject({ display: 'spinner', mode: 'date', locale: 'ru', themeVariant: 'light' });
+    expect(native.props).toMatchObject({ display: 'inline', mode: 'date', locale: 'ru', themeVariant: 'light' });
     expect(h.all().some(e => e.type === 'AndroidPicker')).toBe(false);
     (native.props.onChange as (event: object, date: Date) => void)({}, new Date(2026, 10, 11)); h.render('CycleDateField', props);
     expect(onChange).not.toHaveBeenCalled();

@@ -1,5 +1,11 @@
 # PRODUCT SNAPSHOT
 
+## TestFlight 1.0.0 (3) · 7 December 2026
+
+App Store Connect shows builds 1 and 2. Build 3 source is based on the tested five-step branch at `1acb1fc`. Setup and Today use measured space for the sphere, with scroll access for large type. The iOS cycle date opens a separate native month picker. In a completed sandbox installation, Settings → Preview setup opens the five steps with temporary dates and reminders. The public catalogue and the 08:00 advice boundary are preserved. The archive uses the target’s build number.
+
+Verification includes the iOS Hermes bundle, all 11 catalogue locales, the native-picker component with DST/local-day cases, both walkthrough paths with mocked native services, and the sphere runtime. Physical rendering, signing and Apple processing require the signed build. On the configured Mac, run `bash scripts/upload-testflight-ios.sh` for the internal upload.
+
 Build 2 candidate: explicit blank date entry and one-time reconfirmation of pre-build-2 cycle data; storefront language followed by manual override; top-right theme toggle; direct card-free trial invitation on locked Today. An Xcode archive checks the configured billing environment and reads the deployed v2 trial endpoint.
 
 Updated: 2026-12-04 (Europe/Rome)

@@ -19,7 +19,7 @@ import { SphereIntroSurface, type SphereIntroHandle } from './SphereIntroSurface
 import { hasConsumedAppIntro, markAppIntroConsumed } from './introSession';
 import { INTRO_MS, REVEAL, type RevealName } from './timeline';
 
-export interface AdvicePart { label: string; text: string; note: string }
+export interface AdvicePart { label: string; text: string; note?: string }
 export interface AnimatedTodayProps {
   /** Already localized: e.g. “12 ноября · День 10 цикла”. No invented cycle values. */
   dateLine: string;
@@ -28,6 +28,7 @@ export interface AnimatedTodayProps {
   mind: AdvicePart;
   support: AdvicePart;
   action: AdvicePart;
+  gratitude: string;
   dark: boolean;
   labels: { info: string; update: string; settings: string; skip: string; close: string };
   onInfo(): void;
@@ -127,18 +128,17 @@ export function AnimatedToday(props: AnimatedTodayProps) {
     const first = requestAnimationFrame(() => { second = requestAnimationFrame(() => reportScreenReady('/today')); });
     return () => { cancelAnimationFrame(first); if (second !== undefined) cancelAnimationFrame(second); };
   }, [surfaceReady, focus, appActive, pauseDestination, target, reportScreenReady, props.dateLine, props.phaseTitle, props.mind.text, props.support.text, props.action.text]);
-  const sphereSize = Math.max(216,Math.min(280,view.width-56));
+  const sphereLimit = Math.max(48, Math.min(280, view.width - 56));
+  const tapSize = slot ? Math.min(slot.height, slot.width, sphereLimit) : 0;
   const stackedFooter = fontScale > 1.35;
+  const shortViewport = view.height > 0 && view.height - insets.top - insets.bottom < 600;
 
   function advice(part: AdvicePart, stage: 'mind'|'support'|'action') {
-    return <Reveal clock={clock} name={stage} done={done} style={{marginTop:stage==='mind'?22:20}}>
+    return <Reveal clock={clock} name={stage} done={done} style={{marginTop:shortViewport ? 4 : 8}}>
       <Pressable onPress={()=>setDetail(part)} accessibilityRole="button"
-        accessibilityLabel={`${part.label}. ${part.text}. ${part.note}`}>
+        accessibilityLabel={`${part.label}. ${part.text}`}>
         <Text style={[styles.label,{color:palette.ink}]}>{part.label}</Text>
-        <Text style={[styles.body,{color:palette.ink}]}>{part.text}</Text>
-        <Text style={[styles.note,{color:palette.secondary}]}>
-          ↳ {part.note}
-        </Text>
+        <Text style={[styles.body,shortViewport && styles.compactBody,{color:palette.ink}]}>{part.text}</Text>
       </Pressable>
     </Reveal>;
   }
@@ -171,16 +171,24 @@ export function AnimatedToday(props: AnimatedTodayProps) {
       <Text style={[styles.date,{color:palette.ink}]}>{props.dateLine}</Text>
       <BrandHomeButton size={34} color={palette.ink} style={styles.brandHit}/>
     </Reveal>
-    <Reveal clock={clock} name="phase" done={done} style={{marginTop:12}}>
+    <Reveal clock={clock} name="phase" done={done} style={{marginTop:4}}>
       <Text style={[styles.phase,{color:palette.ink}]}>{props.phaseTitle}</Text>
       {props.phaseDescription ? <Text style={[styles.description,{color:palette.secondary}]}>{props.phaseDescription}</Text>:null}
       {props.disclosure ? <Text style={styles.disclosure}>{props.disclosure}</Text>:null}
     </Reveal>
     {advice(props.mind,'mind')}
     {/* Text keeps its natural height; the unchanged surface follows this measured scroll slot. */}
-    <View pointerEvents="none" onLayout={onSlotLayout} style={[styles.sphereSlot,{height:sphereSize}]}/>
+    <View onLayout={onSlotLayout} style={[styles.sphereSlot, shortViewport && styles.compactSphere, { maxHeight: sphereLimit }]}>
+      {done && focus && appActive && !pauseDestination && !access.reduce && !access.reader ? (
+        <Pressable accessible={false} testID="today-sphere" onPress={() => surface.current?.pulse()}
+          style={{ position: 'absolute', width: tapSize, height: tapSize, borderRadius: tapSize / 2 }} />
+      ) : null}
+    </View>
     {advice(props.support,'support')}
     {advice(props.action,'action')}
+    <Reveal clock={clock} name="action" done={done}>
+      <Text style={[styles.note, { color: palette.secondary }]}>{props.gratitude}</Text>
+    </Reveal>
     </View>
     </ScrollView>
     <View onLayout={event=>setFooterHeight(event.nativeEvent.layout.height)}>
@@ -203,9 +211,10 @@ export function AnimatedToday(props: AnimatedTodayProps) {
           <Text style={{fontSize:16,color:palette.ink}}>{props.labels.close}</Text>
         </Pressable>
         <ScrollView contentContainerStyle={{padding:24}}>
-          <Text style={{fontSize:22,lineHeight:29,color:palette.ink,marginBottom:18}}>{detail?.label}</Text>
+          <Text style={{fontSize:21,lineHeight:26,color:palette.ink,marginBottom:18}}>{detail?.label}</Text>
           <Text style={{fontSize:19,lineHeight:29,color:palette.ink}}>{detail?.text}</Text>
-          <Text style={{fontSize:16,lineHeight:25,color:palette.secondary,marginTop:20}}>↳ {detail?.note}</Text>
+          {detail?.note ? <Text style={{fontSize:16,lineHeight:25,color:palette.secondary,marginTop:14}}>{detail.note}</Text> : null}
+          <Text style={{fontSize:16,lineHeight:23,color:palette.secondary,marginTop:14}}>{props.gratitude}</Text>
         </ScrollView>
       </View>
     </Modal>
@@ -216,16 +225,18 @@ const styles=StyleSheet.create({
   root:{flex:1,overflow:'hidden'},
   surfaceClip:{position:'absolute',left:0,top:0,overflow:'hidden'},
   scroll:{flex:1},
-  content:{paddingHorizontal:18,paddingBottom:24},
+  content:{paddingHorizontal:18,paddingBottom:8},
   header:{minHeight:44,flexDirection:'row',alignItems:'center',justifyContent:'space-between'},
   brandHit:{width:44,height:44,justifyContent:'center',alignItems:'center'},
   date:{flex:1,textAlign:'center',fontSize:14,lineHeight:20,marginHorizontal:4},
-  phase:{fontSize:22,lineHeight:29,textAlign:'center'},
-  description:{fontSize:15,lineHeight:22,textAlign:'center',marginTop:5},
-  label:{fontSize:15,lineHeight:21,letterSpacing:0.3,textAlign:'center',marginBottom:4},
-  body:{fontSize:17,lineHeight:25,textAlign:'center'},
+  phase:{fontSize:21,lineHeight:26,textAlign:'center'},
+  description:{fontSize:15,lineHeight:19,textAlign:'center',marginTop:2},
+  label:{fontSize:14,lineHeight:18,letterSpacing:0.3,textAlign:'center',marginBottom:1},
+  body:{fontSize:16,lineHeight:21,textAlign:'center'},
+  compactBody:{fontSize:15,lineHeight:20},
+  compactSphere:{minHeight:44,flexBasis:44,marginVertical:2},
   note:{fontSize:14,lineHeight:21,textAlign:'center',marginTop:4},
-  sphereSlot:{marginTop:16,marginBottom:2},
+  sphereSlot:{flexGrow:1,flexBasis:52,minHeight:52,marginVertical:4,alignItems:'center',justifyContent:'center'},
   footer:{minHeight:48,flexDirection:'row',alignItems:'center',paddingHorizontal:9,gap:8},
   footerStack:{flexDirection:'column',alignItems:'stretch'},
   footerButtonStack:{flex:0},

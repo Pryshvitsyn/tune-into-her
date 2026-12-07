@@ -6,6 +6,7 @@ import { Header } from '../src/components/Header';
 import { Screen } from '../src/components/Screen';
 import { useApp } from '../src/context/AppContext';
 import { getLocalizedCue } from '../src/domain/content/contentRepository';
+import { gratitudeForCue } from '../src/domain/content/dailyGuidance';
 import type { GuidanceFeedback } from '../src/domain/content/feedback';
 import { guidanceDate } from '../src/domain/content/guidanceDate';
 import type { DailySelection } from '../src/domain/content/types';
@@ -69,6 +70,9 @@ export default function GuidanceHistoryScreen() {
                 </Text>
                 <Text style={{ color: colors.text, fontSize: 17, lineHeight: 25, textAlign: 'center', marginTop: 10 }}>
                   {cue.cue}
+                </Text>
+                <Text style={{ color: colors.secondary, fontSize: 15, lineHeight: 20, textAlign: "center", marginTop: 8 }}>
+                  {gratitudeForCue(item.cueId, preferences.language)}
                 </Text>
                 {rating ? (
                   <Text style={{ color: colors.secondary, fontSize: 14, lineHeight: 21, textAlign: 'center', marginTop: 12 }}>

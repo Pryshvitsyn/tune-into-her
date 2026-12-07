@@ -4,76 +4,98 @@
     "month": "Month",
     "year": "Year",
     "hour": "Hour (24-hour)",
-    "minute": "Minute"
+    "minute": "Minute",
+    "selectDate": "Select date",
+    "previewSetup": "Preview setup"
   },
   "it": {
     "day": "Giorno",
     "month": "Mese",
     "year": "Anno",
     "hour": "Ora (24 ore)",
-    "minute": "Minuti"
+    "minute": "Minuti",
+    "selectDate": "Scegli la data",
+    "previewSetup": "Anteprima della configurazione"
   },
   "es": {
     "day": "Día",
     "month": "Mes",
     "year": "Año",
     "hour": "Hora (24 horas)",
-    "minute": "Minutos"
+    "minute": "Minutos",
+    "selectDate": "Elegir fecha",
+    "previewSetup": "Ver la configuración inicial"
   },
   "ru": {
     "day": "День",
     "month": "Месяц",
     "year": "Год",
     "hour": "Часы (24 часа)",
-    "minute": "Минуты"
+    "minute": "Минуты",
+    "selectDate": "Выбрать дату",
+    "previewSetup": "Посмотреть настройку"
   },
   "uk": {
     "day": "День",
     "month": "Місяць",
     "year": "Рік",
     "hour": "Години (24 години)",
-    "minute": "Хвилини"
+    "minute": "Хвилини",
+    "selectDate": "Вибрати дату",
+    "previewSetup": "Переглянути налаштування"
   },
   "fr": {
     "day": "Jour",
     "month": "Mois",
     "year": "Année",
     "hour": "Heure (24 heures)",
-    "minute": "Minutes"
+    "minute": "Minutes",
+    "selectDate": "Choisir la date",
+    "previewSetup": "Aperçu de la configuration"
   },
   "de": {
     "day": "Tag",
     "month": "Monat",
     "year": "Jahr",
     "hour": "Stunde (24 Stunden)",
-    "minute": "Minute"
+    "minute": "Minute",
+    "selectDate": "Datum wählen",
+    "previewSetup": "Einrichtung ansehen"
   },
   "hi": {
     "day": "दिन",
     "month": "महीना",
     "year": "वर्ष",
     "hour": "घंटा (24 घंटे)",
-    "minute": "मिनट"
+    "minute": "मिनट",
+    "selectDate": "तारीख चुनें",
+    "previewSetup": "सेटअप का पूर्वावलोकन"
   },
   "zh-Hans": {
     "day": "日",
     "month": "月",
     "year": "年",
     "hour": "小时（24小时制）",
-    "minute": "分钟"
+    "minute": "分钟",
+    "selectDate": "选择日期",
+    "previewSetup": "预览初始设置"
   },
   "ms": {
     "day": "Hari",
     "month": "Bulan",
     "year": "Tahun",
     "hour": "Jam (24 jam)",
-    "minute": "Minit"
+    "minute": "Minit",
+    "selectDate": "Pilih tarikh",
+    "previewSetup": "Pratonton persediaan"
   },
   "mbf": {
     "day": "Hari",
     "month": "Bulan",
     "year": "Tahun",
     "hour": "Jam (24 jam)",
-    "minute": "Minit"
+    "minute": "Minit",
+    "selectDate": "Pilih tarikh",
+    "previewSetup": "Tengok cara mula"
   }
 }
