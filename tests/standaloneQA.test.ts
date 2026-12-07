@@ -71,6 +71,7 @@ function mountActualProvider(qa: ReturnType<typeof loadPrivateSession>) {
     if (name === '../storage/AsyncFeedbackStore') return { AsyncFeedbackStore: LazyStore };
     if (name === '../storage/AsyncSelectionStore') return { AsyncSelectionStore: LazyStore };
     if (name === '../storage/LocalManualCycleProvider') return { LocalManualCycleProvider: LazyStore };
+    if (name === '../storage/testBuild') return { buildSuffix: '' };
     if (name === '../storage/keys') return { storageKeys: {} };
     if (name === '../storage/preferences') return { defaultPreferences: { language: 'en', onboardingComplete: false }, loadPreferences: forbidden, savePreferences: forbidden };
     throw new Error('Unexpected provider dependency: ' + name);
