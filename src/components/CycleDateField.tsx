@@ -25,7 +25,7 @@ export function CycleDateField({ value, onChange, maximumDate, disabled = false 
   const locale = localeForLanguage(preferences.language);
   const label = value ? dateOnlyToLocalDate(value).toLocaleDateString(locale, {
     day: 'numeric', month: 'long', year: 'numeric',
-  }) : t('common.notSet');
+  }) : t('onboarding.dateTitle');
   const confirm = (date: Date) => {
     onChange(toDateOnly(date));
     setCandidate(null);

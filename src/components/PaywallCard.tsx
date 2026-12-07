@@ -98,7 +98,7 @@ function ScopedPaywallCard({ fromSettings = false, onUnlocked }: PaywallCardProp
     const state = await startAppTrial();
     if (!mounted.current) return;
     if (state.isActive) proceed();
-    else Alert.alert(t('billing.trialUnavailable'));
+    else if (state.status !== 'expired') Alert.alert(t('billing.trialUnavailable'));
   };
   const planChoices = offers.map(offer => (
     <Pressable key={offer.plan} testID={`billing-plan-${offer.plan}`} accessibilityRole="radio"

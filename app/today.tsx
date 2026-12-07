@@ -40,7 +40,7 @@ function TodayScreen() {
   const { colors, dark } = useTheme();
   const { reportScreenReady, reportScreenNotReady } = useLaunchPresentation();
   const { width } = useWindowDimensions();
-  const { ready, cycleSettings, preferences, hasAccess, entitlement, appTrial, qaActive, dataScope, now, selectionStore } = useApp();
+  const { ready, accessReady, cycleSettings, preferences, hasAccess, entitlement, qaActive, dataScope, now, selectionStore } = useApp();
   const entry = todayEntry({ ready, onboardingComplete: preferences.onboardingComplete, hasCycleSettings: Boolean(cycleSettings), hasAccess });
   const guidanceAllowed = entry === 'guidance';
   const [wallClock, setWallClock] = useState(now);
@@ -106,11 +106,12 @@ function TodayScreen() {
           <Text style={{ color: colors.text, fontSize: 24, lineHeight: 32, textAlign: "center" }}>{c.wellbeing}</Text>
           <Text style={{ color: colors.secondary, fontSize: 17, lineHeight: 25, textAlign: "center" }}>{t("cycle.lastPeriod")}: {cycleSettings?.lastKnownPeriodStart ?? t("common.notSet")}</Text>
           <Text style={{ color: colors.secondary, fontSize: 17, lineHeight: 25, textAlign: "center" }}>{t(cycleSettings ? "onboarding.contextBody" : "onboarding.dateBody")}</Text>
-          <Button label={t(preferences.onboardingComplete ? "cycle.title" : "common.continue")} onPress={() => router.push(preferences.onboardingComplete ? "/cycle" : "/onboarding")} />
+          <Button label={t(preferences.onboardingComplete ? "cycle.title" : "common.continue")} onPress={() => router.replace(preferences.onboardingComplete ? "/cycle" : "/onboarding")} />
         </View> : <ActivityIndicator color={colors.primary} />}
       </Screen>
     );
-  if (entry === 'locked' && appTrial.status === 'expired') {
+  if (entry === 'locked' && !accessReady) return <IntroLoading dark={dark}/>;
+  if (entry === 'locked') {
     return <Screen><PaywallCard /></Screen>;
   }
   const current = selection?.key === selectionKey ? selection : null;
@@ -180,19 +181,7 @@ function TodayScreen() {
           </Text>
         )}
       </View>
-      {!hasAccess ? (
-        <View style={{ gap: 20, paddingVertical: 30 }}>
-          <Text
-            style={{ color: colors.text, fontSize: 20, textAlign: "center" }}
-          >
-            {t("today.lockedBody")}
-          </Text>
-          <Button
-            label={t("today.unlock")}
-            onPress={() => router.push("/paywall")}
-          />
-        </View>
-      ) : failed ? (
+      {failed ? (
         <Button
           label={t("common.retry", { defaultValue: "Try again" })}
           onPress={() => setRetry((n) => n + 1)}

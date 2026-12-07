@@ -12,7 +12,7 @@ import { invalidateFutureSelections } from '../domain/content/dailyCueService';
 import type { SelectionStore } from '../domain/content/types';
 import { validateCycleSettings, type CycleSettings } from '../domain/cycle/cycleEngine';
 import { toDateOnly } from '../domain/cycle/dateOnly';
-import { i18n, initialLanguage } from '../i18n';
+import { i18n, initialLanguage, storefrontLanguage } from '../i18n';
 import { ExpoNotificationBackend } from '../services/notifications/ExpoNotificationBackend';
 import { NotificationScheduler } from '../services/notifications/NotificationScheduler';
 import { stopDemoSession } from '../services/notifications/acceleratedDemo';
@@ -102,11 +102,18 @@ export function AppProvider({ children }: PropsWithChildren) {
     let disposed = false;
     void Promise.all([loadPreferences(), cycleProvider.get()]).then(async ([savedPreferences, savedCycle]) => {
       if (disposed) return;
-      const nextPreferences = savedPreferences ?? { ...defaultPreferences, language: initialLanguage };
+      const confirmed = savedPreferences?.cycleConfirmed === true && savedPreferences.onboardingComplete && savedCycle != null;
+      const nextPreferences: Preferences = {
+        ...(savedPreferences ?? defaultPreferences),
+        onboardingComplete: confirmed,
+        language: savedPreferences?.languageSource ? savedPreferences.language : await storefrontLanguage(),
+        languageSource: savedPreferences?.languageSource ?? 'storefront',
+      };
+      if (disposed) return;
       if (!activeQA()) await i18n.changeLanguage(nextPreferences.language);
       if (disposed) return;
       setPreferencesState(nextPreferences);
-      setCycleSettingsState(savedCycle);
+      setCycleSettingsState(confirmed ? savedCycle : null);
       setReady(true);
     }).catch(() => {
       if (!disposed) setInitializationError(true);
@@ -187,7 +194,8 @@ export function AppProvider({ children }: PropsWithChildren) {
 
   const updatePreferences = useCallback(async (update: Partial<Preferences>, rebuild = false) => {
     if (activeQA()) return internalQASession.updatePreferences(update);
-    const next = { ...preferences, ...update };
+    const next: Preferences = { ...preferences, ...update };
+    if (update.language) next.languageSource = 'manual';
     await savePreferences(next);
     setPreferencesState(next);
     if (update.language && !activeQA()) await i18n.changeLanguage(update.language as SupportedLanguage);

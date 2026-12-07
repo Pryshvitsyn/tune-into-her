@@ -1,6 +1,6 @@
 import DateTimePicker from '@react-native-community/datetimepicker';
 import { router } from 'expo-router';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Alert, Platform, Pressable, StyleSheet, Switch, useWindowDimensions, View } from 'react-native';
 
@@ -22,7 +22,6 @@ import { toDateOnly, type DateOnly } from '../src/domain/cycle/dateOnly';
 import { getDemoCopy } from '../src/i18n/acceleratedDemo';
 import { localeForLanguage } from '../src/i18n/locale';
 import releaseCopy from '../src/i18n/releaseCopy.json';
-import { useInterface } from '../src/i18n/useInterface';
 import { DestinationSphere } from '../src/intro/LaunchPresentation';
 import { type Palette } from '../src/theme';
 import { typographyForLanguage } from '../src/theme/typography';
@@ -35,27 +34,18 @@ export default function OnboardingScreenRoute() {
 
 function OnboardingScreen() {
   const { colors, dark } = useTheme();
-  const { preferences, cycleSettings, updatePreferences, setCycleSettings, now, qaActive, hasAccess } = useApp();
+  const { preferences, updatePreferences, setCycleSettings, now, qaActive, hasAccess } = useApp();
   const styles = makeStyles(colors);
   const type = typographyForLanguage(preferences.language);
   const { fontScale } = useWindowDimensions();
   const backHeight = Math.max(54, 24 * fontScale + 24);
   const { t } = useTranslation();
-  const c = useInterface();
   const [step, setStep] = useState(1);
   const [acknowledged, setAcknowledged] = useState(false);
-  const initialDraft = cycleDraftFromSaved(cycleSettings);
+  const initialDraft = cycleDraftFromSaved(null);
   const [date, setDate] = useState<DateOnly | null>(initialDraft.lastKnownPeriodStart);
   const [cycleLength, setCycleLength] = useState(initialDraft.typicalCycleLength);
   const [periodLength, setPeriodLength] = useState(initialDraft.typicalPeriodLength);
-  const draftTouched = useRef(false);
-  useEffect(() => {
-    if (draftTouched.current) return;
-    const saved = cycleDraftFromSaved(cycleSettings);
-    setDate(saved.lastKnownPeriodStart);
-    setCycleLength(saved.typicalCycleLength);
-    setPeriodLength(saved.typicalPeriodLength);
-  }, [cycleSettings]);
   const [reminderEnabled, setReminderEnabled] = useState(true);
   const [working, setWorking] = useState(false);
   const busy = useRef(false);
@@ -74,15 +64,16 @@ function OnboardingScreen() {
 
   const next = async () => {
     if (step === 2 && !acknowledged) { Alert.alert(t('onboarding.required')); return; }
-    if (step >= 3 && !settings) return;
-    if (step === 5 && settings) await setCycleSettings(settings);
-    setStep(current => Math.min(6, current + 1));
+    if (!settings) return;
+    if (step === 4) await setCycleSettings(settings);
+    setStep(current => Math.min(5, current + 1));
   };
   const finish = async () => {
+    if (!settings) return;
     let enabled = reminderEnabled;
     if (enabled && !qaActive) enabled = await notificationScheduler.requestPermission();
     await updatePreferences({
-      onboardingComplete: true, reminderEnabled: enabled,
+      onboardingComplete: true, cycleConfirmed: true, reminderEnabled: enabled,
       reminderHour: reminderTime.getHours(), reminderMinute: reminderTime.getMinutes(),
     }, true);
     router.replace(hasAccess ? '/today' : '/paywall');
@@ -90,27 +81,31 @@ function OnboardingScreen() {
   const advance = async () => {
     if (busy.current) return;
     busy.current = true; setWorking(true);
-    try { if (step === 6) await finish(); else await next(); }
+    try { if (step === 5) await finish(); else await next(); }
     catch { Alert.alert(t('cycle.saveError')); }
     finally { busy.current = false; setWorking(false); }
   };
 
   return <Screen footer={<View style={styles.footer}>
-    <Button label={t(working ? 'common.loading' : step === 6 ? 'onboarding.finish' : 'common.continue')}
-      disabled={working || (step >= 3 && !settings)} onPress={() => void advance()} />
+    <Button label={t(working ? 'common.loading' : step === 5 ? 'onboarding.finish' : 'common.continue')}
+      disabled={working || !settings} onPress={() => void advance()} />
     {step > 1 ? <Button label={t('common.back')} variant="ghost" disabled={working} onPress={() => setStep(step - 1)} />
       : <View accessible={false} style={[styles.backSpace, { minHeight: backHeight }]} />}
   </View>}>
-    <View style={styles.progressHeader} accessibilityRole="progressbar" accessibilityValue={{ min: 1, max: 6, now: step }}>
-      <Text style={[styles.progressLabel, type]}>{String(step).padStart(2, '0')} / 06</Text>
-      <View style={styles.progressTrack}><View style={[styles.progressFill, { width: `${step / 6 * 100}%` }]} /></View>
+    <View style={styles.progressHeader} accessibilityRole="progressbar" accessibilityValue={{ min: 1, max: 5, now: step }}>
+      <Text style={[styles.progressLabel, type]}>{String(step).padStart(2, '0')} / 05</Text>
+      <View style={styles.progressTrack}><View style={[styles.progressFill, { width: `${step / 5 * 100}%` }]} /></View>
     </View>
     {step === 1 ? <View style={styles.center}>
       <View accessible={false} style={styles.sphere}>
         <DestinationSphere style={{ width: 132, height: 132 }}><TuneIntoHerSphereV4 size={132} /></DestinationSphere>
       </View>
-      <Text style={[styles.hero, type]}>{t('onboarding.welcomeTitle')}</Text>
-      <Text style={[styles.subtitle, type]}>{`${c.mind} · ${c.support} · ${c.do}`}</Text>
+      <Text style={[styles.hero, type]}>{t('onboarding.dateTitle')}</Text>
+      <Text style={[styles.subtitle, type]}>{t('onboarding.dateBody')}</Text>
+      <View style={styles.picker}>
+        <CycleDateField value={date} maximumDate={now()} disabled={working}
+          onChange={setDate} />
+      </View>
       <View style={styles.language}>
         <LanguagePicker value={preferences.language} disabled={working} onConfirm={language => updatePreferences({ language })} />
       </View>
@@ -128,27 +123,19 @@ function OnboardingScreen() {
       </Pressable>
     </View> : null}
     {step === 3 ? <View style={styles.stack}>
-      <Text style={[styles.hero, type]}>{t('onboarding.dateTitle')}</Text>
-      <Text style={[styles.body, type]}>{t('onboarding.dateBody')}</Text>
-      <View style={styles.picker}>
-        <CycleDateField value={date} maximumDate={now()} disabled={working}
-          onChange={selected => { draftTouched.current = true; setDate(selected); }} />
-      </View>
-    </View> : null}
-    {step === 4 ? <View style={styles.stack}>
       <Text style={[styles.hero, type]}>{t('onboarding.typicalTitle')}</Text>
       <Text style={[styles.body, type]}>{t('onboarding.typicalBody')}</Text>
       <View>
-        <NumberStepper label={t('onboarding.cycleLength')} value={cycleLength} min={21} max={40} onChange={value => { draftTouched.current = true; setCycleLength(value); }} />
-        <NumberStepper label={t('onboarding.periodLength')} value={periodLength} min={2} max={10} onChange={value => { draftTouched.current = true; setPeriodLength(value); }} />
+        <NumberStepper label={t('onboarding.cycleLength')} value={cycleLength} min={21} max={40} onChange={setCycleLength} />
+        <NumberStepper label={t('onboarding.periodLength')} value={periodLength} min={2} max={10} onChange={setPeriodLength} />
       </View>
     </View> : null}
-    {step === 5 ? <View style={styles.preview}>
+    {step === 4 ? <View style={styles.preview}>
       <Text style={[styles.hero, type]}>{t('onboarding.previewTitle')}</Text>
       <Text style={[styles.body, type]}>{t('onboarding.previewBody')}</Text>
       {previewCue ? <AdviceBlocks advice={previewCue} date={toDateOnly(now())} presentation="onboarding" /> : null}
     </View> : null}
-    {step === 6 ? <View style={styles.stack}>
+    {step === 5 ? <View style={styles.stack}>
       <Text style={[styles.hero, type]}>{t('onboarding.reminderTitle')}</Text>
       <Text style={[styles.body, type]}>{t('onboarding.reminderBody')}</Text>
       <View style={styles.switchRow}>
