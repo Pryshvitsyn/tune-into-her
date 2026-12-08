@@ -27,6 +27,7 @@ it('keeps Today covered across a background round trip and restores it on the se
     'expo-router': { useFocusEffect() {}, useNavigation: () => ({ isFocused: () => true }) },
     'react-native-reanimated': { useSharedValue: (value: number) => ({ value }) },
     'react-native-safe-area-context': { useSafeAreaInsets: () => ({ top: 40, bottom: 30 }) },
+    './SphereIntroSurface': { SphereIntroSurface: 'LiveSphere' },
     './introSession': { hasConsumedAppIntro: () => true },
     './HomeTransitionContext': { useHomeTransition: () => ({ pauseDestination: false }) },
     './LaunchPresentation': { useLaunchPresentation: () => ({}) },
@@ -46,10 +47,15 @@ it('keeps Today covered across a background round trip and restores it on the se
   const button = (node: Node, id: string) => find(node, n => n.props.testID === id)!;
   let tree = render();
   tree.props.onLayout({ nativeEvent: { layout: { width: 375, height: 812 } } });
+  find(tree, n => n.type === 'View' && n.props.onLayout && n !== tree)!.props.onLayout({ nativeEvent: { layout: { x:20,y:200,width:335,height:150 } } });
   button(tree, 'today-sphere').props.onPress();
   foreground!('background'); tree = render();
   expect(button(tree, 'today-private-sphere').props.style.width).toBe(355);
+  expect(find(tree, n => n.type === 'LiveSphere')!.props.active).toBe(false);
   foreground!('active'); tree = render();
+  const live = find(tree, n => n.type === 'LiveSphere')!;
+  expect(live.props.active).toBe(true);
+  expect(live.props.target).toEqual({ x:187.5, y:411, radius:177.5 });
   expect(find(tree, n => n.props.accessibilityElementsHidden === true && n.props.pointerEvents === 'none')).toBeDefined();
   button(tree, 'today-private-sphere').props.onPress(); tree = render();
   expect(button(tree, 'today-private-sphere')).toBeUndefined();
