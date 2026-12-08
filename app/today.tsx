@@ -29,6 +29,8 @@ import { IntroLoading } from "../src/intro/IntroLoading";
 import { useLaunchPresentation } from "../src/intro/LaunchPresentation";
 import { introDateLabel } from "../src/intro/formatDate";
 import { useTheme } from "../src/theme/useTheme";
+const sphereNames = {"en": "Sphere", "ru": "Сфера", "uk": "Сфера", "it": "Sfera", "es": "Esfera", "fr": "Sphère", "de": "Kugel", "hi": "गोला", "zh-Hans": "球体", "ms": "Sfera", "mbf": "Bola"};
+
 export default function TodayScreenRoute() {
   const { dataScope } = useApp();
   return <TodayScreen key={dataScope} />;
@@ -44,7 +46,8 @@ function TodayScreen() {
   const entry = todayEntry({ ready, onboardingComplete: preferences.onboardingComplete, hasCycleSettings: Boolean(cycleSettings), hasAccess });
   const guidanceAllowed = entry === 'guidance';
   const [wallClock, setWallClock] = useState(now);
-  const clock = useMemo(() => qaActive ? now() : wallClock, [now, qaActive, wallClock]);
+  const [privateClock, setPrivateClock] = useState<Date | null>(null);
+  const clock = useMemo(() => privateClock ?? (qaActive ? now() : wallClock), [now, privateClock, qaActive, wallClock]);
   const { localDate, adviceDate: today, estimate, guidanceEstimate } = useMemo(
     () => cycleToday(cycleSettings, clock), [cycleSettings, clock],
   );
@@ -127,6 +130,7 @@ function TodayScreen() {
     const privacyNote = dailyReminders(today, preferences.language).find(item => item.id === 'periodPrivacy');
     return <AnimatedToday
       dark={dark}
+      onPrivacyChange={hidden => setPrivateClock(hidden ? clock : null)}
       dateLine={[
         introDateLabel(localDate, preferences.language),
         estimate.requiresPeriodConfirmation ? "" : t("today.day", { day: estimate.estimatedCycleDay }),
@@ -142,6 +146,7 @@ function TodayScreen() {
       gratitude={gratitudeForCue(current.id, preferences.language)}
       disclosure={(qaActive || entitlement.isMock) ? t("paywall.mock") : undefined}
       labels={{
+        sphere:sphereNames[preferences.language],
         info:t("today.learnMore"),
         update:t("today.update"),
         settings:t("today.settings"),

@@ -1,7 +1,6 @@
-import DateTimePicker from '@react-native-community/datetimepicker';
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { AccessibilityInfo, findNodeHandle, Modal, Platform, Pressable, ScrollView, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, findNodeHandle, Modal, Pressable, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { useApp } from '../context/AppContext';
@@ -9,9 +8,9 @@ import { dateOnlyToLocalDate, toDateOnly, type DateOnly } from '../domain/cycle/
 import { localeForLanguage } from '../i18n/locale';
 import { useTheme } from '../theme/useTheme';
 
-import { AndroidDateTimePicker } from './AndroidDateTimePicker';
 import { AppText } from './AppText';
 import { Button } from './Button';
+import { CycleCalendar } from './CycleCalendar';
 
 /** Keep calendar days in local date-only format, including while the sheet is open. */
 export function CycleDateField({ value, onChange, maximumDate, disabled = false }: {
@@ -21,9 +20,10 @@ export function CycleDateField({ value, onChange, maximumDate, disabled = false 
   disabled?: boolean;
 }) {
   const { t } = useTranslation();
-  const { dark, colors } = useTheme();
+  const { colors } = useTheme();
   const { preferences } = useApp();
   const [draft, setDraft] = useState<DateOnly | null>(null);
+  const [open, setOpen] = useState(false);
   const trigger = useRef<View>(null);
   const heading = useRef<React.ComponentRef<typeof AppText>>(null);
   const insets = useSafeAreaInsets();
@@ -32,14 +32,12 @@ export function CycleDateField({ value, onChange, maximumDate, disabled = false 
   const label = value ? dateOnlyToLocalDate(value).toLocaleDateString(locale, {
     day: 'numeric', month: 'long', year: 'numeric',
   }) : t('picker.selectDate');
-  const cancel = () => setDraft(null);
+  const cancel = () => setOpen(false);
   const confirm = (day: DateOnly) => {
     if (day > lastDay) return;
     onChange(day);
     cancel();
   };
-  // A local noon on today's date can fall after the picker's maximum instant.
-  const candidate = draft ? new Date(Math.min(dateOnlyToLocalDate(draft).getTime(), maximumDate.getTime())) : null;
   const focus = (target: Parameters<typeof findNodeHandle>[0]) => {
     const tag = target && findNodeHandle(target);
     if (tag) AccessibilityInfo.setAccessibilityFocus(tag);
@@ -47,14 +45,12 @@ export function CycleDateField({ value, onChange, maximumDate, disabled = false 
 
   return <View style={styles.field}>
     <Pressable ref={trigger} accessibilityRole="button" accessibilityLabel={t('cycle.lastPeriod') + ': ' + label}
-      accessibilityState={{ expanded: draft !== null, disabled }} testID="cycle-date-open"
-      disabled={disabled} onPress={() => setDraft(value && value < lastDay ? value : lastDay)}
+      accessibilityState={{ expanded: open, disabled }} testID="cycle-date-open"
+      disabled={disabled} onPress={() => { setDraft(value && value <= lastDay ? value : null); setOpen(true); }}
       style={[styles.trigger, { borderColor: colors.border }]}>
       <AppText style={[styles.triggerLabel, { color: colors.primary }]}>{label}</AppText>
     </Pressable>
-    {candidate && Platform.OS === 'android' ? <AndroidDateTimePicker mode="date" value={candidate}
-      maximumDate={maximumDate} language={preferences.language} onConfirm={date => confirm(toDateOnly(date))} onCancel={cancel} /> : null}
-    {Platform.OS !== 'android' ? <Modal visible={draft !== null} transparent animationType="none"
+    {open && <Modal visible transparent animationType="none"
       onRequestClose={cancel} onShow={() => focus(heading.current)} onDismiss={() => focus(trigger.current)}>
       <View style={[styles.backdrop, { paddingTop: insets.top + 8 }]}>
         <Pressable accessible={false} style={StyleSheet.absoluteFill} onPress={cancel} />
@@ -63,9 +59,7 @@ export function CycleDateField({ value, onChange, maximumDate, disabled = false 
           <ScrollView bounces={false} contentContainerStyle={styles.sheetBody}>
             <AppText ref={heading} accessibilityRole="header" style={[styles.title, { color: colors.text }]}>{t('cycle.lastPeriod')}</AppText>
             <AppText style={[styles.help, { color: colors.secondary }]}>{t('picker.dateHelp')}</AppText>
-            {candidate ? <DateTimePicker themeVariant={dark ? 'dark' : 'light'} value={candidate}
-              mode="date" display="inline" locale={locale} maximumDate={maximumDate} style={styles.calendar}
-              onChange={(_, date) => { if (date && toDateOnly(date) <= lastDay) setDraft(toDateOnly(date)); }} /> : null}
+            <CycleCalendar compact picker={{ initial: value, selected: draft, maximum: lastDay, onSelect: day => { if (day <= lastDay) setDraft(day); } }} />
             <View style={styles.actions}>
               <Button testID="cycle-date-cancel" variant="ghost" label={t('common.cancel')} onPress={cancel} />
               <Button testID="cycle-date-done" label={t('common.done')} disabled={!draft || draft > lastDay}
@@ -74,7 +68,7 @@ export function CycleDateField({ value, onChange, maximumDate, disabled = false 
           </ScrollView>
         </View>
       </View>
-    </Modal> : null}
+    </Modal>}
   </View>;
 }
 
@@ -86,7 +80,7 @@ const styles = StyleSheet.create({
   sheet: { maxHeight: '100%', width: '100%', maxWidth: 480, alignSelf: 'center', borderTopLeftRadius: 24, borderTopRightRadius: 24, overflow: 'hidden' },
   help: { textAlign: 'center', fontSize: 16, lineHeight: 21, paddingHorizontal: 12 },
   calendar: { alignSelf: 'stretch' },
-  sheetBody: { paddingVertical: 8, gap: 6 },
+  sheetBody: { paddingVertical: 12, paddingHorizontal: 12, gap: 10 },
   title: { textAlign: 'center', fontSize: 20, lineHeight: 26, marginHorizontal: 8, marginVertical: 6 },
   actions: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-evenly' },
 });

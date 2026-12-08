@@ -1,5 +1,7 @@
 # PRODUCT SNAPSHOT
 
+Internal build 6 uses the Cycle month grid for date entry and a tap-to-hide sphere on Today. The Today layout and the eleven editorial banks use revised spacing and wording.
+
 Internal build 5 revises Today spacing and reduces the sphere. After review of the 318 English source lines, the sandbox uses 17 editorial combinations across the existing 11 locales. This is a short TestFlight review set. A replacement 90-day editorial reserve and physical device review remain open.
 
 

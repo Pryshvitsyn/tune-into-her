@@ -1,5 +1,7 @@
 # TASKS
 
+Build 6 device check: open setup and edit date, verify cancellation, toggle the sphere twice with a background/foreground round trip, and inspect Today with large text. Signing and TestFlight processing require the configured Mac.
+
 Internal build 5 revises Today spacing and reduces the sphere. After review of the 318 English source lines, the sandbox uses 17 editorial combinations across the existing 11 locales. This is a short TestFlight review set. A replacement 90-day editorial reserve and physical device review remain open.
 
 
