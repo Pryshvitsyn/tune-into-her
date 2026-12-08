@@ -1,7 +1,7 @@
 {
   "menstrual_001": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "menstrual_002": {
@@ -11,23 +11,23 @@
   },
   "menstrual_003": {
     "cue": "Selesaikan bahagian cucian anda, termasuk melipat dan menyimpan pakaian.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
   "menstrual_004": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Ulang maksud yang anda dengar dan semak sama ada anda faham dengan betul.",
     "context": "Pastikan tanggungjawab anda jelas dan boleh diurus."
   },
   "menstrual_005": {
     "cue": "Sediakan sarapan jika dia mahu, kemudian kemaskan semuanya.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "menstrual_006": {
     "cue": "Sediakan barang anda untuk esok supaya pagi kurang kelam-kabut.",
     "support": "Tanya sama ada dia mahu ditemani atau masa bersendirian.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "menstrual_007": {
     "cue": "Buang sampah dan gantikan beg sampah.",
@@ -36,16 +36,16 @@
   },
   "menstrual_008": {
     "cue": "Kosongkan satu permukaan bersama tanpa mengalihkan barang peribadinya.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Perubahan rancangan tidak perlu dijelaskan dengan hormon."
   },
   "menstrual_009": {
     "cue": "Tawarkan untuk mengurus satu urusan yang dipersetujui.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "menstrual_010": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
     "support": "Tanya sama ada dia mahu dipeluk dan terima apa-apa jawapan dengan mesra.",
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
@@ -61,7 +61,7 @@
   },
   "menstrual_013": {
     "cue": "Selesaikan bahagian kerja rumah anda supaya dia boleh berehat jika mahu.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "menstrual_014": {
@@ -80,8 +80,8 @@
     "context": "Siapkan tugas tanpa menyerahkan urusan mengaturnya kepada dia."
   },
   "menstrual_017": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "menstrual_018": {
@@ -91,7 +91,7 @@
   },
   "menstrual_019": {
     "cue": "Cadangkan dua pilihan makan malam yang mudah dan tanya pilihannya.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "menstrual_020": {
@@ -105,7 +105,7 @@
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "menstrual_022": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Kongsi satu perkara yang anda hargai tentang masa bersama.",
     "context": "Jangan jadikan bantuan sebagai tuntutan pujian atau keintiman."
   },
@@ -121,26 +121,26 @@
   },
   "menstrual_025": {
     "cue": "Jika dia mahu produk haid, semak produk pilihannya dan belikan yang tepat.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "menstrual_026": {
-    "cue": "Tawarkan membuang sampah bilik mandi dengan berhati-hati; jaga privasinya.",
+    "cue": "Tawarkan membuang sampah bilik mandi dengan berhati-hati;\njaga privasinya.",
     "support": "Letakkan telefon dan dengar tanpa merancang jawapan.",
     "context": "Jangan kongsi maklumat kitarannya tanpa persetujuan."
   },
   "menstrual_027": {
-    "cue": "Jika dia menyatakan rasa tidak selesa, tawarkan barang keselesaan biasanya; jika tidak, buat kerja biasa.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "cue": "Jika dia menyatakan rasa tidak selesa, tawarkan barang keselesaan biasanya;\njika tidak, buat kerja biasa.",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
   "menstrual_028": {
-    "cue": "Tanya sama ada hidangan ringkas membantu semasa haid; ikut seleranya yang sebenar.",
+    "cue": "Tanya sama ada hidangan ringkas membantu semasa haid;\nikut seleranya yang sebenar.",
     "support": "Ulang maksud yang anda dengar dan semak sama ada anda faham dengan betul.",
     "context": "Pastikan tanggungjawab anda jelas dan boleh diurus."
   },
   "menstrual_029": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Tanya sama ada dia mahu dipeluk dan terima apa-apa jawapan dengan mesra.",
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
@@ -155,8 +155,8 @@
     "context": "Pilihan berbeza tidak bermakna salah seorang bersalah."
   },
   "menstrual_032": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "menstrual_033": {
@@ -176,7 +176,7 @@
   },
   "menstrual_036": {
     "cue": "Kosongkan satu permukaan bersama tanpa mengalihkan barang peribadinya.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "menstrual_037": {
@@ -185,8 +185,8 @@
     "context": "Tindakan kecil yang boleh diharap lebih bernilai daripada janji besar."
   },
   "menstrual_038": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "menstrual_039": {
@@ -216,17 +216,17 @@
   },
   "menstrual_044": {
     "cue": "Periksa bekalan bilik mandi yang dikongsi dan tambah yang hampir habis.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "menstrual_045": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
     "support": "Letakkan telefon dan dengar tanpa merancang jawapan.",
     "context": "Jangan kongsi maklumat kitarannya tanpa persetujuan."
   },
   "menstrual_046": {
     "cue": "Cadangkan berjalan sebentar di laluan mudah dengan kebebasan untuk menolak.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
   "menstrual_047": {
@@ -236,27 +236,27 @@
   },
   "menstrual_048": {
     "cue": "Selesaikan satu urusan pentadbiran yang menjadi tanggungjawab anda.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "menstrual_049": {
     "cue": "Kemaskan kasut dan barang anda di pintu masuk.",
     "support": "Tanya sama ada dia mahu ditemani atau masa bersendirian.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "menstrual_050": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Sebut usaha yang anda perhatikan dan ucapkan terima kasih secara khusus.",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "menstrual_051": {
     "cue": "Tawarkan menyediakan snek atau bekal mengikut citarasanya.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Perubahan rancangan tidak perlu dijelaskan dengan hormon."
   },
   "menstrual_052": {
     "cue": "Selesaikan satu janji kecil dan beritahu bahawa ia sudah siap.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "menstrual_053": {
@@ -265,23 +265,23 @@
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
   "menstrual_054": {
-    "cue": "Tawarkan membuang sampah bilik mandi dengan berhati-hati; jaga privasinya.",
+    "cue": "Tawarkan membuang sampah bilik mandi dengan berhati-hati;\njaga privasinya.",
     "support": "Tanya apa yang dia mahu anda ingat untuk lain kali.",
     "context": "Jika tersalah faham, tanya dengan tenang dan jangan meneka niat."
   },
   "menstrual_055": {
-    "cue": "Jika dia menyatakan rasa tidak selesa, tawarkan barang keselesaan biasanya; jika tidak, buat kerja biasa.",
+    "cue": "Jika dia menyatakan rasa tidak selesa, tawarkan barang keselesaan biasanya;\njika tidak, buat kerja biasa.",
     "support": "Akui perasaannya tanpa menentukan bagaimana dia patut berasa.",
     "context": "Pilihan berbeza tidak bermakna salah seorang bersalah."
   },
   "menstrual_056": {
-    "cue": "Tanya sama ada hidangan ringkas membantu semasa haid; ikut seleranya yang sebenar.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "cue": "Tanya sama ada hidangan ringkas membantu semasa haid;\nikut seleranya yang sebenar.",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "menstrual_057": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "menstrual_058": {
@@ -295,7 +295,7 @@
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "menstrual_060": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Kongsi satu perkara yang anda hargai tentang masa bersama.",
     "context": "Jangan jadikan bantuan sebagai tuntutan pujian atau keintiman."
   },
@@ -311,7 +311,7 @@
   },
   "menstrual_063": {
     "cue": "Buang sampah dan gantikan beg sampah.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "menstrual_064": {
@@ -321,23 +321,23 @@
   },
   "menstrual_065": {
     "cue": "Tawarkan untuk mengurus satu urusan yang dipersetujui.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
   "menstrual_066": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
     "support": "Ulang maksud yang anda dengar dan semak sama ada anda faham dengan betul.",
     "context": "Pastikan tanggungjawab anda jelas dan boleh diurus."
   },
   "menstrual_067": {
     "cue": "Tawarkan air atau minuman biasa dan biarkan dia memilih.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "menstrual_068": {
     "cue": "Urus butiran perjalanan yang dipersetujui, termasuk perjalanan pulang.",
     "support": "Tanya sama ada dia mahu ditemani atau masa bersendirian.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "menstrual_069": {
     "cue": "Selesaikan bahagian kerja rumah anda supaya dia boleh berehat jika mahu.",
@@ -346,12 +346,12 @@
   },
   "menstrual_070": {
     "cue": "Baiki satu masalah kecil di rumah yang anda sudah bersetuju untuk uruskan.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Perubahan rancangan tidak perlu dijelaskan dengan hormon."
   },
   "menstrual_071": {
     "cue": "Simpan lebihan makanan dan sediakan dapur untuk hidangan seterusnya.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "menstrual_072": {
@@ -360,7 +360,7 @@
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
   "menstrual_073": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
     "support": "Tanya apa yang dia mahu anda ingat untuk lain kali.",
     "context": "Jika tersalah faham, tanya dengan tenang dan jangan meneka niat."
   },
@@ -371,7 +371,7 @@
   },
   "menstrual_075": {
     "cue": "Cadangkan dua pilihan makan malam yang mudah dan tanya pilihannya.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "menstrual_076": {
@@ -385,13 +385,13 @@
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
   "menstrual_078": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Ucapkan terima kasih atas perkara harian yang sering tidak disedari.",
     "context": "Siapkan tugas tanpa menyerahkan urusan mengaturnya kepada dia."
   },
   "menstrual_079": {
     "cue": "Tawarkan menyediakan snek atau bekal mengikut citarasanya.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "menstrual_080": {
@@ -401,52 +401,52 @@
   },
   "menstrual_081": {
     "cue": "Jika dia mahu produk haid, semak produk pilihannya dan belikan yang tepat.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "menstrual_082": {
-    "cue": "Tawarkan membuang sampah bilik mandi dengan berhati-hati; jaga privasinya.",
+    "cue": "Tawarkan membuang sampah bilik mandi dengan berhati-hati;\njaga privasinya.",
     "support": "Tanya sama ada dia mahu kata-kata yang menenangkan atau masa untuk berfikir.",
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "menstrual_083": {
-    "cue": "Jika dia menyatakan rasa tidak selesa, tawarkan barang keselesaan biasanya; jika tidak, buat kerja biasa.",
+    "cue": "Jika dia menyatakan rasa tidak selesa, tawarkan barang keselesaan biasanya;\njika tidak, buat kerja biasa.",
     "support": "Ingatkan satu ketika perhatiannya memberi makna kepada anda.",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "menstrual_084": {
-    "cue": "Tanya sama ada hidangan ringkas membantu semasa haid; ikut seleranya yang sebenar.",
+    "cue": "Tanya sama ada hidangan ringkas membantu semasa haid;\nikut seleranya yang sebenar.",
     "support": "Kongsi satu perkara yang anda hargai tentang masa bersama.",
     "context": "Jangan jadikan bantuan sebagai tuntutan pujian atau keintiman."
   },
   "menstrual_085": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Ulang maksud yang anda dengar dan semak sama ada anda faham dengan betul.",
     "context": "Pastikan tanggungjawab anda jelas dan boleh diurus."
   },
   "menstrual_086": {
     "cue": "Basuh dan simpan pinggan tanpa meninggalkan langkah terakhir kepadanya.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "menstrual_087": {
     "cue": "Selesaikan bahagian cucian anda, termasuk melipat dan menyimpan pakaian.",
     "support": "Tanya sama ada dia mahu ditemani atau masa bersendirian.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "menstrual_088": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Sebut usaha yang anda perhatikan dan ucapkan terima kasih secara khusus.",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "menstrual_089": {
     "cue": "Sediakan sarapan jika dia mahu, kemudian kemaskan semuanya.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Perubahan rancangan tidak perlu dijelaskan dengan hormon."
   },
   "menstrual_090": {
     "cue": "Sediakan barang anda untuk esok supaya pagi kurang kelam-kabut.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "menstrual_091": {
@@ -465,8 +465,8 @@
     "context": "Pilihan berbeza tidak bermakna salah seorang bersalah."
   },
   "menstrual_094": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "menstrual_095": {
@@ -486,7 +486,7 @@
   },
   "menstrual_098": {
     "cue": "Baiki satu masalah kecil di rumah yang anda sudah bersetuju untuk uruskan.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "menstrual_099": {
@@ -496,17 +496,17 @@
   },
   "menstrual_100": {
     "cue": "Periksa bekalan bilik mandi yang dikongsi dan tambah yang hampir habis.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "follicular_001": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Pilihan berbeza tidak bermakna salah seorang bersalah."
   },
   "follicular_002": {
     "cue": "Basuh dan simpan pinggan tanpa meninggalkan langkah terakhir kepadanya.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "follicular_003": {
@@ -515,7 +515,7 @@
     "context": "Jangan jadikan pengalaman peribadinya sebagai bahan jenaka."
   },
   "follicular_004": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Tanya apa yang dia mahu anda ingat untuk lain kali.",
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
@@ -526,7 +526,7 @@
   },
   "follicular_006": {
     "cue": "Sediakan barang anda untuk esok supaya pagi kurang kelam-kabut.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "follicular_007": {
@@ -545,8 +545,8 @@
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "follicular_010": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "follicular_011": {
@@ -556,7 +556,7 @@
   },
   "follicular_012": {
     "cue": "Urus butiran perjalanan yang dipersetujui, termasuk perjalanan pulang.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Tanya satu soalan yang jelas dan bukannya bertanya berulang kali."
   },
   "follicular_013": {
@@ -580,23 +580,23 @@
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
   "follicular_017": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
     "support": "Nyatakan masa anda boleh berbual dan lapangkan waktu itu.",
     "context": "Pastikan tanggungjawab anda jelas dan boleh diurus."
   },
   "follicular_018": {
     "cue": "Cadangkan berjalan sebentar di laluan mudah dengan kebebasan untuk menolak.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "follicular_019": {
     "cue": "Cadangkan dua pilihan makan malam yang mudah dan tanya pilihannya.",
     "support": "Letakkan telefon dan dengar tanpa merancang jawapan.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "follicular_020": {
     "cue": "Selesaikan satu urusan pentadbiran yang menjadi tanggungjawab anda.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "follicular_021": {
@@ -605,8 +605,8 @@
     "context": "Perubahan rancangan tidak perlu dijelaskan dengan hormon."
   },
   "follicular_022": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "follicular_023": {
@@ -621,16 +621,16 @@
   },
   "follicular_025": {
     "cue": "Tawarkan satu langkah kecil untuk projek pilihannya tanpa menganggap tenaganya bertambah.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Pilihan berbeza tidak bermakna salah seorang bersalah."
   },
   "follicular_026": {
     "cue": "Cadangkan aktiviti yang dia suka dan biarkan dia menentukan rentaknya.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "follicular_027": {
-    "cue": "Tanya sama ada dia mahu merancang untuk keluar; duduk di rumah juga baik.",
+    "cue": "Tanya sama ada dia mahu merancang untuk keluar;\nduduk di rumah juga baik.",
     "support": "Tanya sama ada dia mahu dipeluk dan terima apa-apa jawapan dengan mesra.",
     "context": "Jangan jadikan pengalaman peribadinya sebagai bahan jenaka."
   },
@@ -640,8 +640,8 @@
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
   "follicular_029": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "follicular_030": {
@@ -651,11 +651,11 @@
   },
   "follicular_031": {
     "cue": "Selesaikan bahagian cucian anda, termasuk melipat dan menyimpan pakaian.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Tanya satu soalan yang jelas dan bukannya bertanya berulang kali."
   },
   "follicular_032": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Tanya sama ada dia mahu kata-kata yang menenangkan atau masa untuk berfikir.",
     "context": "Anda boleh menyokong tanpa mengambil alih keputusannya."
   },
@@ -681,17 +681,17 @@
   },
   "follicular_037": {
     "cue": "Tawarkan untuk mengurus satu urusan yang dipersetujui.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "follicular_038": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
     "support": "Letakkan telefon dan dengar tanpa merancang jawapan.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "follicular_039": {
     "cue": "Tawarkan air atau minuman biasa dan biarkan dia memilih.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "follicular_040": {
@@ -701,7 +701,7 @@
   },
   "follicular_041": {
     "cue": "Selesaikan bahagian kerja rumah anda supaya dia boleh berehat jika mahu.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "follicular_042": {
@@ -716,12 +716,12 @@
   },
   "follicular_044": {
     "cue": "Periksa bekalan bilik mandi yang dikongsi dan tambah yang hampir habis.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Pilihan berbeza tidak bermakna salah seorang bersalah."
   },
   "follicular_045": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "follicular_046": {
@@ -741,11 +741,11 @@
   },
   "follicular_049": {
     "cue": "Kemaskan kasut dan barang anda di pintu masuk.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "follicular_050": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Tanya sama ada dia mahu anda bertanya lagi nanti atau menunggu dia memulakan.",
     "context": "Tindakan kecil yang boleh diharap lebih bernilai daripada janji besar."
   },
@@ -761,7 +761,7 @@
   },
   "follicular_053": {
     "cue": "Tawarkan satu langkah kecil untuk projek pilihannya tanpa menganggap tenaganya bertambah.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "follicular_054": {
@@ -770,8 +770,8 @@
     "context": "Jangan jadikan bantuan sebagai tuntutan pujian atau keintiman."
   },
   "follicular_055": {
-    "cue": "Tanya sama ada dia mahu merancang untuk keluar; duduk di rumah juga baik.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "cue": "Tanya sama ada dia mahu merancang untuk keluar;\nduduk di rumah juga baik.",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Tanya satu soalan yang jelas dan bukannya bertanya berulang kali."
   },
   "follicular_056": {
@@ -780,13 +780,13 @@
     "context": "Anda boleh menyokong tanpa mengambil alih keputusannya."
   },
   "follicular_057": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Letakkan telefon dan dengar tanpa merancang jawapan.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "follicular_058": {
     "cue": "Basuh dan simpan pinggan tanpa meninggalkan langkah terakhir kepadanya.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "follicular_059": {
@@ -795,8 +795,8 @@
     "context": "Perubahan rancangan tidak perlu dijelaskan dengan hormon."
   },
   "follicular_060": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "follicular_061": {
@@ -811,12 +811,12 @@
   },
   "follicular_063": {
     "cue": "Buang sampah dan gantikan beg sampah.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Pilihan berbeza tidak bermakna salah seorang bersalah."
   },
   "follicular_064": {
     "cue": "Kosongkan satu permukaan bersama tanpa mengalihkan barang peribadinya.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "follicular_065": {
@@ -825,7 +825,7 @@
     "context": "Jangan jadikan pengalaman peribadinya sebagai bahan jenaka."
   },
   "follicular_066": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
     "support": "Tanya apa yang dia mahu anda ingat untuk lain kali.",
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
@@ -836,7 +836,7 @@
   },
   "follicular_068": {
     "cue": "Urus butiran perjalanan yang dipersetujui, termasuk perjalanan pulang.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "follicular_069": {
@@ -856,17 +856,17 @@
   },
   "follicular_072": {
     "cue": "Periksa bekalan bilik mandi yang dikongsi dan tambah yang hampir habis.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "follicular_073": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
     "support": "Biarkan dia menghabiskan ayat sebelum soalan seterusnya.",
     "context": "Jangan jadikan bantuan sebagai tuntutan pujian atau keintiman."
   },
   "follicular_074": {
     "cue": "Cadangkan berjalan sebentar di laluan mudah dengan kebebasan untuk menolak.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Tanya satu soalan yang jelas dan bukannya bertanya berulang kali."
   },
   "follicular_075": {
@@ -885,7 +885,7 @@
     "context": "Jangan kongsi maklumat kitarannya tanpa persetujuan."
   },
   "follicular_078": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Tanya jenis bantuan yang dia tidak mahu hari ini.",
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
@@ -896,31 +896,31 @@
   },
   "follicular_080": {
     "cue": "Selesaikan satu janji kecil dan beritahu bahawa ia sudah siap.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "follicular_081": {
     "cue": "Tawarkan satu langkah kecil untuk projek pilihannya tanpa menganggap tenaganya bertambah.",
     "support": "Letakkan telefon dan dengar tanpa merancang jawapan.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "follicular_082": {
     "cue": "Cadangkan aktiviti yang dia suka dan biarkan dia menentukan rentaknya.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "follicular_083": {
-    "cue": "Tanya sama ada dia mahu merancang untuk keluar; duduk di rumah juga baik.",
+    "cue": "Tanya sama ada dia mahu merancang untuk keluar;\nduduk di rumah juga baik.",
     "support": "Ulang maksud yang anda dengar dan semak sama ada anda faham dengan betul.",
     "context": "Perubahan rancangan tidak perlu dijelaskan dengan hormon."
   },
   "follicular_084": {
     "cue": "Beri ruang untuk hobinya dengan menyiapkan kerja rumah anda.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "follicular_085": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Tanya apa yang dia mahu anda ingat untuk lain kali.",
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
@@ -931,11 +931,11 @@
   },
   "follicular_087": {
     "cue": "Selesaikan bahagian cucian anda, termasuk melipat dan menyimpan pakaian.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "follicular_088": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Tanya sama ada dia mahu anda bertanya lagi nanti atau menunggu dia memulakan.",
     "context": "Tindakan kecil yang boleh diharap lebih bernilai daripada janji besar."
   },
@@ -951,7 +951,7 @@
   },
   "follicular_091": {
     "cue": "Buang sampah dan gantikan beg sampah.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "follicular_092": {
@@ -961,11 +961,11 @@
   },
   "follicular_093": {
     "cue": "Tawarkan untuk mengurus satu urusan yang dipersetujui.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Tanya satu soalan yang jelas dan bukannya bertanya berulang kali."
   },
   "follicular_094": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
     "support": "Tanya sama ada dia mahu kata-kata yang menenangkan atau masa untuk berfikir.",
     "context": "Anda boleh menyokong tanpa mengambil alih keputusannya."
   },
@@ -991,17 +991,17 @@
   },
   "follicular_099": {
     "cue": "Simpan lebihan makanan dan sediakan dapur untuk hidangan seterusnya.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "follicular_100": {
     "cue": "Periksa bekalan bilik mandi yang dikongsi dan tambah yang hampir habis.",
     "support": "Letakkan telefon dan dengar tanpa merancang jawapan.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "follicular_101": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "follicular_102": {
@@ -1011,7 +1011,7 @@
   },
   "follicular_103": {
     "cue": "Cadangkan dua pilihan makan malam yang mudah dan tanya pilihannya.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "follicular_104": {
@@ -1020,7 +1020,7 @@
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
   "mid_cycle_001": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Sebut satu sifat yang anda kagumi dan contoh baru-baru ini.",
     "context": "Tanya satu soalan yang jelas dan bukannya bertanya berulang kali."
   },
@@ -1031,17 +1031,17 @@
   },
   "mid_cycle_003": {
     "cue": "Selesaikan bahagian cucian anda, termasuk melipat dan menyimpan pakaian.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "mid_cycle_004": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Biarkan dia menghabiskan ayat sebelum soalan seterusnya.",
     "context": "Jangan kongsi maklumat kitarannya tanpa persetujuan."
   },
   "mid_cycle_005": {
     "cue": "Sediakan sarapan jika dia mahu, kemudian kemaskan semuanya.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
   "mid_cycle_006": {
@@ -1057,7 +1057,7 @@
   "mid_cycle_008": {
     "cue": "Kosongkan satu permukaan bersama tanpa mengalihkan barang peribadinya.",
     "support": "Kongsi satu perkara yang anda hargai tentang masa bersama.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "mid_cycle_009": {
     "cue": "Tawarkan untuk mengurus satu urusan yang dipersetujui.",
@@ -1065,13 +1065,13 @@
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "mid_cycle_010": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
     "support": "Nyatakan masa anda boleh berbual dan lapangkan waktu itu.",
     "context": "Perubahan rancangan tidak perlu dijelaskan dengan hormon."
   },
   "mid_cycle_011": {
     "cue": "Tawarkan air atau minuman biasa dan biarkan dia memilih.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "mid_cycle_012": {
@@ -1081,7 +1081,7 @@
   },
   "mid_cycle_013": {
     "cue": "Selesaikan bahagian kerja rumah anda supaya dia boleh berehat jika mahu.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Jika tersalah faham, tanya dengan tenang dan jangan meneka niat."
   },
   "mid_cycle_014": {
@@ -1091,7 +1091,7 @@
   },
   "mid_cycle_015": {
     "cue": "Simpan lebihan makanan dan sediakan dapur untuk hidangan seterusnya.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "mid_cycle_016": {
@@ -1100,18 +1100,18 @@
     "context": "Jangan jadikan pengalaman peribadinya sebagai bahan jenaka."
   },
   "mid_cycle_017": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
     "support": "Sebut usaha yang anda perhatikan dan ucapkan terima kasih secara khusus.",
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
   "mid_cycle_018": {
     "cue": "Cadangkan berjalan sebentar di laluan mudah dengan kebebasan untuk menolak.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Siapkan tugas tanpa menyerahkan urusan mengaturnya kepada dia."
   },
   "mid_cycle_019": {
     "cue": "Cadangkan dua pilihan makan malam yang mudah dan tanya pilihannya.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "mid_cycle_020": {
@@ -1125,13 +1125,13 @@
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "mid_cycle_022": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Akui perasaannya tanpa menentukan bagaimana dia patut berasa.",
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "mid_cycle_023": {
     "cue": "Tawarkan menyediakan snek atau bekal mengikut citarasanya.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "mid_cycle_024": {
@@ -1145,13 +1145,13 @@
     "context": "Tanya satu soalan yang jelas dan bukannya bertanya berulang kali."
   },
   "mid_cycle_026": {
-    "cue": "Tanya jenis kemesraan yang dia mahu; malam yang tenang juga jawapan yang lengkap.",
+    "cue": "Tanya jenis kemesraan yang dia mahu;\nmalam yang tenang juga jawapan yang lengkap.",
     "support": "Ucapkan terima kasih atas perkara harian yang sering tidak disedari.",
     "context": "Anda boleh menyokong tanpa mengambil alih keputusannya."
   },
   "mid_cycle_027": {
     "cue": "Bantu mengatur janji temu yang anda berdua mahu, dengan ruang mengubah rancangan.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "mid_cycle_028": {
@@ -1160,13 +1160,13 @@
     "context": "Jangan kongsi maklumat kitarannya tanpa persetujuan."
   },
   "mid_cycle_029": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Nyatakan masa anda boleh berbual dan lapangkan waktu itu.",
     "context": "Perubahan rancangan tidak perlu dijelaskan dengan hormon."
   },
   "mid_cycle_030": {
     "cue": "Basuh dan simpan pinggan tanpa meninggalkan langkah terakhir kepadanya.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "mid_cycle_031": {
@@ -1175,8 +1175,8 @@
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
   "mid_cycle_032": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Jika tersalah faham, tanya dengan tenang dan jangan meneka niat."
   },
   "mid_cycle_033": {
@@ -1186,7 +1186,7 @@
   },
   "mid_cycle_034": {
     "cue": "Sediakan barang anda untuk esok supaya pagi kurang kelam-kabut.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "mid_cycle_035": {
@@ -1201,12 +1201,12 @@
   },
   "mid_cycle_037": {
     "cue": "Tawarkan untuk mengurus satu urusan yang dipersetujui.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Siapkan tugas tanpa menyerahkan urusan mengaturnya kepada dia."
   },
   "mid_cycle_038": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "mid_cycle_039": {
@@ -1226,7 +1226,7 @@
   },
   "mid_cycle_042": {
     "cue": "Baiki satu masalah kecil di rumah yang anda sudah bersetuju untuk uruskan.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "mid_cycle_043": {
@@ -1240,13 +1240,13 @@
     "context": "Tanya satu soalan yang jelas dan bukannya bertanya berulang kali."
   },
   "mid_cycle_045": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
     "support": "Ucapkan terima kasih atas perkara harian yang sering tidak disedari.",
     "context": "Anda boleh menyokong tanpa mengambil alih keputusannya."
   },
   "mid_cycle_046": {
     "cue": "Cadangkan berjalan sebentar di laluan mudah dengan kebebasan untuk menolak.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "mid_cycle_047": {
@@ -1256,7 +1256,7 @@
   },
   "mid_cycle_048": {
     "cue": "Selesaikan satu urusan pentadbiran yang menjadi tanggungjawab anda.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
   "mid_cycle_049": {
@@ -1265,14 +1265,14 @@
     "context": "Pastikan tanggungjawab anda jelas dan boleh diurus."
   },
   "mid_cycle_050": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Ingatkan satu ketika perhatiannya memberi makna kepada anda.",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "mid_cycle_051": {
     "cue": "Tawarkan menyediakan snek atau bekal mengikut citarasanya.",
     "support": "Kongsi satu perkara yang anda hargai tentang masa bersama.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "mid_cycle_052": {
     "cue": "Selesaikan satu janji kecil dan beritahu bahawa ia sudah siap.",
@@ -1285,8 +1285,8 @@
     "context": "Perubahan rancangan tidak perlu dijelaskan dengan hormon."
   },
   "mid_cycle_054": {
-    "cue": "Tanya jenis kemesraan yang dia mahu; malam yang tenang juga jawapan yang lengkap.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "cue": "Tanya jenis kemesraan yang dia mahu;\nmalam yang tenang juga jawapan yang lengkap.",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "mid_cycle_055": {
@@ -1296,12 +1296,12 @@
   },
   "mid_cycle_056": {
     "cue": "Hormati masa peribadi yang dipersetujui tanpa menganggap dia mahu ditemani.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Jika tersalah faham, tanya dengan tenang dan jangan meneka niat."
   },
   "mid_cycle_057": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "mid_cycle_058": {
@@ -1315,13 +1315,13 @@
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "mid_cycle_060": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Akui perasaannya tanpa menentukan bagaimana dia patut berasa.",
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "mid_cycle_061": {
     "cue": "Sediakan sarapan jika dia mahu, kemudian kemaskan semuanya.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "mid_cycle_062": {
@@ -1341,17 +1341,17 @@
   },
   "mid_cycle_065": {
     "cue": "Tawarkan untuk mengurus satu urusan yang dipersetujui.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "mid_cycle_066": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
     "support": "Biarkan dia menghabiskan ayat sebelum soalan seterusnya.",
     "context": "Jangan kongsi maklumat kitarannya tanpa persetujuan."
   },
   "mid_cycle_067": {
     "cue": "Tawarkan air atau minuman biasa dan biarkan dia memilih.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
   "mid_cycle_068": {
@@ -1367,7 +1367,7 @@
   "mid_cycle_070": {
     "cue": "Baiki satu masalah kecil di rumah yang anda sudah bersetuju untuk uruskan.",
     "support": "Kongsi satu perkara yang anda hargai tentang masa bersama.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "mid_cycle_071": {
     "cue": "Simpan lebihan makanan dan sediakan dapur untuk hidangan seterusnya.",
@@ -1380,8 +1380,8 @@
     "context": "Perubahan rancangan tidak perlu dijelaskan dengan hormon."
   },
   "mid_cycle_073": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "mid_cycle_074": {
@@ -1391,7 +1391,7 @@
   },
   "mid_cycle_075": {
     "cue": "Cadangkan dua pilihan makan malam yang mudah dan tanya pilihannya.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Jika tersalah faham, tanya dengan tenang dan jangan meneka niat."
   },
   "mid_cycle_076": {
@@ -1401,11 +1401,11 @@
   },
   "mid_cycle_077": {
     "cue": "Kemaskan kasut dan barang anda di pintu masuk.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "mid_cycle_078": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Tanya sama ada dia mahu ditemani atau masa bersendirian.",
     "context": "Jangan jadikan pengalaman peribadinya sebagai bahan jenaka."
   },
@@ -1416,16 +1416,16 @@
   },
   "mid_cycle_080": {
     "cue": "Selesaikan satu janji kecil dan beritahu bahawa ia sudah siap.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Siapkan tugas tanpa menyerahkan urusan mengaturnya kepada dia."
   },
   "mid_cycle_081": {
     "cue": "Cadangkan masa bersama tanpa menganggap anggaran fasa sebagai persetujuan.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "mid_cycle_082": {
-    "cue": "Tanya jenis kemesraan yang dia mahu; malam yang tenang juga jawapan yang lengkap.",
+    "cue": "Tanya jenis kemesraan yang dia mahu;\nmalam yang tenang juga jawapan yang lengkap.",
     "support": "Tanya sama ada dia mahu dipeluk dan terima apa-apa jawapan dengan mesra.",
     "context": "Tindakan kecil yang boleh diharap lebih bernilai daripada janji besar."
   },
@@ -1440,13 +1440,13 @@
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "mid_cycle_085": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Biarkan dia menghabiskan ayat sebelum soalan seterusnya.",
     "context": "Jangan kongsi maklumat kitarannya tanpa persetujuan."
   },
   "mid_cycle_086": {
     "cue": "Basuh dan simpan pinggan tanpa meninggalkan langkah terakhir kepadanya.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
   "mid_cycle_087": {
@@ -1455,14 +1455,14 @@
     "context": "Pastikan tanggungjawab anda jelas dan boleh diurus."
   },
   "mid_cycle_088": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Ingatkan satu ketika perhatiannya memberi makna kepada anda.",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "mid_cycle_089": {
     "cue": "Sediakan sarapan jika dia mahu, kemudian kemaskan semuanya.",
     "support": "Kongsi satu perkara yang anda hargai tentang masa bersama.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "mid_cycle_090": {
     "cue": "Sediakan barang anda untuk esok supaya pagi kurang kelam-kabut.",
@@ -1476,7 +1476,7 @@
   },
   "mid_cycle_092": {
     "cue": "Kosongkan satu permukaan bersama tanpa mengalihkan barang peribadinya.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "mid_cycle_093": {
@@ -1485,8 +1485,8 @@
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
   "mid_cycle_094": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Jika tersalah faham, tanya dengan tenang dan jangan meneka niat."
   },
   "mid_cycle_095": {
@@ -1496,7 +1496,7 @@
   },
   "mid_cycle_096": {
     "cue": "Urus butiran perjalanan yang dipersetujui, termasuk perjalanan pulang.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "mid_cycle_097": {
@@ -1511,16 +1511,16 @@
   },
   "mid_cycle_099": {
     "cue": "Simpan lebihan makanan dan sediakan dapur untuk hidangan seterusnya.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Siapkan tugas tanpa menyerahkan urusan mengaturnya kepada dia."
   },
   "mid_cycle_100": {
     "cue": "Periksa bekalan bilik mandi yang dikongsi dan tambah yang hampir habis.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "luteal_001": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Kongsi satu perkara yang anda hargai tentang masa bersama.",
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
@@ -1535,8 +1535,8 @@
     "context": "Pilihan berbeza tidak bermakna salah seorang bersalah."
   },
   "luteal_004": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "luteal_005": {
@@ -1546,7 +1546,7 @@
   },
   "luteal_006": {
     "cue": "Sediakan barang anda untuk esok supaya pagi kurang kelam-kabut.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
   "luteal_007": {
@@ -1556,7 +1556,7 @@
   },
   "luteal_008": {
     "cue": "Kosongkan satu permukaan bersama tanpa mengalihkan barang peribadinya.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "luteal_009": {
@@ -1565,18 +1565,18 @@
     "context": "Tindakan kecil yang boleh diharap lebih bernilai daripada janji besar."
   },
   "luteal_010": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
     "support": "Sebut usaha yang anda perhatikan dan ucapkan terima kasih secara khusus.",
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "luteal_011": {
     "cue": "Tawarkan air atau minuman biasa dan biarkan dia memilih.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "luteal_012": {
     "cue": "Urus butiran perjalanan yang dipersetujui, termasuk perjalanan pulang.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "luteal_013": {
@@ -1596,11 +1596,11 @@
   },
   "luteal_016": {
     "cue": "Periksa bekalan bilik mandi yang dikongsi dan tambah yang hampir habis.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "luteal_017": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
     "support": "Tanya sama ada dia mahu anda bertanya lagi nanti atau menunggu dia memulakan.",
     "context": "Jangan kongsi maklumat kitarannya tanpa persetujuan."
   },
@@ -1616,17 +1616,17 @@
   },
   "luteal_020": {
     "cue": "Selesaikan satu urusan pentadbiran yang menjadi tanggungjawab anda.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "luteal_021": {
     "cue": "Kemaskan kasut dan barang anda di pintu masuk.",
     "support": "Biarkan dia menghabiskan ayat sebelum soalan seterusnya.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "luteal_022": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "luteal_023": {
@@ -1656,26 +1656,26 @@
   },
   "luteal_028": {
     "cue": "Semak bahagian tugas anda yang akan datang tanpa menganggap perasaannya.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "luteal_029": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Sebut usaha yang anda perhatikan dan ucapkan terima kasih secara khusus.",
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "luteal_030": {
     "cue": "Basuh dan simpan pinggan tanpa meninggalkan langkah terakhir kepadanya.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "luteal_031": {
     "cue": "Selesaikan bahagian cucian anda, termasuk melipat dan menyimpan pakaian.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "luteal_032": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Tanya sama ada dia mahu dipeluk dan terima apa-apa jawapan dengan mesra.",
     "context": "Jangan jadikan bantuan sebagai tuntutan pujian atau keintiman."
   },
@@ -1691,7 +1691,7 @@
   },
   "luteal_035": {
     "cue": "Buang sampah dan gantikan beg sampah.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "luteal_036": {
@@ -1705,23 +1705,23 @@
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
   "luteal_038": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
     "support": "Ucapkan terima kasih atas perkara harian yang sering tidak disedari.",
     "context": "Pastikan tanggungjawab anda jelas dan boleh diurus."
   },
   "luteal_039": {
     "cue": "Tawarkan air atau minuman biasa dan biarkan dia memilih.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "luteal_040": {
     "cue": "Urus butiran perjalanan yang dipersetujui, termasuk perjalanan pulang.",
     "support": "Biarkan dia menghabiskan ayat sebelum soalan seterusnya.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "luteal_041": {
     "cue": "Selesaikan bahagian kerja rumah anda supaya dia boleh berehat jika mahu.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "luteal_042": {
@@ -1740,7 +1740,7 @@
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
   "luteal_045": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
     "support": "Tanya jenis bantuan yang dia tidak mahu hari ini.",
     "context": "Jika tersalah faham, tanya dengan tenang dan jangan meneka niat."
   },
@@ -1751,7 +1751,7 @@
   },
   "luteal_047": {
     "cue": "Cadangkan dua pilihan makan malam yang mudah dan tanya pilihannya.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "luteal_048": {
@@ -1761,17 +1761,17 @@
   },
   "luteal_049": {
     "cue": "Kemaskan kasut dan barang anda di pintu masuk.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
   "luteal_050": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Ulang maksud yang anda dengar dan semak sama ada anda faham dengan betul.",
     "context": "Siapkan tugas tanpa menyerahkan urusan mengaturnya kepada dia."
   },
   "luteal_051": {
     "cue": "Tawarkan menyediakan snek atau bekal mengikut citarasanya.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "luteal_052": {
@@ -1786,12 +1786,12 @@
   },
   "luteal_054": {
     "cue": "Tawarkan menyediakan hidangan yang dipersetujui lebih awal supaya petang kurang tergesa-gesa.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "luteal_055": {
     "cue": "Jika dia meminta jadual lebih ringan, urus satu perubahan praktikal.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "luteal_056": {
@@ -1800,23 +1800,23 @@
     "context": "Jangan jadikan bantuan sebagai tuntutan pujian atau keintiman."
   },
   "luteal_057": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Ucapkan terima kasih atas perkara harian yang sering tidak disedari.",
     "context": "Pastikan tanggungjawab anda jelas dan boleh diurus."
   },
   "luteal_058": {
     "cue": "Basuh dan simpan pinggan tanpa meninggalkan langkah terakhir kepadanya.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "luteal_059": {
     "cue": "Selesaikan bahagian cucian anda, termasuk melipat dan menyimpan pakaian.",
     "support": "Biarkan dia menghabiskan ayat sebelum soalan seterusnya.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "luteal_060": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "luteal_061": {
@@ -1845,8 +1845,8 @@
     "context": "Pilihan berbeza tidak bermakna salah seorang bersalah."
   },
   "luteal_066": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "luteal_067": {
@@ -1856,7 +1856,7 @@
   },
   "luteal_068": {
     "cue": "Urus butiran perjalanan yang dipersetujui, termasuk perjalanan pulang.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
   "luteal_069": {
@@ -1866,7 +1866,7 @@
   },
   "luteal_070": {
     "cue": "Baiki satu masalah kecil di rumah yang anda sudah bersetuju untuk uruskan.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "luteal_071": {
@@ -1880,13 +1880,13 @@
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "luteal_073": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "luteal_074": {
     "cue": "Cadangkan berjalan sebentar di laluan mudah dengan kebebasan untuk menolak.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "luteal_075": {
@@ -1905,8 +1905,8 @@
     "context": "Anda boleh menyokong tanpa mengambil alih keputusannya."
   },
   "luteal_078": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "luteal_079": {
@@ -1926,22 +1926,22 @@
   },
   "luteal_082": {
     "cue": "Tawarkan menyediakan hidangan yang dipersetujui lebih awal supaya petang kurang tergesa-gesa.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "luteal_083": {
     "cue": "Jika dia meminta jadual lebih ringan, urus satu perubahan praktikal.",
     "support": "Biarkan dia menghabiskan ayat sebelum soalan seterusnya.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "luteal_084": {
     "cue": "Semak bahagian tugas anda yang akan datang tanpa menganggap perasaannya.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "luteal_085": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "luteal_086": {
@@ -1951,17 +1951,17 @@
   },
   "luteal_087": {
     "cue": "Selesaikan bahagian cucian anda, termasuk melipat dan menyimpan pakaian.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
   "luteal_088": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Ulang maksud yang anda dengar dan semak sama ada anda faham dengan betul.",
     "context": "Siapkan tugas tanpa menyerahkan urusan mengaturnya kepada dia."
   },
   "luteal_089": {
     "cue": "Sediakan sarapan jika dia mahu, kemudian kemaskan semuanya.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "luteal_090": {
@@ -1976,16 +1976,16 @@
   },
   "luteal_092": {
     "cue": "Kosongkan satu permukaan bersama tanpa mengalihkan barang peribadinya.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "luteal_093": {
     "cue": "Tawarkan untuk mengurus satu urusan yang dipersetujui.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "luteal_094": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
     "support": "Tanya sama ada dia mahu dipeluk dan terima apa-apa jawapan dengan mesra.",
     "context": "Jangan jadikan bantuan sebagai tuntutan pujian atau keintiman."
   },
@@ -2001,7 +2001,7 @@
   },
   "luteal_097": {
     "cue": "Selesaikan bahagian kerja rumah anda supaya dia boleh berehat jika mahu.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "luteal_098": {
@@ -2020,18 +2020,18 @@
     "context": "Pastikan tanggungjawab anda jelas dan boleh diurus."
   },
   "luteal_101": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "luteal_102": {
     "cue": "Cadangkan berjalan sebentar di laluan mudah dengan kebebasan untuk menolak.",
     "support": "Biarkan dia menghabiskan ayat sebelum soalan seterusnya.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "luteal_103": {
     "cue": "Cadangkan dua pilihan makan malam yang mudah dan tanya pilihannya.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "luteal_104": {
@@ -2045,7 +2045,7 @@
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "luteal_106": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Kongsi satu perkara yang anda hargai tentang masa bersama.",
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
@@ -2061,7 +2061,7 @@
   },
   "luteal_109": {
     "cue": "Sebelum anggaran haid, tanya sama ada produk biasanya perlu ditambah.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "luteal_110": {
@@ -2071,7 +2071,7 @@
   },
   "luteal_111": {
     "cue": "Jika dia meminta jadual lebih ringan, urus satu perubahan praktikal.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
   "luteal_112": {
@@ -2080,7 +2080,7 @@
     "context": "Siapkan tugas tanpa menyerahkan urusan mengaturnya kepada dia."
   },
   "luteal_113": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Tanya sama ada dia mahu dipeluk dan terima apa-apa jawapan dengan mesra.",
     "context": "Jangan jadikan bantuan sebagai tuntutan pujian atau keintiman."
   },
@@ -2095,8 +2095,8 @@
     "context": "Anda boleh menyokong tanpa mengambil alih keputusannya."
   },
   "luteal_116": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "luteal_117": {
@@ -2116,17 +2116,17 @@
   },
   "luteal_120": {
     "cue": "Kosongkan satu permukaan bersama tanpa mengalihkan barang peribadinya.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "luteal_121": {
     "cue": "Tawarkan untuk mengurus satu urusan yang dipersetujui.",
     "support": "Biarkan dia menghabiskan ayat sebelum soalan seterusnya.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "luteal_122": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "luteal_123": {
@@ -2156,17 +2156,17 @@
   },
   "luteal_128": {
     "cue": "Periksa bekalan bilik mandi yang dikongsi dan tambah yang hampir habis.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "luteal_129": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
     "support": "Letakkan telefon dan dengar tanpa merancang jawapan.",
     "context": "Jangan jadikan pengalaman peribadinya sebagai bahan jenaka."
   },
   "luteal_130": {
     "cue": "Cadangkan berjalan sebentar di laluan mudah dengan kebebasan untuk menolak.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
   "luteal_131": {
@@ -2176,7 +2176,7 @@
   },
   "luteal_132": {
     "cue": "Selesaikan satu urusan pentadbiran yang menjadi tanggungjawab anda.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "luteal_133": {
@@ -2185,18 +2185,18 @@
     "context": "Tindakan kecil yang boleh diharap lebih bernilai daripada janji besar."
   },
   "luteal_134": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Sebut usaha yang anda perhatikan dan ucapkan terima kasih secara khusus.",
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "luteal_135": {
     "cue": "Tawarkan menyediakan snek atau bekal mengikut citarasanya.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "luteal_136": {
     "cue": "Selesaikan satu janji kecil dan beritahu bahawa ia sudah siap.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "luteal_137": {
@@ -2216,12 +2216,12 @@
   },
   "luteal_140": {
     "cue": "Semak bahagian tugas anda yang akan datang tanpa menganggap perasaannya.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "luteal_141": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "luteal_142": {
@@ -2235,7 +2235,7 @@
     "context": "Janji lebih mudah dipercayai apabila waktunya realistik."
   },
   "luteal_144": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Kongsi satu perkara yang anda hargai tentang masa bersama.",
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
@@ -2251,7 +2251,7 @@
   },
   "luteal_147": {
     "cue": "Buang sampah dan gantikan beg sampah.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Anda boleh mendengar dengan teliti tanpa bersetuju dalam setiap hal."
   },
   "luteal_148": {
@@ -2261,17 +2261,17 @@
   },
   "luteal_149": {
     "cue": "Tawarkan untuk mengurus satu urusan yang dipersetujui.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Tawaran hanya membantu jika “tidak” benar-benar boleh dipilih."
   },
   "luteal_150": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
     "support": "Ulang maksud yang anda dengar dan semak sama ada anda faham dengan betul.",
     "context": "Siapkan tugas tanpa menyerahkan urusan mengaturnya kepada dia."
   },
   "luteal_151": {
     "cue": "Tawarkan air atau minuman biasa dan biarkan dia memilih.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "luteal_152": {
@@ -2286,12 +2286,12 @@
   },
   "luteal_154": {
     "cue": "Baiki satu masalah kecil di rumah yang anda sudah bersetuju untuk uruskan.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "luteal_155": {
     "cue": "Simpan lebihan makanan dan sediakan dapur untuk hidangan seterusnya.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "luteal_156": {
@@ -2300,7 +2300,7 @@
     "context": "Jangan jadikan bantuan sebagai tuntutan pujian atau keintiman."
   },
   "luteal_157": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
     "support": "Tanya apa yang dia mahu anda ingat untuk lain kali.",
     "context": "Tanya satu soalan yang jelas dan bukannya bertanya berulang kali."
   },
@@ -2311,7 +2311,7 @@
   },
   "luteal_159": {
     "cue": "Cadangkan dua pilihan makan malam yang mudah dan tanya pilihannya.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "luteal_160": {
@@ -2325,23 +2325,23 @@
     "context": "Jangan gunakan aplikasi ini untuk memenangi pertengkaran."
   },
   "luteal_162": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Ucapkan terima kasih atas perkara harian yang sering tidak disedari.",
     "context": "Pastikan tanggungjawab anda jelas dan boleh diurus."
   },
   "luteal_163": {
     "cue": "Tawarkan menyediakan snek atau bekal mengikut citarasanya.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Minta izin sebelum menyentuh atau mengalihkan barang peribadi."
   },
   "luteal_164": {
     "cue": "Selesaikan satu janji kecil dan beritahu bahawa ia sudah siap.",
     "support": "Biarkan dia menghabiskan ayat sebelum soalan seterusnya.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "luteal_165": {
     "cue": "Sebelum anggaran haid, tanya sama ada produk biasanya perlu ditambah.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Hormati batas walaupun anda tidak memahami sebabnya."
   },
   "luteal_166": {
@@ -2360,13 +2360,13 @@
     "context": "Permohonan maaf menyebut tindakan anda dan cara membaikinya."
   },
   "luteal_169": {
-    "cue": "Tawarkan untuk memasak makan malam; tanya dahulu apa yang dia mahu.",
+    "cue": "Tawarkan untuk memasak makan malam;\ntanya dahulu apa yang dia mahu.",
     "support": "Ulang maksud yang anda dengar dan semak sama ada anda faham dengan betul.",
     "context": "Siapkan tugas tanpa menyerahkan urusan mengaturnya kepada dia."
   },
   "luteal_170": {
     "cue": "Basuh dan simpan pinggan tanpa meninggalkan langkah terakhir kepadanya.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Berasa sihat tidak mewajibkan seseorang bersosial atau bermesra."
   },
   "luteal_171": {
@@ -2375,18 +2375,18 @@
     "context": "Tindakan kecil yang boleh diharap lebih bernilai daripada janji besar."
   },
   "luteal_172": {
-    "cue": "Beli barang dapur yang dipersetujui; tanya sebelum menggantikan barang.",
+    "cue": "Beli barang dapur yang dipersetujui;\ntanya sebelum menggantikan barang.",
     "support": "Sebut usaha yang anda perhatikan dan ucapkan terima kasih secara khusus.",
     "context": "Jangan simpulkan emosinya daripada anggaran fasa kitaran."
   },
   "luteal_173": {
     "cue": "Sediakan sarapan jika dia mahu, kemudian kemaskan semuanya.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Hentikan seketika perbincangan tegang dan persetujui masa untuk menyambungnya."
   },
   "luteal_174": {
     "cue": "Sediakan barang anda untuk esok supaya pagi kurang kelam-kabut.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Perhatikan apa yang membantu dan tanya sebelum mengulanginya pada hari lain."
   },
   "luteal_175": {
@@ -2405,8 +2405,8 @@
     "context": "Anda boleh menyokong tanpa mengambil alih keputusannya."
   },
   "luteal_178": {
-    "cue": "Tanya sama ada membantu membawa beg berat berguna; terima jawapannya.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "cue": "Tanya sama ada membantu membawa beg berat berguna;\nterima jawapannya.",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Apa yang dia nyatakan tentang keadaannya lebih penting daripada anggaran kalendar."
   },
   "luteal_179": {
@@ -2440,7 +2440,7 @@
     "context": "Jangan cadangkan ubat berdasarkan kalendar ini."
   },
   "reserve_menstrual_002": {
-    "cue": "Tawarkan membuang sampah bilik mandi dengan berhati-hati; jaga privasinya.",
+    "cue": "Tawarkan membuang sampah bilik mandi dengan berhati-hati;\njaga privasinya.",
     "support": "Tanya bahagian tanggungjawab baharu yang kurang jelas.",
     "context": "Rutin berubah wajar disertai persetujuan terkini."
   },
@@ -2450,7 +2450,7 @@
     "context": "Rutin berubah wajar disertai persetujuan terkini."
   },
   "reserve_mid_cycle_002": {
-    "cue": "Tanya jenis kemesraan yang dia mahu; malam yang tenang juga jawapan yang lengkap.",
+    "cue": "Tanya jenis kemesraan yang dia mahu;\nmalam yang tenang juga jawapan yang lengkap.",
     "support": "Tanya bahagian tanggungjawab baharu yang kurang jelas.",
     "context": "Rutin berubah wajar disertai persetujuan terkini."
   },
@@ -2460,12 +2460,12 @@
     "context": "Rutin berubah wajar disertai persetujuan terkini."
   },
   "reserve_menstrual_003": {
-    "cue": "Jika dia menyatakan rasa tidak selesa, tawarkan barang keselesaan biasanya; jika tidak, buat kerja biasa.",
+    "cue": "Jika dia menyatakan rasa tidak selesa, tawarkan barang keselesaan biasanya;\njika tidak, buat kerja biasa.",
     "support": "Tanya apa yang memuaskan dalam tugas baru-baru ini.",
     "context": "Jangan bandingkan keupayaannya sekarang dengan orang lain."
   },
   "reserve_follicular_003": {
-    "cue": "Tanya sama ada dia mahu merancang untuk keluar; duduk di rumah juga baik.",
+    "cue": "Tanya sama ada dia mahu merancang untuk keluar;\nduduk di rumah juga baik.",
     "support": "Tanya apa yang memuaskan dalam tugas baru-baru ini.",
     "context": "Jangan bandingkan keupayaannya sekarang dengan orang lain."
   },
@@ -2480,7 +2480,7 @@
     "context": "Jangan bandingkan keupayaannya sekarang dengan orang lain."
   },
   "reserve_menstrual_004": {
-    "cue": "Tanya sama ada hidangan ringkas membantu semasa haid; ikut seleranya yang sebenar.",
+    "cue": "Tanya sama ada hidangan ringkas membantu semasa haid;\nikut seleranya yang sebenar.",
     "support": "Tanya sama ada keputusan memerlukan maklumat atau masa tambahan.",
     "context": "Tarikh akhir pilihanmu bukan secara automatik kecemasannya."
   },
@@ -2555,7 +2555,7 @@
     "context": "Jangan belanjakan wang bersama untuk kejutan tanpa had dipersetujui."
   },
   "reserve_luteal_007": {
-    "cue": "Tanya sama ada dia mahu hujung minggu fleksibel; jangan tentukan berdasarkan fasa.",
+    "cue": "Tanya sama ada dia mahu hujung minggu fleksibel;\njangan tentukan berdasarkan fasa.",
     "support": "Tanya komitmen mana yang dia mahu luangkan masa minggu ini.",
     "context": "Jangan belanjakan wang bersama untuk kejutan tanpa had dipersetujui."
   },
@@ -2680,7 +2680,7 @@
     "context": "Matlamat kerjayanya layak mendapat masa di samping kewajipan bersama."
   },
   "reserve_all_017": {
-    "cue": "Tawarkan untuk menukar cadar; persetujui masanya dahulu.",
+    "cue": "Tawarkan untuk menukar cadar;\npersetujui masanya dahulu.",
     "support": "Tanya sama ada dia mahu waktu tamat jelas untuk rancangan sosial hari ini.",
     "context": "Membantu borang tidak memberi kuasa menandatangani bagi pihaknya."
   },
@@ -2705,7 +2705,7 @@
     "context": "Keutamaan boleh khusus tanpa menjadi tidak munasabah."
   },
   "reserve_all_022": {
-    "cue": "Bahagikan tugas besar bersama kepada langkah kecil; siapkan bahagian anda.",
+    "cue": "Bahagikan tugas besar bersama kepada langkah kecil;\nsiapkan bahagian anda.",
     "support": "Tanya sama ada dia mahu kamu hadir semasa panggilan sukar dipersetujui.",
     "context": "Jangan jadikan dia pendengar rungutan tentang membantunya."
   },
@@ -2867,7 +2867,7 @@
   "reserve_all_054": {
     "cue": "Semak tarikh bil bersama dan bahagian bayaranmu yang dipersetujui.",
     "support": "Tanya sumber maklumat yang dia percayai untuk keputusan ini.",
-    "context": "Diam boleh terasa selesa; tanya sebelum cuba mengisinya."
+    "context": "Kadang-kadang selesa juga diam bersama.\nPerbualan boleh tunggu."
   },
   "reserve_all_055": {
     "cue": "Tawarkan mengukur ruang sebelum membeli perabot bersama.",
@@ -2931,7 +2931,7 @@
   },
   "reserve_all_067": {
     "cue": "Tawarkan berada di rumah sepanjang waktu penghantaran dipersetujui.",
-    "support": "Tanya: “Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
+    "support": "“Awak mahu saya mendengar, beri idea atau membantu secara praktikal?”",
     "context": "Kerja rumah termasuk menyedari apa yang perlu dilakukan."
   },
   "reserve_all_068": {
@@ -2941,7 +2941,7 @@
   },
   "reserve_all_069": {
     "cue": "Tawarkan menunda kerja bisingmu ke waktu lain.",
-    "support": "Tanya: “Apa yang boleh memudahkan petang awak?”",
+    "support": "“Apa yang boleh memudahkan petang awak?”",
     "context": "Izin membantu bukan izin membaca mesej peribadi."
   },
   "reserve_all_070": {
@@ -2951,7 +2951,7 @@
   },
   "reserve_all_071": {
     "cue": "Tawarkan mencetak atau menyusun dokumen perjalanan bersama yang dipersetujui.",
-    "support": "Katakan: “Kita boleh ubah rancangan jika sudah tidak sesuai.”",
+    "support": "“Kita boleh ubah rancangan jika sudah tidak sesuai.”",
     "context": "Persahabatannya tidak memerlukan pengawasanmu."
   },
   "reserve_all_072": {
@@ -2966,12 +2966,12 @@
   },
   "reserve_all_074": {
     "cue": "Tetapkan peringatan untuk tanggungjawab rumahmu yang berulang.",
-    "support": "Tanya bahagian hari yang paling sukar; biarkan dia memilih berapa banyak untuk berkongsi.",
+    "support": "Tanya bahagian hari yang paling sukar;\nbiarkan dia memilih berapa banyak untuk berkongsi.",
     "context": "Anggaran aplikasi ini tidak dapat menentukan hari subur."
   },
   "reserve_all_075": {
     "cue": "Tawarkan mengurus pembaharuan langganan bersama yang dipersetujui.",
-    "support": "Katakan: “Awak tidak perlu jelaskan semuanya sekarang.”",
+    "support": "“Kalau awak nak bercerita, saya sedia dengar.”",
     "context": "Persetujuan lalu tidak menggantikan jawapan sekarang."
   },
   "reserve_all_076": {
@@ -2991,7 +2991,7 @@
   },
   "reserve_all_079": {
     "cue": "Alihkan barang berselerak sendiri untuk memberi ruang kerjanya.",
-    "support": "Katakan: “Saya akan urus bahagian saya; awak tidak perlu mengingatkan saya.”",
+    "support": "“Saya akan urus bahagian saya;\nawak tidak perlu mengingatkan saya.”",
     "context": "Jangan janjikan masanya kepada saudara atau rakan."
   },
   "reserve_all_080": {
@@ -3011,7 +3011,7 @@
   },
   "reserve_all_083": {
     "cue": "Pastikan kunci sendiri ada sebelum keluar bersama.",
-    "support": "Tanya: “Ada sesuatu yang awak mahu raikan hari ini?”",
+    "support": "“Ada sesuatu yang awak mahu raikan hari ini?”",
     "context": "Keadilan mengambil kira masa dan usaha, bukan jumlah tugas sahaja."
   },
   "reserve_all_084": {
@@ -3021,7 +3021,7 @@
   },
   "reserve_all_085": {
     "cue": "Tawarkan menguji persediaan video sebelum panggilan keluarga dipersetujui.",
-    "support": "Katakan: “Saya dengar bahawa perkara ini penting bagi awak.”",
+    "support": "“Saya dengar bahawa perkara ini penting bagi awak.”",
     "context": "Elakkan membincangkan perkara sulit di tempat orang lain boleh mendengar."
   },
   "reserve_all_086": {

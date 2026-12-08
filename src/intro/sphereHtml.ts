@@ -2,6 +2,7 @@ import { BRAND_RATIO } from './brand.generated';
 import { FIRST_FRAME_LOGO_CENTER_X, FIRST_FRAME_LOGO_CENTER_Y, FIRST_FRAME_LOGO_WIDTH_CAP, FIRST_FRAME_LOGO_WIDTH_FRACTION } from './brandBackground.generated';
 import { BRAND_TEXTURE_URI } from './brandTexture.generated';
 import { SCENE_AT_SOURCE } from './sceneRuntime.generated';
+import { SPHERE_PULSE_SOURCE } from './spherePulse';
 import { INTRO_MS } from './timeline';
 import { V4_FRAGMENT, V4_VERTEX } from './v4Shaders.generated';
 
@@ -160,6 +161,7 @@ export function makeSphereHtml(sourceBase64: string, testMode = false, straightR
 'use strict';
 const C=${json(config)};
 const sceneAt=${SCENE_AT_SOURCE};
+${SPHERE_PULSE_SOURCE}
 ${WEB_RUNTIME}
 </script></body></html>`;
 }
@@ -170,6 +172,7 @@ const WEB_RUNTIME = String.raw`
   const canvas = document.getElementById('sphere');
   let gl, program, frame = 0, last = 0, motionMs = 0, elapsed = 0;
   let loaded = false, started = false, active = true, reduced = false, failed = false, ended = false;
+  let pulseAge = null;
   let visible = !document.hidden;
   let target = null, draws = 0, preparedToken = null, forceFinished = false, photographicOpening = false;
   // Launch presentation finishes after a genuinely presented final sphere, while
@@ -183,7 +186,7 @@ const WEB_RUNTIME = String.raw`
     if (C.testMode) window.dispatchEvent(new CustomEvent('tih-message', {detail: message}));
   };
   const stop = () => {
-    if(frame) cancelAnimationFrame(frame); frame = 0; last = 0;
+    if(frame) cancelAnimationFrame(frame); frame = 0; last = 0; pulseAge = null;
     // An unpresented candidate cannot cross a background/foreground boundary.
     assemblyCandidate = null;
   };
@@ -280,6 +283,10 @@ const WEB_RUNTIME = String.raw`
     const dt = last ? Math.max(0,now-last) : 0;
     last = now;
     motionMs += dt;
+    if (pulseAge !== null) {
+      motionMs += extraSphereTime(pulseAge + dt) - extraSphereTime(pulseAge);
+      pulseAge = pulseAge + dt >= 2500 ? null : pulseAge + dt;
+    }
     elapsed = Math.min(C.duration,elapsed+dt);
     const scene = draw();
     if (holdRequired) advanceLaunchPresentation(scene);
@@ -335,6 +342,8 @@ const WEB_RUNTIME = String.raw`
         post('clock');
         if(elapsed>=C.duration && !holdRequired) {ended=true; post('complete');}
         schedule();
+      } else if (command.type === 'pulse') {
+        if (ended && started && active && visible && !reduced && !holdRequired) pulseAge = 0;
       } else if (command.type === 'active') {
         active=!!command.value; stop(); post('clock'); schedule();
       } else if (command.type === 'reduce-motion') {

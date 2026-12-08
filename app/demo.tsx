@@ -188,7 +188,7 @@ function DemoScreen() {
         {error === 'cleanup' ? <Button label={copy.retry} disabled={busy} variant="secondary" onPress={() => { void stop(); }} /> : null}
         <Button label={copy.close} disabled={busy} variant="ghost" onPress={close} />
       </View>
-      {day ? <AdviceBlocks key={`${preferences.language}:${shownDay}`} advice={day.cue} date={day.date} /> : <ActivityIndicator color={colors.primary} />}
+      {day ? <AdviceBlocks key={`${preferences.language}:${shownDay}`} advice={day.cue} cueId={day.cueId} /> : <ActivityIndicator color={colors.primary} />}
     </Screen>
   );
 }

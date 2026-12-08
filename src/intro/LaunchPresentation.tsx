@@ -22,7 +22,7 @@ export const LaunchPresentationContext = createContext<LaunchPresentationValue>(
 export function useLaunchPresentation(): LaunchPresentationValue { return useContext(LaunchPresentationContext); }
 
 /** Reserve the destination layout while avoiding two visible spheres in the crossfade. */
-export function DestinationSphere({ children, style }: PropsWithChildren<{ style?: StyleProp<ViewStyle> }>) {
+export function DestinationSphere({ children, style, interactive = false }: PropsWithChildren<{ style?: StyleProp<ViewStyle>; interactive?: boolean }>) {
   const { destinationSpheresVisible, prepareDestinationSpheres, reducedMotion } = useLaunchPresentation();
   const opacity = useAnimatedValue(destinationSpheresVisible ? 1 : 0);
   useEffect(() => {
@@ -34,6 +34,6 @@ export function DestinationSphere({ children, style }: PropsWithChildren<{ style
     animation.start();
     return () => animation.stop();
   }, [destinationSpheresVisible, opacity, reducedMotion]);
-  return <Animated.View pointerEvents="none" accessible={false} accessibilityElementsHidden
+  return <Animated.View pointerEvents={interactive && destinationSpheresVisible && !reducedMotion ? 'box-none' : 'none'} accessible={false} accessibilityElementsHidden
     importantForAccessibility="no-hide-descendants" style={[style, { opacity }]}>{prepareDestinationSpheres ? children : null}</Animated.View>;
 }

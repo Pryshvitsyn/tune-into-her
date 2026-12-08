@@ -1,5 +1,21 @@
 # PRODUCT SNAPSHOT
 
+Build 7 distributes vertical space between Today sections and resizes the existing live sphere in privacy mode. Signed iPhone visual verification pending.
+
+Internal build 6 uses the Cycle month grid for date entry and a tap-to-hide sphere on Today. The Today layout and the eleven editorial banks use revised spacing and wording.
+
+Internal build 5 revises Today spacing and reduces the sphere. After review of the 318 English source lines, the sandbox uses 17 editorial combinations across the existing 11 locales. This is a short TestFlight review set. A replacement 90-day editorial reserve and physical device review remain open.
+
+
+Build 4 — each iOS sandbox archive starts with its own setup, cycle, history and card-free trial identity. Repeat launches of the same build retain progress. The setup shows the native archive number and the calendar explains the date. Apple signing, upload and device verification pending.
+
+
+## TestFlight 1.0.0 (3) · 7 December 2026
+
+App Store Connect shows builds 1 and 2. Build 3 source is based on the tested five-step branch at `1acb1fc`. Setup and Today use measured space for the sphere, with scroll access for large type. The iOS cycle date opens a separate native month picker. In a completed sandbox installation, Settings → Preview setup opens the five steps with temporary dates and reminders. The public catalogue and the 08:00 advice boundary are preserved. The archive uses the target’s build number.
+
+Verification includes the iOS Hermes bundle, all 11 catalogue locales, the native-picker component with DST/local-day cases, both walkthrough paths with mocked native services, and the sphere runtime. Physical rendering, signing and Apple processing require the signed build. On the configured Mac, run `bash scripts/upload-testflight-ios.sh` for the internal upload.
+
 Build 2 candidate: explicit blank date entry and one-time reconfirmation of pre-build-2 cycle data; storefront language followed by manual override; top-right theme toggle; direct card-free trial invitation on locked Today. An Xcode archive checks the configured billing environment and reads the deployed v2 trial endpoint.
 
 Updated: 2026-12-04 (Europe/Rome)

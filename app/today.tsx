@@ -20,7 +20,7 @@ import { Screen } from "../src/components/Screen";
 import { useApp } from "../src/context/AppContext";
 import { getLocalizedCue } from "../src/domain/content/contentRepository";
 import { selectDailyCue } from "../src/domain/content/dailyCueService";
-import { dailyReminders as introDailyReminders } from "../src/domain/content/dailyGuidance";
+import { dailyReminders, gratitudeForCue } from "../src/domain/content/dailyGuidance";
 import { cycleToday } from "../src/domain/cycle/cycleToday";
 import { todayEntry } from "../src/domain/navigation/todayEntry";
 import { useInterface } from "../src/i18n/useInterface";
@@ -29,6 +29,8 @@ import { IntroLoading } from "../src/intro/IntroLoading";
 import { useLaunchPresentation } from "../src/intro/LaunchPresentation";
 import { introDateLabel } from "../src/intro/formatDate";
 import { useTheme } from "../src/theme/useTheme";
+const sphereNames = {"en": "Sphere", "ru": "Сфера", "uk": "Сфера", "it": "Sfera", "es": "Esfera", "fr": "Sphère", "de": "Kugel", "hi": "गोला", "zh-Hans": "球体", "ms": "Sfera", "mbf": "Bola"};
+
 export default function TodayScreenRoute() {
   const { dataScope } = useApp();
   return <TodayScreen key={dataScope} />;
@@ -44,7 +46,8 @@ function TodayScreen() {
   const entry = todayEntry({ ready, onboardingComplete: preferences.onboardingComplete, hasCycleSettings: Boolean(cycleSettings), hasAccess });
   const guidanceAllowed = entry === 'guidance';
   const [wallClock, setWallClock] = useState(now);
-  const clock = useMemo(() => qaActive ? now() : wallClock, [now, qaActive, wallClock]);
+  const [privateClock, setPrivateClock] = useState<Date | null>(null);
+  const clock = useMemo(() => privateClock ?? (qaActive ? now() : wallClock), [now, privateClock, qaActive, wallClock]);
   const { localDate, adviceDate: today, estimate, guidanceEstimate } = useMemo(
     () => cycleToday(cycleSettings, clock), [cycleSettings, clock],
   );
@@ -124,9 +127,10 @@ function TodayScreen() {
   // INTRO_V1: presentation only. Preserve the existing entitlement and cycle gates.
   if (hasAccess && !failed && !cue) return <IntroLoading dark={dark}/>;
   if (hasAccess && cue && current?.id && !failed) {
-    const notes = introDailyReminders(today, preferences.language);
+    const privacyNote = dailyReminders(today, preferences.language).find(item => item.id === 'periodPrivacy');
     return <AnimatedToday
       dark={dark}
+      onPrivacyChange={hidden => setPrivateClock(hidden ? clock : null)}
       dateLine={[
         introDateLabel(localDate, preferences.language),
         estimate.requiresPeriodConfirmation ? "" : t("today.day", { day: estimate.estimatedCycleDay }),
@@ -136,11 +140,13 @@ function TodayScreen() {
         : cycleSettings && cycleSettings.typicalCycleLength - estimate.estimatedCycleDay < 5
           ? c.before : c[estimate.estimatedPhase]}
       phaseDescription={t("today.estimated")}
-      mind={{label:c.mind,text:cue.context,note:notes[0]?.text ?? ""}}
-      support={{label:c.support,text:cue.support,note:notes[1]?.text ?? ""}}
-      action={{label:c.do,text:cue.cue,note:notes[2]?.text ?? ""}}
+      mind={{label:c.mind,text:cue.context,note:privacyNote?.text}}
+      support={{label:c.support,text:cue.support}}
+      action={{label:c.do,text:cue.cue}}
+      gratitude={gratitudeForCue(current.id, preferences.language)}
       disclosure={(qaActive || entitlement.isMock) ? t("paywall.mock") : undefined}
       labels={{
+        sphere:sphereNames[preferences.language],
         info:t("today.learnMore"),
         update:t("today.update"),
         settings:t("today.settings"),
@@ -190,7 +196,7 @@ function TodayScreen() {
         <>
           <AdviceBlocks
             advice={cue}
-            date={today}
+            cueId={current.id}
             sphere={<TuneIntoHerSphereV4 size={sphereSize} />}
           />
           <FeedbackControl key={dataScope} date={today} cueId={current.id} />

@@ -1,11 +1,17 @@
 import { describe, expect, it } from "vitest";
 
 import { SUPPORTED_LANGUAGES } from "../src/config/constants";
-import { dailyReminders } from "../src/domain/content/dailyGuidance";
+import { dailyReminders, gratitudeForCue } from "../src/domain/content/dailyGuidance";
 import { addCalendarDays } from "../src/domain/cycle/dateOnly";
 import copy from "../src/i18n/interface.json";
 import { colors, darkColors } from "../src/theme";
 describe("daily reminder contract", () => {
+  it("keeps a package's single gratitude prompt across screens, dates and language changes", () => {
+    for (const language of SUPPORTED_LANGUAGES) {
+      expect(gratitudeForCue("menstrual_001", language)).toBe(copy[language].thanks);
+      expect(gratitudeForCue("menstrual_002", language)).toBe(copy[language].gratitude);
+    }
+  });
   it("has exactly one gratitude reminder and two different attention reminders for every day and locale", () => {
     for (let i = 0; i < 366; i++)
       for (const lang of SUPPORTED_LANGUAGES) {

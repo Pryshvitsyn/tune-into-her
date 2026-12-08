@@ -1,33 +1,33 @@
 {
   "menstrual_001": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "menstrual_002": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
     "context": "Jangan cerita hal kitaran dia kepada orang tanpa izin."
   },
   "menstrual_003": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "menstrual_004": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
     "context": "Pastikan kerja tanggungjawab lu jelas dan boleh disiapkan."
   },
   "menstrual_005": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "menstrual_006": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
     "support": "Tanya dia mahu teman atau mahu sendiri sekejap.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "menstrual_007": {
     "cue": "Buang sampah dan pasang beg baru.",
@@ -36,23 +36,23 @@
   },
   "menstrual_008": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "menstrual_009": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "menstrual_010": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "menstrual_011": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "menstrual_012": {
     "cue": "Urus perjalanan yang sudah setuju, termasuk jalan balik.",
@@ -61,7 +61,7 @@
   },
   "menstrual_013": {
     "cue": "Buat bahagian kerja rumah lu supaya dia boleh rehat kalau dia mahu.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "menstrual_014": {
@@ -75,23 +75,23 @@
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "menstrual_016": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
     "support": "Terima kasih untuk satu kerja hari-hari yang orang selalu tak perasan.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "menstrual_017": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "menstrual_018": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
   "menstrual_019": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "menstrual_020": {
@@ -102,17 +102,17 @@
   "menstrual_021": {
     "cue": "Kemaskan kasut dan barang lu dekat pintu masuk.",
     "support": "Ingatkan satu masa bila perhatian dia banyak makna untuk lu.",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "menstrual_022": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Cakap satu perkara lu hargai bila dua-dua bersama.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "menstrual_023": {
     "cue": "Tawar siapkan makanan ringan atau bekal ikut apa dia suka.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "menstrual_024": {
     "cue": "Habiskan satu janji kecil, lepas itu beritahu sudah siap.",
@@ -121,33 +121,33 @@
   },
   "menstrual_025": {
     "cue": "Kalau dia mahu barang haid, tanya yang dia biasa guna dan beli yang itu.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "menstrual_026": {
-    "cue": "Tawar buang sampah bilik mandi diam-diam; jaga hal peribadi dia.",
+    "cue": "Tawar buang sampah bilik mandi diam-diam;\njaga hal peribadi dia.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
     "context": "Jangan cerita hal kitaran dia kepada orang tanpa izin."
   },
   "menstrual_027": {
-    "cue": "Kalau dia kata tak selesa, tawar benda biasa yang kasi dia selesa; kalau tidak, buat kerja biasa.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "cue": "Kalau dia kata tak selesa, tawar benda biasa yang kasi dia selesa;\nkalau tidak, buat kerja biasa.",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "menstrual_028": {
-    "cue": "Tanya kalau makan ringkas boleh tolong masa haid; ikut selera dia.",
+    "cue": "Tanya kalau makan ringkas boleh tolong masa haid;\nikut selera dia.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
     "context": "Pastikan kerja tanggungjawab lu jelas dan boleh disiapkan."
   },
   "menstrual_029": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "menstrual_030": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "menstrual_031": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
@@ -155,8 +155,8 @@
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "menstrual_032": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "menstrual_033": {
@@ -172,11 +172,11 @@
   "menstrual_035": {
     "cue": "Buang sampah dan pasang beg baru.",
     "support": "Terima kasih untuk satu kerja hari-hari yang orang selalu tak perasan.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "menstrual_036": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "menstrual_037": {
@@ -185,19 +185,19 @@
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
   "menstrual_038": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "menstrual_039": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
     "support": "Tanya dia mahu kata-kata menenangkan atau masa fikir sendiri.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "menstrual_040": {
     "cue": "Urus perjalanan yang sudah setuju, termasuk jalan balik.",
     "support": "Ingatkan satu masa bila perhatian dia banyak makna untuk lu.",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "menstrual_041": {
     "cue": "Buat bahagian kerja rumah lu supaya dia boleh rehat kalau dia mahu.",
@@ -207,7 +207,7 @@
   "menstrual_042": {
     "cue": "Baiki satu benda kecil di rumah yang lu sudah janji mahu urus.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "menstrual_043": {
     "cue": "Simpan makanan lebih dan kemas dapur untuk makan kemudian.",
@@ -215,18 +215,18 @@
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
   "menstrual_044": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "menstrual_045": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
     "context": "Jangan cerita hal kitaran dia kepada orang tanpa izin."
   },
   "menstrual_046": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "menstrual_047": {
@@ -236,73 +236,73 @@
   },
   "menstrual_048": {
     "cue": "Habiskan satu urusan surat atau bayaran yang memang tanggungjawab lu.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "menstrual_049": {
     "cue": "Kemaskan kasut dan barang lu dekat pintu masuk.",
     "support": "Tanya dia mahu teman atau mahu sendiri sekejap.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "menstrual_050": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Sebut satu usaha dia yang lu nampak, dan terima kasih untuk itu.",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "menstrual_051": {
     "cue": "Tawar siapkan makanan ringan atau bekal ikut apa dia suka.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "menstrual_052": {
     "cue": "Habiskan satu janji kecil, lepas itu beritahu sudah siap.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "menstrual_053": {
     "cue": "Kalau dia mahu barang haid, tanya yang dia biasa guna dan beli yang itu.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "menstrual_054": {
-    "cue": "Tawar buang sampah bilik mandi diam-diam; jaga hal peribadi dia.",
+    "cue": "Tawar buang sampah bilik mandi diam-diam;\njaga hal peribadi dia.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "menstrual_055": {
-    "cue": "Kalau dia kata tak selesa, tawar benda biasa yang kasi dia selesa; kalau tidak, buat kerja biasa.",
+    "cue": "Kalau dia kata tak selesa, tawar benda biasa yang kasi dia selesa;\nkalau tidak, buat kerja biasa.",
     "support": "Terima perasaan dia, jangan ajar dia mesti rasa macam mana.",
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "menstrual_056": {
-    "cue": "Tanya kalau makan ringkas boleh tolong masa haid; ikut selera dia.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "cue": "Tanya kalau makan ringkas boleh tolong masa haid;\nikut selera dia.",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "menstrual_057": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "menstrual_058": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
     "support": "Tanya dia mahu kata-kata menenangkan atau masa fikir sendiri.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "menstrual_059": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
     "support": "Ingatkan satu masa bila perhatian dia banyak makna untuk lu.",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "menstrual_060": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Cakap satu perkara lu hargai bila dua-dua bersama.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "menstrual_061": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "menstrual_062": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
@@ -311,7 +311,7 @@
   },
   "menstrual_063": {
     "cue": "Buang sampah dan pasang beg baru.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "menstrual_064": {
@@ -321,23 +321,23 @@
   },
   "menstrual_065": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "menstrual_066": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
     "context": "Pastikan kerja tanggungjawab lu jelas dan boleh disiapkan."
   },
   "menstrual_067": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "menstrual_068": {
     "cue": "Urus perjalanan yang sudah setuju, termasuk jalan balik.",
     "support": "Tanya dia mahu teman atau mahu sendiri sekejap.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "menstrual_069": {
     "cue": "Buat bahagian kerja rumah lu supaya dia boleh rehat kalau dia mahu.",
@@ -346,32 +346,32 @@
   },
   "menstrual_070": {
     "cue": "Baiki satu benda kecil di rumah yang lu sudah janji mahu urus.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "menstrual_071": {
     "cue": "Simpan makanan lebih dan kemas dapur untuk makan kemudian.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "menstrual_072": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "menstrual_073": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "menstrual_074": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
     "support": "Terima perasaan dia, jangan ajar dia mesti rasa macam mana.",
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "menstrual_075": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "menstrual_076": {
@@ -385,13 +385,13 @@
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "menstrual_078": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Terima kasih untuk satu kerja hari-hari yang orang selalu tak perasan.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "menstrual_079": {
     "cue": "Tawar siapkan makanan ringan atau bekal ikut apa dia suka.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "menstrual_080": {
@@ -401,21 +401,21 @@
   },
   "menstrual_081": {
     "cue": "Kalau dia mahu barang haid, tanya yang dia biasa guna dan beli yang itu.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "menstrual_082": {
-    "cue": "Tawar buang sampah bilik mandi diam-diam; jaga hal peribadi dia.",
+    "cue": "Tawar buang sampah bilik mandi diam-diam;\njaga hal peribadi dia.",
     "support": "Tanya dia mahu kata-kata menenangkan atau masa fikir sendiri.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "menstrual_083": {
-    "cue": "Kalau dia kata tak selesa, tawar benda biasa yang kasi dia selesa; kalau tidak, buat kerja biasa.",
+    "cue": "Kalau dia kata tak selesa, tawar benda biasa yang kasi dia selesa;\nkalau tidak, buat kerja biasa.",
     "support": "Ingatkan satu masa bila perhatian dia banyak makna untuk lu.",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "menstrual_084": {
-    "cue": "Tanya kalau makan ringkas boleh tolong masa haid; ikut selera dia.",
+    "cue": "Tanya kalau makan ringkas boleh tolong masa haid;\nikut selera dia.",
     "support": "Cakap satu perkara lu hargai bila dua-dua bersama.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
@@ -425,39 +425,39 @@
     "context": "Pastikan kerja tanggungjawab lu jelas dan boleh disiapkan."
   },
   "menstrual_086": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "menstrual_087": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
     "support": "Tanya dia mahu teman atau mahu sendiri sekejap.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "menstrual_088": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Sebut satu usaha dia yang lu nampak, dan terima kasih untuk itu.",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "menstrual_089": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "menstrual_090": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "menstrual_091": {
     "cue": "Buang sampah dan pasang beg baru.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "menstrual_092": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "menstrual_093": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
@@ -465,12 +465,12 @@
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "menstrual_094": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "menstrual_095": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
     "support": "Tanya mahu lu tanya lagi kemudian, atau tunggu dia mula dulu.",
     "context": "Jangan jadikan pengalaman peribadi dia bahan lawak."
   },
@@ -482,11 +482,11 @@
   "menstrual_097": {
     "cue": "Buat bahagian kerja rumah lu supaya dia boleh rehat kalau dia mahu.",
     "support": "Terima kasih untuk satu kerja hari-hari yang orang selalu tak perasan.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "menstrual_098": {
     "cue": "Baiki satu benda kecil di rumah yang lu sudah janji mahu urus.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "menstrual_099": {
@@ -495,38 +495,38 @@
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
   "menstrual_100": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "follicular_001": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "follicular_002": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "follicular_003": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan jadikan pengalaman peribadi dia bahan lawak."
   },
   "follicular_004": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "follicular_005": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
     "support": "Terima perasaan dia, jangan ajar dia mesti rasa macam mana.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "follicular_006": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "follicular_007": {
@@ -545,19 +545,19 @@
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "follicular_010": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "follicular_011": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "follicular_012": {
     "cue": "Urus perjalanan yang sudah setuju, termasuk jalan balik.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "support": "“Gua dengar ini penting untuk lu.”",
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "follicular_013": {
     "cue": "Buat bahagian kerja rumah lu supaya dia boleh rehat kalau dia mahu.",
@@ -575,28 +575,28 @@
     "context": "Jangan cerita hal kitaran dia kepada orang tanpa izin."
   },
   "follicular_016": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "follicular_017": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
     "support": "Cakap bila lu boleh berbual dan kosongkan masa itu.",
     "context": "Pastikan kerja tanggungjawab lu jelas dan boleh disiapkan."
   },
   "follicular_018": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "follicular_019": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "follicular_020": {
     "cue": "Habiskan satu urusan surat atau bayaran yang memang tanggungjawab lu.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "follicular_021": {
@@ -605,8 +605,8 @@
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "follicular_022": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "follicular_023": {
@@ -617,21 +617,21 @@
   "follicular_024": {
     "cue": "Habiskan satu janji kecil, lepas itu beritahu sudah siap.",
     "support": "Sebut satu usaha dia yang lu nampak, dan terima kasih untuk itu.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "follicular_025": {
-    "cue": "Tawar tolong satu langkah kecil projek pilihan dia; jangan anggap dia mesti banyak tenaga.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "cue": "Tawar tolong satu langkah kecil projek pilihan dia;\njangan anggap dia mesti banyak tenaga.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "follicular_026": {
     "cue": "Ajak buat benda dia suka dan kasi dia pilih rentak.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "follicular_027": {
-    "cue": "Tanya mahu rancang keluar atau tidak; duduk rumah pun sama baik.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "cue": "Tanya mahu rancang keluar atau tidak;\nduduk rumah pun sama baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan jadikan pengalaman peribadi dia bahan lawak."
   },
   "follicular_028": {
@@ -641,21 +641,21 @@
   },
   "follicular_029": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "follicular_030": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "follicular_031": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "support": "“Gua dengar ini penting untuk lu.”",
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "follicular_032": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Tanya dia mahu kata-kata menenangkan atau masa fikir sendiri.",
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
@@ -681,17 +681,17 @@
   },
   "follicular_037": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "follicular_038": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "follicular_039": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "follicular_040": {
@@ -701,7 +701,7 @@
   },
   "follicular_041": {
     "cue": "Buat bahagian kerja rumah lu supaya dia boleh rehat kalau dia mahu.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "follicular_042": {
@@ -712,21 +712,21 @@
   "follicular_043": {
     "cue": "Simpan makanan lebih dan kemas dapur untuk makan kemudian.",
     "support": "Sebut satu usaha dia yang lu nampak, dan terima kasih untuk itu.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "follicular_044": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "follicular_045": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "follicular_046": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan jadikan pengalaman peribadi dia bahan lawak."
   },
   "follicular_047": {
@@ -737,15 +737,15 @@
   "follicular_048": {
     "cue": "Habiskan satu urusan surat atau bayaran yang memang tanggungjawab lu.",
     "support": "Terima perasaan dia, jangan ajar dia mesti rasa macam mana.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "follicular_049": {
     "cue": "Kemaskan kasut dan barang lu dekat pintu masuk.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "follicular_050": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Tanya mahu lu tanya lagi kemudian, atau tunggu dia mula dulu.",
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
@@ -760,9 +760,9 @@
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "follicular_053": {
-    "cue": "Tawar tolong satu langkah kecil projek pilihan dia; jangan anggap dia mesti banyak tenaga.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "cue": "Tawar tolong satu langkah kecil projek pilihan dia;\njangan anggap dia mesti banyak tenaga.",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "follicular_054": {
     "cue": "Ajak buat benda dia suka dan kasi dia pilih rentak.",
@@ -770,9 +770,9 @@
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "follicular_055": {
-    "cue": "Tanya mahu rancang keluar atau tidak; duduk rumah pun sama baik.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "cue": "Tanya mahu rancang keluar atau tidak;\nduduk rumah pun sama baik.",
+    "support": "“Gua dengar ini penting untuk lu.”",
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "follicular_056": {
     "cue": "Buat kerja rumah lu supaya dia ada masa untuk hobi dia.",
@@ -782,11 +782,11 @@
   "follicular_057": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "follicular_058": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "follicular_059": {
@@ -795,8 +795,8 @@
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "follicular_060": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "follicular_061": {
@@ -807,36 +807,36 @@
   "follicular_062": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
     "support": "Sebut satu usaha dia yang lu nampak, dan terima kasih untuk itu.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "follicular_063": {
     "cue": "Buang sampah dan pasang beg baru.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "follicular_064": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "follicular_065": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan jadikan pengalaman peribadi dia bahan lawak."
   },
   "follicular_066": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "follicular_067": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
     "support": "Terima perasaan dia, jangan ajar dia mesti rasa macam mana.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "follicular_068": {
     "cue": "Urus perjalanan yang sudah setuju, termasuk jalan balik.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "follicular_069": {
@@ -855,19 +855,19 @@
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "follicular_072": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "follicular_073": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "follicular_074": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
+    "support": "“Gua dengar ini penting untuk lu.”",
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "follicular_075": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
@@ -885,7 +885,7 @@
     "context": "Jangan cerita hal kitaran dia kepada orang tanpa izin."
   },
   "follicular_078": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
     "context": "Jangan guna app ini untuk menang gaduh."
   },
@@ -896,27 +896,27 @@
   },
   "follicular_080": {
     "cue": "Habiskan satu janji kecil, lepas itu beritahu sudah siap.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "follicular_081": {
-    "cue": "Tawar tolong satu langkah kecil projek pilihan dia; jangan anggap dia mesti banyak tenaga.",
+    "cue": "Tawar tolong satu langkah kecil projek pilihan dia;\njangan anggap dia mesti banyak tenaga.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "follicular_082": {
     "cue": "Ajak buat benda dia suka dan kasi dia pilih rentak.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "follicular_083": {
-    "cue": "Tanya mahu rancang keluar atau tidak; duduk rumah pun sama baik.",
+    "cue": "Tanya mahu rancang keluar atau tidak;\nduduk rumah pun sama baik.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "follicular_084": {
     "cue": "Buat kerja rumah lu supaya dia ada masa untuk hobi dia.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "follicular_085": {
@@ -925,17 +925,17 @@
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "follicular_086": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
     "support": "Terima perasaan dia, jangan ajar dia mesti rasa macam mana.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "follicular_087": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "follicular_088": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Tanya mahu lu tanya lagi kemudian, atau tunggu dia mula dulu.",
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
@@ -951,8 +951,8 @@
   },
   "follicular_091": {
     "cue": "Buang sampah dan pasang beg baru.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "follicular_092": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
@@ -961,16 +961,16 @@
   },
   "follicular_093": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "support": "“Gua dengar ini penting untuk lu.”",
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "follicular_094": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
     "support": "Tanya dia mahu kata-kata menenangkan atau masa fikir sendiri.",
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
   "follicular_095": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
     "support": "Ingatkan satu masa bila perhatian dia banyak makna untuk lu.",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
@@ -991,27 +991,27 @@
   },
   "follicular_099": {
     "cue": "Simpan makanan lebih dan kemas dapur untuk makan kemudian.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "follicular_100": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "follicular_101": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "follicular_102": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "follicular_103": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "follicular_104": {
@@ -1022,26 +1022,26 @@
   "mid_cycle_001": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
     "support": "Sebut satu sifat dia yang lu kagum, dengan contoh baru-baru ini.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "mid_cycle_002": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
     "support": "Terima kasih untuk satu kerja hari-hari yang orang selalu tak perasan.",
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
   "mid_cycle_003": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "mid_cycle_004": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
     "context": "Jangan cerita hal kitaran dia kepada orang tanpa izin."
   },
   "mid_cycle_005": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "mid_cycle_006": {
@@ -1057,7 +1057,7 @@
   "mid_cycle_008": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
     "support": "Cakap satu perkara lu hargai bila dua-dua bersama.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "mid_cycle_009": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
@@ -1065,13 +1065,13 @@
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "mid_cycle_010": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
     "support": "Cakap bila lu boleh berbual dan kosongkan masa itu.",
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "mid_cycle_011": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "mid_cycle_012": {
@@ -1081,8 +1081,8 @@
   },
   "mid_cycle_013": {
     "cue": "Buat bahagian kerja rumah lu supaya dia boleh rehat kalau dia mahu.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "mid_cycle_014": {
     "cue": "Baiki satu benda kecil di rumah yang lu sudah janji mahu urus.",
@@ -1091,32 +1091,32 @@
   },
   "mid_cycle_015": {
     "cue": "Simpan makanan lebih dan kemas dapur untuk makan kemudian.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "mid_cycle_016": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
     "support": "Tanya dia mahu teman atau mahu sendiri sekejap.",
     "context": "Jangan jadikan pengalaman peribadi dia bahan lawak."
   },
   "mid_cycle_017": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
     "support": "Sebut satu usaha dia yang lu nampak, dan terima kasih untuk itu.",
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "mid_cycle_018": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "mid_cycle_019": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "mid_cycle_020": {
     "cue": "Habiskan satu urusan surat atau bayaran yang memang tanggungjawab lu.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
   "mid_cycle_021": {
@@ -1125,14 +1125,14 @@
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "mid_cycle_022": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Terima perasaan dia, jangan ajar dia mesti rasa macam mana.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "mid_cycle_023": {
     "cue": "Tawar siapkan makanan ringan atau bekal ikut apa dia suka.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "mid_cycle_024": {
     "cue": "Habiskan satu janji kecil, lepas itu beritahu sudah siap.",
@@ -1140,22 +1140,22 @@
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "mid_cycle_025": {
-    "cue": "Ajak masa bersama; jangan anggap anggaran fasa itu tanda dia setuju.",
+    "cue": "Ajak masa bersama;\njangan anggap anggaran fasa itu tanda dia setuju.",
     "support": "Sebut satu sifat dia yang lu kagum, dengan contoh baru-baru ini.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "mid_cycle_026": {
-    "cue": "Tanya dia mahu dekat macam mana; malam senyap-senyap pun jawapan cukup.",
+    "cue": "Tanya dia mahu dekat macam mana;\nmalam senyap-senyap pun jawapan cukup.",
     "support": "Terima kasih untuk satu kerja hari-hari yang orang selalu tak perasan.",
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
   "mid_cycle_027": {
     "cue": "Tolong atur temu janji yang dua-dua mahu, tapi boleh ubah rancangan.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "mid_cycle_028": {
-    "cue": "Jaga masa sendiri yang sudah setuju; jangan anggap dia mesti mahu teman.",
+    "cue": "Jaga masa sendiri yang sudah setuju;\njangan anggap dia mesti mahu teman.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
     "context": "Jangan cerita hal kitaran dia kepada orang tanpa izin."
   },
@@ -1165,8 +1165,8 @@
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "mid_cycle_030": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "mid_cycle_031": {
@@ -1175,9 +1175,9 @@
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "mid_cycle_032": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "mid_cycle_033": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
@@ -1186,7 +1186,7 @@
   },
   "mid_cycle_034": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "mid_cycle_035": {
@@ -1201,17 +1201,17 @@
   },
   "mid_cycle_037": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "mid_cycle_038": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "mid_cycle_039": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
   "mid_cycle_040": {
@@ -1226,8 +1226,8 @@
   },
   "mid_cycle_042": {
     "cue": "Baiki satu benda kecil di rumah yang lu sudah janji mahu urus.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "mid_cycle_043": {
     "cue": "Simpan makanan lebih dan kemas dapur untuk makan kemudian.",
@@ -1235,18 +1235,18 @@
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "mid_cycle_044": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
     "support": "Sebut satu sifat dia yang lu kagum, dengan contoh baru-baru ini.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "mid_cycle_045": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
     "support": "Terima kasih untuk satu kerja hari-hari yang orang selalu tak perasan.",
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
   "mid_cycle_046": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "mid_cycle_047": {
@@ -1256,7 +1256,7 @@
   },
   "mid_cycle_048": {
     "cue": "Habiskan satu urusan surat atau bayaran yang memang tanggungjawab lu.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "mid_cycle_049": {
@@ -1265,14 +1265,14 @@
     "context": "Pastikan kerja tanggungjawab lu jelas dan boleh disiapkan."
   },
   "mid_cycle_050": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Ingatkan satu masa bila perhatian dia banyak makna untuk lu.",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "mid_cycle_051": {
     "cue": "Tawar siapkan makanan ringan atau bekal ikut apa dia suka.",
     "support": "Cakap satu perkara lu hargai bila dua-dua bersama.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "mid_cycle_052": {
     "cue": "Habiskan satu janji kecil, lepas itu beritahu sudah siap.",
@@ -1280,13 +1280,13 @@
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "mid_cycle_053": {
-    "cue": "Ajak masa bersama; jangan anggap anggaran fasa itu tanda dia setuju.",
+    "cue": "Ajak masa bersama;\njangan anggap anggaran fasa itu tanda dia setuju.",
     "support": "Cakap bila lu boleh berbual dan kosongkan masa itu.",
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "mid_cycle_054": {
-    "cue": "Tanya dia mahu dekat macam mana; malam senyap-senyap pun jawapan cukup.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "cue": "Tanya dia mahu dekat macam mana;\nmalam senyap-senyap pun jawapan cukup.",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "mid_cycle_055": {
@@ -1295,18 +1295,18 @@
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "mid_cycle_056": {
-    "cue": "Jaga masa sendiri yang sudah setuju; jangan anggap dia mesti mahu teman.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "cue": "Jaga masa sendiri yang sudah setuju;\njangan anggap dia mesti mahu teman.",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "mid_cycle_057": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "mid_cycle_058": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
   "mid_cycle_059": {
@@ -1315,14 +1315,14 @@
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "mid_cycle_060": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Terima perasaan dia, jangan ajar dia mesti rasa macam mana.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "mid_cycle_061": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "mid_cycle_062": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
@@ -1332,7 +1332,7 @@
   "mid_cycle_063": {
     "cue": "Buang sampah dan pasang beg baru.",
     "support": "Sebut satu sifat dia yang lu kagum, dengan contoh baru-baru ini.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "mid_cycle_064": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
@@ -1341,17 +1341,17 @@
   },
   "mid_cycle_065": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "mid_cycle_066": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
     "context": "Jangan cerita hal kitaran dia kepada orang tanpa izin."
   },
   "mid_cycle_067": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "mid_cycle_068": {
@@ -1367,7 +1367,7 @@
   "mid_cycle_070": {
     "cue": "Baiki satu benda kecil di rumah yang lu sudah janji mahu urus.",
     "support": "Cakap satu perkara lu hargai bila dua-dua bersama.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "mid_cycle_071": {
     "cue": "Simpan makanan lebih dan kemas dapur untuk makan kemudian.",
@@ -1375,24 +1375,24 @@
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "mid_cycle_072": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
     "support": "Cakap bila lu boleh berbual dan kosongkan masa itu.",
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
   "mid_cycle_073": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "mid_cycle_074": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "mid_cycle_075": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "mid_cycle_076": {
     "cue": "Habiskan satu urusan surat atau bayaran yang memang tanggungjawab lu.",
@@ -1401,11 +1401,11 @@
   },
   "mid_cycle_077": {
     "cue": "Kemaskan kasut dan barang lu dekat pintu masuk.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "mid_cycle_078": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Tanya dia mahu teman atau mahu sendiri sekejap.",
     "context": "Jangan jadikan pengalaman peribadi dia bahan lawak."
   },
@@ -1416,17 +1416,17 @@
   },
   "mid_cycle_080": {
     "cue": "Habiskan satu janji kecil, lepas itu beritahu sudah siap.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "mid_cycle_081": {
-    "cue": "Ajak masa bersama; jangan anggap anggaran fasa itu tanda dia setuju.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "cue": "Ajak masa bersama;\njangan anggap anggaran fasa itu tanda dia setuju.",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "mid_cycle_082": {
-    "cue": "Tanya dia mahu dekat macam mana; malam senyap-senyap pun jawapan cukup.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "cue": "Tanya dia mahu dekat macam mana;\nmalam senyap-senyap pun jawapan cukup.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
   "mid_cycle_083": {
@@ -1435,7 +1435,7 @@
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "mid_cycle_084": {
-    "cue": "Jaga masa sendiri yang sudah setuju; jangan anggap dia mesti mahu teman.",
+    "cue": "Jaga masa sendiri yang sudah setuju;\njangan anggap dia mesti mahu teman.",
     "support": "Terima perasaan dia, jangan ajar dia mesti rasa macam mana.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
@@ -1445,8 +1445,8 @@
     "context": "Jangan cerita hal kitaran dia kepada orang tanpa izin."
   },
   "mid_cycle_086": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "mid_cycle_087": {
@@ -1455,14 +1455,14 @@
     "context": "Pastikan kerja tanggungjawab lu jelas dan boleh disiapkan."
   },
   "mid_cycle_088": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Ingatkan satu masa bila perhatian dia banyak makna untuk lu.",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "mid_cycle_089": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
     "support": "Cakap satu perkara lu hargai bila dua-dua bersama.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "mid_cycle_090": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
@@ -1476,7 +1476,7 @@
   },
   "mid_cycle_092": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "mid_cycle_093": {
@@ -1485,18 +1485,18 @@
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "mid_cycle_094": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "mid_cycle_095": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "mid_cycle_096": {
     "cue": "Urus perjalanan yang sudah setuju, termasuk jalan balik.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "mid_cycle_097": {
@@ -1511,12 +1511,12 @@
   },
   "mid_cycle_099": {
     "cue": "Simpan makanan lebih dan kemas dapur untuk makan kemudian.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "mid_cycle_100": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "luteal_001": {
@@ -1525,9 +1525,9 @@
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "luteal_002": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "luteal_003": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
@@ -1535,8 +1535,8 @@
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "luteal_004": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "luteal_005": {
@@ -1546,17 +1546,17 @@
   },
   "luteal_006": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "luteal_007": {
     "cue": "Buang sampah dan pasang beg baru.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "luteal_008": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "luteal_009": {
@@ -1565,29 +1565,29 @@
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
   "luteal_010": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
     "support": "Sebut satu usaha dia yang lu nampak, dan terima kasih untuk itu.",
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "luteal_011": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "luteal_012": {
     "cue": "Urus perjalanan yang sudah setuju, termasuk jalan balik.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Bila lu mau sembang, gua ada sini.”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "luteal_013": {
     "cue": "Buat bahagian kerja rumah lu supaya dia boleh rehat kalau dia mahu.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "luteal_014": {
     "cue": "Baiki satu benda kecil di rumah yang lu sudah janji mahu urus.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "luteal_015": {
     "cue": "Simpan makanan lebih dan kemas dapur untuk makan kemudian.",
@@ -1595,17 +1595,17 @@
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
   "luteal_016": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "luteal_017": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
     "support": "Tanya mahu lu tanya lagi kemudian, atau tunggu dia mula dulu.",
     "context": "Jangan cerita hal kitaran dia kepada orang tanpa izin."
   },
   "luteal_018": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
     "support": "Sebut satu sifat dia yang lu kagum, dengan contoh baru-baru ini.",
     "context": "Jangan guna app ini untuk menang gaduh."
   },
@@ -1616,17 +1616,17 @@
   },
   "luteal_020": {
     "cue": "Habiskan satu urusan surat atau bayaran yang memang tanggungjawab lu.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "luteal_021": {
     "cue": "Kemaskan kasut dan barang lu dekat pintu masuk.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "luteal_022": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "luteal_023": {
@@ -1647,7 +1647,7 @@
   "luteal_026": {
     "cue": "Tawar siapkan makanan yang sudah setuju lebih awal supaya petang tak tergesa-gesa.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "luteal_027": {
     "cue": "Kalau dia minta jadual ringan sikit, urus satu perubahan yang boleh dibuat.",
@@ -1655,8 +1655,8 @@
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "luteal_028": {
-    "cue": "Periksa bahagian kerja lu untuk hari mendatang; jangan teka perasaan dia.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "cue": "Periksa bahagian kerja lu untuk hari mendatang;\njangan teka perasaan dia.",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "luteal_029": {
@@ -1665,24 +1665,24 @@
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "luteal_030": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "luteal_031": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Bila lu mau sembang, gua ada sini.”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "luteal_032": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "luteal_033": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "luteal_034": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
@@ -1691,7 +1691,7 @@
   },
   "luteal_035": {
     "cue": "Buang sampah dan pasang beg baru.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "luteal_036": {
@@ -1705,23 +1705,23 @@
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "luteal_038": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
     "support": "Terima kasih untuk satu kerja hari-hari yang orang selalu tak perasan.",
     "context": "Pastikan kerja tanggungjawab lu jelas dan boleh disiapkan."
   },
   "luteal_039": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "luteal_040": {
     "cue": "Urus perjalanan yang sudah setuju, termasuk jalan balik.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "luteal_041": {
     "cue": "Buat bahagian kerja rumah lu supaya dia boleh rehat kalau dia mahu.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "luteal_042": {
@@ -1735,23 +1735,23 @@
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "luteal_044": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
     "support": "Cakap satu perkara lu hargai bila dua-dua bersama.",
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "luteal_045": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "luteal_046": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
     "support": "Cakap bila lu boleh berbual dan kosongkan masa itu.",
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "luteal_047": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "luteal_048": {
@@ -1761,17 +1761,17 @@
   },
   "luteal_049": {
     "cue": "Kemaskan kasut dan barang lu dekat pintu masuk.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "luteal_050": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "luteal_051": {
     "cue": "Tawar siapkan makanan ringan atau bekal ikut apa dia suka.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "luteal_052": {
@@ -1786,17 +1786,17 @@
   },
   "luteal_054": {
     "cue": "Tawar siapkan makanan yang sudah setuju lebih awal supaya petang tak tergesa-gesa.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "luteal_055": {
     "cue": "Kalau dia minta jadual ringan sikit, urus satu perubahan yang boleh dibuat.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Bila lu mau sembang, gua ada sini.”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "luteal_056": {
-    "cue": "Periksa bahagian kerja lu untuk hari mendatang; jangan teka perasaan dia.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "cue": "Periksa bahagian kerja lu untuk hari mendatang;\njangan teka perasaan dia.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "luteal_057": {
@@ -1805,18 +1805,18 @@
     "context": "Pastikan kerja tanggungjawab lu jelas dan boleh disiapkan."
   },
   "luteal_058": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "luteal_059": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "luteal_060": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "luteal_061": {
@@ -1837,7 +1837,7 @@
   "luteal_064": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "luteal_065": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
@@ -1845,28 +1845,28 @@
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "luteal_066": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "luteal_067": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
     "context": "Jangan jadikan pengalaman peribadi dia bahan lawak."
   },
   "luteal_068": {
     "cue": "Urus perjalanan yang sudah setuju, termasuk jalan balik.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "luteal_069": {
     "cue": "Buat bahagian kerja rumah lu supaya dia boleh rehat kalau dia mahu.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "luteal_070": {
     "cue": "Baiki satu benda kecil di rumah yang lu sudah janji mahu urus.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "luteal_071": {
@@ -1875,29 +1875,29 @@
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
   "luteal_072": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
     "support": "Sebut satu usaha dia yang lu nampak, dan terima kasih untuk itu.",
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "luteal_073": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "luteal_074": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "luteal_075": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "luteal_076": {
     "cue": "Habiskan satu urusan surat atau bayaran yang memang tanggungjawab lu.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "luteal_077": {
     "cue": "Kemaskan kasut dan barang lu dekat pintu masuk.",
@@ -1905,8 +1905,8 @@
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
   "luteal_078": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "luteal_079": {
@@ -1926,42 +1926,42 @@
   },
   "luteal_082": {
     "cue": "Tawar siapkan makanan yang sudah setuju lebih awal supaya petang tak tergesa-gesa.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "luteal_083": {
     "cue": "Kalau dia minta jadual ringan sikit, urus satu perubahan yang boleh dibuat.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "luteal_084": {
-    "cue": "Periksa bahagian kerja lu untuk hari mendatang; jangan teka perasaan dia.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "cue": "Periksa bahagian kerja lu untuk hari mendatang;\njangan teka perasaan dia.",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "luteal_085": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "luteal_086": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
     "context": "Jangan jadikan pengalaman peribadi dia bahan lawak."
   },
   "luteal_087": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "luteal_088": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "luteal_089": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "luteal_090": {
@@ -1976,23 +1976,23 @@
   },
   "luteal_092": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "luteal_093": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Bila lu mau sembang, gua ada sini.”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "luteal_094": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "luteal_095": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "luteal_096": {
     "cue": "Urus perjalanan yang sudah setuju, termasuk jalan balik.",
@@ -2001,7 +2001,7 @@
   },
   "luteal_097": {
     "cue": "Buat bahagian kerja rumah lu supaya dia boleh rehat kalau dia mahu.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "luteal_098": {
@@ -2015,23 +2015,23 @@
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "luteal_100": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
     "support": "Terima kasih untuk satu kerja hari-hari yang orang selalu tak perasan.",
     "context": "Pastikan kerja tanggungjawab lu jelas dan boleh disiapkan."
   },
   "luteal_101": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "luteal_102": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "luteal_103": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "luteal_104": {
@@ -2045,14 +2045,14 @@
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "luteal_106": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Cakap satu perkara lu hargai bila dua-dua bersama.",
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "luteal_107": {
     "cue": "Tawar siapkan makanan ringan atau bekal ikut apa dia suka.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "luteal_108": {
     "cue": "Habiskan satu janji kecil, lepas itu beritahu sudah siap.",
@@ -2061,7 +2061,7 @@
   },
   "luteal_109": {
     "cue": "Sebelum haid yang dianggarkan, tanya barang biasa dia perlu tambah atau tidak.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "luteal_110": {
@@ -2071,23 +2071,23 @@
   },
   "luteal_111": {
     "cue": "Kalau dia minta jadual ringan sikit, urus satu perubahan yang boleh dibuat.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "luteal_112": {
-    "cue": "Periksa bahagian kerja lu untuk hari mendatang; jangan teka perasaan dia.",
+    "cue": "Periksa bahagian kerja lu untuk hari mendatang;\njangan teka perasaan dia.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "luteal_113": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "luteal_114": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "luteal_115": {
     "cue": "Buat bahagian kain baju lu, lipat dan simpan sampai habis.",
@@ -2095,8 +2095,8 @@
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
   "luteal_116": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "luteal_117": {
@@ -2116,21 +2116,21 @@
   },
   "luteal_120": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "luteal_121": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "luteal_122": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "luteal_123": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
     "support": "Tanya dia mahu kata-kata menenangkan atau masa fikir sendiri.",
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
@@ -2147,7 +2147,7 @@
   "luteal_126": {
     "cue": "Baiki satu benda kecil di rumah yang lu sudah janji mahu urus.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "luteal_127": {
     "cue": "Simpan makanan lebih dan kemas dapur untuk makan kemudian.",
@@ -2155,28 +2155,28 @@
     "context": "Suka benda lain-lain tak bermakna seorang mesti salah."
   },
   "luteal_128": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "luteal_129": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
     "support": "Letak telefon tepi dan dengar, jangan sibuk siapkan jawapan.",
     "context": "Jangan jadikan pengalaman peribadi dia bahan lawak."
   },
   "luteal_130": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "luteal_131": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "luteal_132": {
     "cue": "Habiskan satu urusan surat atau bayaran yang memang tanggungjawab lu.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "luteal_133": {
@@ -2185,29 +2185,29 @@
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
   "luteal_134": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Sebut satu usaha dia yang lu nampak, dan terima kasih untuk itu.",
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "luteal_135": {
     "cue": "Tawar siapkan makanan ringan atau bekal ikut apa dia suka.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "luteal_136": {
     "cue": "Habiskan satu janji kecil, lepas itu beritahu sudah siap.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Bila lu mau sembang, gua ada sini.”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "luteal_137": {
     "cue": "Sebelum haid yang dianggarkan, tanya barang biasa dia perlu tambah atau tidak.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "luteal_138": {
     "cue": "Tawar siapkan makanan yang sudah setuju lebih awal supaya petang tak tergesa-gesa.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "luteal_139": {
     "cue": "Kalau dia minta jadual ringan sikit, urus satu perubahan yang boleh dibuat.",
@@ -2215,17 +2215,17 @@
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
   "luteal_140": {
-    "cue": "Periksa bahagian kerja lu untuk hari mendatang; jangan teka perasaan dia.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "cue": "Periksa bahagian kerja lu untuk hari mendatang;\njangan teka perasaan dia.",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "luteal_141": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "luteal_142": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
     "support": "Tanya dia mahu kata-kata menenangkan atau masa fikir sendiri.",
     "context": "Kalau tukar rancangan, tak payah salahkan hormon."
   },
@@ -2235,14 +2235,14 @@
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "luteal_144": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Cakap satu perkara lu hargai bila dua-dua bersama.",
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "luteal_145": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
     "support": "Tanya bantuan apa dia tak mahu hari ini.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "luteal_146": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
@@ -2251,7 +2251,7 @@
   },
   "luteal_147": {
     "cue": "Buang sampah dan pasang beg baru.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Lu boleh dengar betul-betul walaupun tak setuju semua perkara."
   },
   "luteal_148": {
@@ -2261,17 +2261,17 @@
   },
   "luteal_149": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Tawaran baru berguna kalau dia betul-betul boleh kata tidak."
   },
   "luteal_150": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "luteal_151": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "luteal_152": {
@@ -2286,32 +2286,32 @@
   },
   "luteal_154": {
     "cue": "Baiki satu benda kecil di rumah yang lu sudah janji mahu urus.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "luteal_155": {
     "cue": "Simpan makanan lebih dan kemas dapur untuk makan kemudian.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Bila lu mau sembang, gua ada sini.”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "luteal_156": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "luteal_157": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "luteal_158": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
     "support": "Terima perasaan dia, jangan ajar dia mesti rasa macam mana.",
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
   "luteal_159": {
     "cue": "Kasi dua pilihan makan malam yang senang dan tanya mana dia mahu.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "luteal_160": {
@@ -2325,23 +2325,23 @@
     "context": "Jangan guna app ini untuk menang gaduh."
   },
   "luteal_162": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Terima kasih untuk satu kerja hari-hari yang orang selalu tak perasan.",
     "context": "Pastikan kerja tanggungjawab lu jelas dan boleh disiapkan."
   },
   "luteal_163": {
     "cue": "Tawar siapkan makanan ringan atau bekal ikut apa dia suka.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Tanya dulu sebelum pegang atau alih barang peribadi."
   },
   "luteal_164": {
     "cue": "Habiskan satu janji kecil, lepas itu beritahu sudah siap.",
     "support": "Kasi dia habis cakap dulu sebelum tanya lagi.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "luteal_165": {
     "cue": "Sebelum haid yang dianggarkan, tanya barang biasa dia perlu tambah atau tidak.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Hormati batas dia walaupun lu tak faham sebabnya."
   },
   "luteal_166": {
@@ -2355,18 +2355,18 @@
     "context": "Janji lebih boleh percaya kalau masa yang disebut memang boleh buat."
   },
   "luteal_168": {
-    "cue": "Periksa bahagian kerja lu untuk hari mendatang; jangan teka perasaan dia.",
+    "cue": "Periksa bahagian kerja lu untuk hari mendatang;\njangan teka perasaan dia.",
     "support": "Cakap satu perkara lu hargai bila dua-dua bersama.",
     "context": "Bila minta maaf, sebut apa lu buat dan macam mana mahu baiki."
   },
   "luteal_169": {
     "cue": "Tanya dia mahu makan apa dulu, lepas itu tawar masak makan malam.",
     "support": "Cakap balik apa lu faham, lepas itu tanya betul atau tidak.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "luteal_170": {
-    "cue": "Cuci pinggan dan simpan sekali; jangan tinggal kerja akhir sama dia.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "cue": "Cuci pinggan dan simpan sekali;\njangan tinggal kerja akhir sama dia.",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Badan rasa baik tak bermakna mesti keluar bergaul atau bermesra."
   },
   "luteal_171": {
@@ -2375,29 +2375,29 @@
     "context": "Kerja kecil yang boleh diharap lebih baik daripada janji besar."
   },
   "luteal_172": {
-    "cue": "Beli barang dapur yang sudah setuju; tanya dulu kalau mahu tukar barang.",
+    "cue": "Beli barang dapur yang sudah setuju;\ntanya dulu kalau mahu tukar barang.",
     "support": "Sebut satu usaha dia yang lu nampak, dan terima kasih untuk itu.",
     "context": "Jangan teka perasaan dia ikut anggaran fasa kitaran."
   },
   "luteal_173": {
     "cue": "Kalau dia mahu, siapkan sarapan dan kemas lepas makan.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Kalau cakap sudah tegang, berhenti sekejap dan setuju bila sambung."
   },
   "luteal_174": {
     "cue": "Siapkan barang lu untuk esok supaya pagi tak kelam-kabut.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "support": "“Bila lu mau sembang, gua ada sini.”",
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "luteal_175": {
     "cue": "Buang sampah dan pasang beg baru.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Jangan guna pertolongan untuk minta pujian atau kemesraan."
   },
   "luteal_176": {
     "cue": "Kemaskan satu tempat yang kongsi, tapi jangan alih barang peribadi dia.",
     "support": "Tanya apa dia mahu lu ingat untuk lain kali.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "luteal_177": {
     "cue": "Tawar urus satu kerja luar yang dua-dua sudah setuju.",
@@ -2405,12 +2405,12 @@
     "context": "Lu boleh sokong dia tanpa ambil alih keputusan dia."
   },
   "luteal_178": {
-    "cue": "Tanya kalau angkat beg berat boleh tolong; terima jawapan dia.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "cue": "Tanya kalau angkat beg berat boleh tolong;\nterima jawapan dia.",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Apa dia cakap pasal badan dia lebih penting daripada kiraan kalendar."
   },
   "luteal_179": {
-    "cue": "Tawar air atau minuman yang dia biasa minum; kasi dia pilih.",
+    "cue": "Tawar air atau minuman yang dia biasa minum;\nkasi dia pilih.",
     "support": "Tanya mahu lu tanya lagi kemudian, atau tunggu dia mula dulu.",
     "context": "Jangan cerita hal kitaran dia kepada orang tanpa izin."
   },
@@ -2425,12 +2425,12 @@
     "context": "Jangan ikut kalendar ini kasi cadang ubat."
   },
   "reserve_follicular_001": {
-    "cue": "Tawar tolong satu langkah kecil projek pilihan dia; jangan anggap dia mesti banyak tenaga.",
+    "cue": "Tawar tolong satu langkah kecil projek pilihan dia;\njangan anggap dia mesti banyak tenaga.",
     "support": "Tanya dia mau tolong siap untuk mesyuarat esok tak.",
     "context": "Jangan ikut kalendar ini kasi cadang ubat."
   },
   "reserve_mid_cycle_001": {
-    "cue": "Ajak masa bersama; jangan anggap anggaran fasa itu tanda dia setuju.",
+    "cue": "Ajak masa bersama;\njangan anggap anggaran fasa itu tanda dia setuju.",
     "support": "Tanya dia mau tolong siap untuk mesyuarat esok tak.",
     "context": "Jangan ikut kalendar ini kasi cadang ubat."
   },
@@ -2440,7 +2440,7 @@
     "context": "Jangan ikut kalendar ini kasi cadang ubat."
   },
   "reserve_menstrual_002": {
-    "cue": "Tawar buang sampah bilik mandi diam-diam; jaga hal peribadi dia.",
+    "cue": "Tawar buang sampah bilik mandi diam-diam;\njaga hal peribadi dia.",
     "support": "Tanya tanggungjawab baru punya bahagian mana belum jelas.",
     "context": "Rutin sudah tukar, janji pun patut kasi baru."
   },
@@ -2450,7 +2450,7 @@
     "context": "Rutin sudah tukar, janji pun patut kasi baru."
   },
   "reserve_mid_cycle_002": {
-    "cue": "Tanya dia mahu dekat macam mana; malam senyap-senyap pun jawapan cukup.",
+    "cue": "Tanya dia mahu dekat macam mana;\nmalam senyap-senyap pun jawapan cukup.",
     "support": "Tanya tanggungjawab baru punya bahagian mana belum jelas.",
     "context": "Rutin sudah tukar, janji pun patut kasi baru."
   },
@@ -2460,12 +2460,12 @@
     "context": "Rutin sudah tukar, janji pun patut kasi baru."
   },
   "reserve_menstrual_003": {
-    "cue": "Kalau dia kata tak selesa, tawar benda biasa yang kasi dia selesa; kalau tidak, buat kerja biasa.",
+    "cue": "Kalau dia kata tak selesa, tawar benda biasa yang kasi dia selesa;\nkalau tidak, buat kerja biasa.",
     "support": "Tanya kerja baru lepas punya apa kasi puas hati.",
     "context": "Jangan banding dia sekarang boleh buat berapa sama orang lain."
   },
   "reserve_follicular_003": {
-    "cue": "Tanya mahu rancang keluar atau tidak; duduk rumah pun sama baik.",
+    "cue": "Tanya mahu rancang keluar atau tidak;\nduduk rumah pun sama baik.",
     "support": "Tanya kerja baru lepas punya apa kasi puas hati.",
     "context": "Jangan banding dia sekarang boleh buat berapa sama orang lain."
   },
@@ -2480,7 +2480,7 @@
     "context": "Jangan banding dia sekarang boleh buat berapa sama orang lain."
   },
   "reserve_menstrual_004": {
-    "cue": "Tanya kalau makan ringkas boleh tolong masa haid; ikut selera dia.",
+    "cue": "Tanya kalau makan ringkas boleh tolong masa haid;\nikut selera dia.",
     "support": "Tanya mau buat keputusan perlu lagi maklumat atau lagi masa.",
     "context": "Lu pilih akhir masa bukan terus jadi dia punya kecemasan."
   },
@@ -2490,12 +2490,12 @@
     "context": "Lu pilih akhir masa bukan terus jadi dia punya kecemasan."
   },
   "reserve_mid_cycle_004": {
-    "cue": "Jaga masa sendiri yang sudah setuju; jangan anggap dia mesti mahu teman.",
+    "cue": "Jaga masa sendiri yang sudah setuju;\njangan anggap dia mesti mahu teman.",
     "support": "Tanya mau buat keputusan perlu lagi maklumat atau lagi masa.",
     "context": "Lu pilih akhir masa bukan terus jadi dia punya kecemasan."
   },
   "reserve_luteal_004": {
-    "cue": "Periksa bahagian kerja lu untuk hari mendatang; jangan teka perasaan dia.",
+    "cue": "Periksa bahagian kerja lu untuk hari mendatang;\njangan teka perasaan dia.",
     "support": "Tanya mau buat keputusan perlu lagi maklumat atau lagi masa.",
     "context": "Lu pilih akhir masa bukan terus jadi dia punya kecemasan."
   },
@@ -2675,17 +2675,17 @@
     "context": "Jangan bincang tawar batas orang depan tetamu."
   },
   "reserve_all_016": {
-    "cue": "Periksa barang bilik mandi yang kongsi; tambah mana yang mahu habis.",
+    "cue": "Periksa barang bilik mandi yang kongsi;\ntambah mana yang mahu habis.",
     "support": "Tanya tetamu belum datang dia mau kasi tahu apa dulu.",
     "context": "Dia punya cita-cita kerja patut ada masa juga selain kerja sama-sama."
   },
   "reserve_all_017": {
-    "cue": "Tawar tukar cadar; tanya dulu bila senang.",
+    "cue": "Tawar tukar cadar;\ntanya dulu bila senang.",
     "support": "Tanya hari ini jumpa orang punya rancangan mau tentu habis pukul berapa tak.",
     "context": "Tolong isi borang bukan boleh tanda tangan ganti dia."
   },
   "reserve_all_018": {
-    "cue": "Ajak jalan dekat-dekat ikut jalan mudah; dia boleh kata tak mahu.",
+    "cue": "Ajak jalan dekat-dekat ikut jalan mudah;\ndia boleh kata tak mahu.",
     "support": "Tanya dia punya kepandaian mana dia harap orang lebih nampak.",
     "context": "Soalan pasal gejala boleh tak jawab."
   },
@@ -2705,7 +2705,7 @@
     "context": "Suka sesuatu khusus bukan tentu tak masuk akal."
   },
   "reserve_all_022": {
-    "cue": "Bahagi kerja besar sama-sama; buat bahagian lu sampai habis.",
+    "cue": "Bahagi kerja besar sama-sama;\nbuat bahagian lu sampai habis.",
     "support": "Tanya panggilan susah sudah janji itu dia mau lu dekat situ tak.",
     "context": "Jangan buat dia dengar lu rungut pasal tolong dia."
   },
@@ -2857,17 +2857,17 @@
   "reserve_all_052": {
     "cue": "Keluar sudah janji, cadang jalan yang kurang bising.",
     "support": "Tanya sebelum cakap ya, harapan mana dia mau kasi jelas.",
-    "context": "Buat kerja sampai habis; jangan tinggal urusan mengatur sama dia."
+    "context": "Buat kerja sampai habis;\njangan tinggal urusan mengatur sama dia."
   },
   "reserve_all_053": {
     "cue": "Lepas baiki barang, kasi bersih alat.",
     "support": "Tanya perubahan nanti ada kacau sendiri punya masa dia tak.",
-    "context": "Tanya satu soalan jelas; jangan asyik tanya berkali-kali."
+    "context": "Tanya satu soalan jelas;\njangan asyik tanya berkali-kali."
   },
   "reserve_all_054": {
     "cue": "Tengok bil kongsi bila kena bayar, sama sendiri punya bahagian sudah janji.",
     "support": "Tanya keputusan ini dia percaya maklumat dari mana.",
-    "context": "Diam pun boleh senang; tanya dulu sebelum cuba isi masa dengan cakap."
+    "context": "Kadang-kadang duduk diam sama-sama pun sedap.\nBoleh sembang nanti."
   },
   "reserve_all_055": {
     "cue": "Sebelum beli perabot sama-sama, tanya mau tolong ukur tempat.",
@@ -2912,7 +2912,7 @@
   "reserve_all_063": {
     "cue": "Tanya mau tolong hantar barang derma sudah janji pergi tempat kumpul.",
     "support": "Tanya minggu ini masa mana dia mau kosong tak payah rancang.",
-    "context": "Tengok apa yang membantu; tanya dulu sebelum buat lagi hari lain."
+    "context": "Tengok apa yang membantu;\ntanya dulu sebelum buat lagi hari lain."
   },
   "reserve_all_064": {
     "cue": "Payung kongsi sudah kering baru simpan.",
@@ -2922,7 +2922,7 @@
   "reserve_all_065": {
     "cue": "Sebelum jalan sama-sama, tanya mau tolong cas alat kongsi.",
     "support": "Tanya tujuan sama-sama itu dia masih rasa sendiri pilih juga tak.",
-    "context": "Kalau tak faham, tanya baik-baik; jangan teka niat dia."
+    "context": "Kalau tak faham, tanya baik-baik;\njangan teka niat dia."
   },
   "reserve_all_066": {
     "cue": "Kasi susun sendiri punya ubat atau barang sendiri.",
@@ -2931,7 +2931,7 @@
   },
   "reserve_all_067": {
     "cue": "Tanya mau tolong tunggu rumah masa barang hantar sudah janji.",
-    "support": "Tanya: “Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
+    "support": "“Lu mahu gua dengar, kasi idea, atau tolong buat kerja?”",
     "context": "Kerja rumah juga kena nampak apa perlu buat."
   },
   "reserve_all_068": {
@@ -2941,7 +2941,7 @@
   },
   "reserve_all_069": {
     "cue": "Tanya mau ubah sendiri punya kerja bising ke masa lain.",
-    "support": "Tanya: “Apa boleh kasi petang lu lebih senang?”",
+    "support": "“Apa boleh kasi petang lu lebih senang?”",
     "context": "Boleh tolong bukan boleh tengok mesej sendiri punya."
   },
   "reserve_all_070": {
@@ -2951,7 +2951,7 @@
   },
   "reserve_all_071": {
     "cue": "Tanya mau tolong cetak atau susun surat jalan sama-sama sudah janji.",
-    "support": "Cakap: “Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
+    "support": "“Kalau rancangan ini tak sesuai lagi, kita boleh tukar.”",
     "context": "Dia punya kawan tak perlu lu jaga-jaga."
   },
   "reserve_all_072": {
@@ -2966,17 +2966,17 @@
   },
   "reserve_all_074": {
     "cue": "Pasang peringatan untuk sendiri punya kerja rumah selalu kena buat.",
-    "support": "Tanya bahagian hari mana paling susah; kasi dia pilih berapa banyak mahu cerita.",
+    "support": "Tanya bahagian hari mana paling susah;\nkasi dia pilih berapa banyak mahu cerita.",
     "context": "Aplikasi punya agak-agak tak boleh tentu hari subur."
   },
   "reserve_all_075": {
     "cue": "Tanya mau tolong urus sambung langganan kongsi sudah janji.",
-    "support": "Cakap: “Tak payah cerita semua sekarang.”",
+    "support": "“Bila lu mau sembang, gua ada sini.”",
     "context": "Dulu setuju tak ganti sekarang punya jawapan."
   },
   "reserve_all_076": {
     "cue": "Tanya sekarang bilik kongsi mau lampu macam mana.",
-    "support": "Tanya dia mahu peluk atau tidak; apa pun jawapan, terima baik-baik.",
+    "support": "Tanya dia mahu peluk atau tidak;\napa pun jawapan, terima baik-baik.",
     "context": "Kasi pendapat sebut satu perbuatan boleh nampak baru senang pakai."
   },
   "reserve_all_077": {
@@ -2991,7 +2991,7 @@
   },
   "reserve_all_079": {
     "cue": "Alih sendiri punya barang bersepah, kasi dia ruang kerja.",
-    "support": "Cakap: “Bahagian gua, gua urus; lu tak payah ingatkan.”",
+    "support": "“Bahagian gua, gua urus;\nlu tak payah ingatkan.”",
     "context": "Jangan janji dia punya masa kasi saudara atau kawan."
   },
   "reserve_all_080": {
@@ -3011,7 +3011,7 @@
   },
   "reserve_all_083": {
     "cue": "Sebelum keluar sama-sama, tengok sendiri punya kunci ada tak.",
-    "support": "Tanya: “Ada apa-apa lu mahu raikan hari ini?”",
+    "support": "“Ada apa-apa lu mahu raikan hari ini?”",
     "context": "Adil kena kira masa sama tenaga, bukan berapa kerja saja."
   },
   "reserve_all_084": {
@@ -3021,7 +3021,7 @@
   },
   "reserve_all_085": {
     "cue": "Tanya mau tolong cuba video dulu sebelum panggilan keluarga sudah janji.",
-    "support": "Cakap: “Gua dengar ini penting untuk lu.”",
+    "support": "“Gua dengar ini penting untuk lu.”",
     "context": "Jangan cakap hal rahsia dekat tempat orang boleh dengar."
   },
   "reserve_all_086": {

@@ -53,6 +53,9 @@ export default function SettingsScreen() {
         <SettingsRow label={t('qa.title')} onPress={() => router.push('/dev-qa')} />
       </Section> : null}
       <Section title={t("settings.cycle")}>
+        {process.env.EXPO_PUBLIC_BILLING_ENVIRONMENT === 'sandbox' && preferences.onboardingComplete ?
+          <SettingsRow label={t('picker.previewSetup')}
+            onPress={() => router.push({ pathname: '/onboarding', params: { preview: '1' } })} /> : null}
         <SettingsRow
           label={t("settings.cycleDetails")}
           onPress={() => router.push("/cycle")}

@@ -19,3 +19,10 @@ export function dailyReminders(date: DateOnly, language: SupportedLanguage) {
   const lines = [attention[index]!, attention[(index + 1) % attention.length]!, thanks];
   return lines.slice(day % 3).concat(lines.slice(0, day % 3));
 }
+
+// Until the new editorial packages are approved, use the two existing localized prompts.
+// A package keeps its gratitude prompt in preview, Today and history in every language.
+export function gratitudeForCue(cueId: string, language: SupportedLanguage): string {
+  const serial = Number(cueId.slice(cueId.lastIndexOf('_') + 1));
+  return serial % 2 === 0 ? copy[language].gratitude : copy[language].thanks;
+}

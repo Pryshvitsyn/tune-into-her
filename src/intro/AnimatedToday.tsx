@@ -19,7 +19,7 @@ import { SphereIntroSurface, type SphereIntroHandle } from './SphereIntroSurface
 import { hasConsumedAppIntro, markAppIntroConsumed } from './introSession';
 import { INTRO_MS, REVEAL, type RevealName } from './timeline';
 
-export interface AdvicePart { label: string; text: string; note: string }
+export interface AdvicePart { label: string; text: string; note?: string }
 export interface AnimatedTodayProps {
   /** Already localized: e.g. “12 ноября · День 10 цикла”. No invented cycle values. */
   dateLine: string;
@@ -28,8 +28,10 @@ export interface AnimatedTodayProps {
   mind: AdvicePart;
   support: AdvicePart;
   action: AdvicePart;
+  gratitude: string;
   dark: boolean;
-  labels: { info: string; update: string; settings: string; skip: string; close: string };
+  labels: { info: string; update: string; settings: string; skip: string; close: string; sphere?: string };
+  onPrivacyChange?(hidden: boolean): void;
   onInfo(): void;
   onUpdate(): void;
   onSettings(): void;
@@ -41,8 +43,8 @@ export interface AnimatedTodayProps {
   onIntroError?(message: string): void;
 }
 
-const LIGHT = {ink:'#294458',secondary:'#62788B',edge:'#DCE3E9',center:'#F9FBFC'};
-const DARK = {ink:'#E5EDF4',secondary:'#A1B3C3',edge:'#10171E',center:'#26313D'};
+const LIGHT = {ink:'#243D50',secondary:'#62788B',edge:'#DCE3E9',center:'#F9FBFC'};
+const DARK = {ink:'#EFF4FA',secondary:'#A1B3C3',edge:'#10171E',center:'#26313D'};
 
 function Reveal({children,clock,name,done,style}: {
   children: ReactNode; clock: SharedValue<number>; name: RevealName;
@@ -88,6 +90,7 @@ export function AnimatedToday(props: AnimatedTodayProps) {
   const [access,setAccess] = useState({ready:false,reduce:false,reader:false});
   const [view,setView] = useState({width:0,height:0});
   const [slot,setSlot] = useState<{x:number;y:number;width:number;height:number}|null>(null);
+  const [concealed, setConcealed] = useState(false);
   const [detail,setDetail] = useState<AdvicePart|null>(null);
   const [scrollY,setScrollY] = useState(0);
   const [footerHeight,setFooterHeight] = useState(0);
@@ -111,7 +114,7 @@ export function AnimatedToday(props: AnimatedTodayProps) {
   const target = useMemo(() => slot ? {
     x:slot.x+slot.width/2,
     y:slot.y+slot.height/2-scrollY,
-    radius:Math.max(1,Math.min(slot.width,slot.height,360)/2),
+    radius:Math.max(1,Math.min(slot.width,slot.height,175)/2),
   }:null,[slot,scrollY]);
   const onRootLayout = useCallback((event: LayoutChangeEvent) => {
     const {width,height}=event.nativeEvent.layout;
@@ -127,18 +130,24 @@ export function AnimatedToday(props: AnimatedTodayProps) {
     const first = requestAnimationFrame(() => { second = requestAnimationFrame(() => reportScreenReady('/today')); });
     return () => { cancelAnimationFrame(first); if (second !== undefined) cancelAnimationFrame(second); };
   }, [surfaceReady, focus, appActive, pauseDestination, target, reportScreenReady, props.dateLine, props.phaseTitle, props.mind.text, props.support.text, props.action.text]);
-  const sphereSize = Math.max(216,Math.min(280,view.width-56));
+  const sphereLimit = Math.max(48, Math.min(175, view.width * 0.46, view.height * 0.24));
+  const tapSize = slot ? Math.min(slot.height, slot.width, sphereLimit) : 0;
   const stackedFooter = fontScale > 1.35;
+  const shortViewport = view.height > 0 && view.height - insets.top - insets.bottom < 600;
+
+  const togglePrivacy = () => {
+    props.onPrivacyChange?.(!concealed);
+    setConcealed(!concealed);
+  };
+  const sphereLabel = props.labels.sphere ?? 'Sphere';
+  const privateSize = Math.max(1, Math.min(view.width - 20, view.height - insets.top - insets.bottom - 8));
 
   function advice(part: AdvicePart, stage: 'mind'|'support'|'action') {
-    return <Reveal clock={clock} name={stage} done={done} style={{marginTop:stage==='mind'?22:20}}>
+    return <Reveal clock={clock} name={stage} done={done} >
       <Pressable onPress={()=>setDetail(part)} accessibilityRole="button"
-        accessibilityLabel={`${part.label}. ${part.text}. ${part.note}`}>
-        <Text style={[styles.label,{color:palette.ink}]}>{part.label}</Text>
-        <Text style={[styles.body,{color:palette.ink}]}>{part.text}</Text>
-        <Text style={[styles.note,{color:palette.secondary}]}>
-          ↳ {part.note}
-        </Text>
+        accessibilityLabel={`${part.label}. ${part.text}`}>
+        <Text style={[styles.label,{color:palette.secondary}]}>{part.label}</Text>
+        <Text style={[styles.body,shortViewport && styles.compactBody,{color:palette.ink}]}>{part.text}</Text>
       </Pressable>
     </Reveal>;
   }
@@ -153,14 +162,15 @@ export function AnimatedToday(props: AnimatedTodayProps) {
     <LinearGradient pointerEvents="none" colors={[palette.edge,palette.center,palette.edge]}
       start={{x:0,y:.5}} end={{x:1,y:.5}} locations={[0,.5,1]} style={StyleSheet.absoluteFill}/>
     {target && view.width>0 ? <View pointerEvents="none" style={[styles.surfaceClip,{
-      width:view.width,height:done?Math.max(0,view.height-footerHeight):view.height,
+      width:view.width,height:done && !concealed?Math.max(0,view.height-footerHeight):view.height,
     }]}><View style={{width:view.width,height:view.height}}><SphereIntroSurface
-      ref={surface} view={view} target={target} elapsed={clock} animate={play}
+      ref={surface} view={view} target={concealed ? {x:view.width / 2, y:(view.height + insets.top - insets.bottom) / 2, radius:privateSize / 2} : target} elapsed={clock} animate={play}
       active={focus && appActive && !detail && !pauseDestination} preferencesReady={access.ready}
       reducedMotion={access.reduce || access.reader} ink={palette.ink}
       onFirstFrame={() => setSurfaceReady(true)} onComplete={finish} onError={message=>{props.onIntroError?.(message);if(__DEV__) console.warn('[Tune Into Her intro]',message);}}
     /></View></View> : null}
 
+    <View style={{flex:1, opacity:concealed ? 0 : 1}} pointerEvents={concealed ? "none" : "auto"} accessibilityElementsHidden={concealed} importantForAccessibility={concealed ? "no-hide-descendants" : "auto"}>
     <ScrollView style={styles.scroll} scrollEnabled={done} scrollEventThrottle={16}
       onScroll={event=>setScrollY(event.nativeEvent.contentOffset.y)}>
     <View style={[styles.content,{minHeight:Math.max(0,view.height-footerHeight),paddingTop:insets.top+6}]}>
@@ -171,16 +181,24 @@ export function AnimatedToday(props: AnimatedTodayProps) {
       <Text style={[styles.date,{color:palette.ink}]}>{props.dateLine}</Text>
       <BrandHomeButton size={34} color={palette.ink} style={styles.brandHit}/>
     </Reveal>
-    <Reveal clock={clock} name="phase" done={done} style={{marginTop:12}}>
+    <Reveal clock={clock} name="phase" done={done}>
       <Text style={[styles.phase,{color:palette.ink}]}>{props.phaseTitle}</Text>
-      {props.phaseDescription ? <Text style={[styles.description,{color:palette.secondary}]}>{props.phaseDescription}</Text>:null}
+      
       {props.disclosure ? <Text style={styles.disclosure}>{props.disclosure}</Text>:null}
     </Reveal>
     {advice(props.mind,'mind')}
     {/* Text keeps its natural height; the unchanged surface follows this measured scroll slot. */}
-    <View pointerEvents="none" onLayout={onSlotLayout} style={[styles.sphereSlot,{height:sphereSize}]}/>
+    <View onLayout={onSlotLayout} style={[styles.sphereSlot, shortViewport && styles.compactSphere, { height: sphereLimit, maxHeight: sphereLimit }]}>
+      {done && focus && appActive && !pauseDestination ? (
+        <Pressable accessibilityRole="button" accessibilityLabel={sphereLabel} testID="today-sphere" onPress={togglePrivacy}
+          style={{ position: 'absolute', width: tapSize, height: tapSize, borderRadius: tapSize / 2 }} />
+      ) : null}
+    </View>
     {advice(props.support,'support')}
     {advice(props.action,'action')}
+    <Reveal clock={clock} name="action" done={done}>
+      <Text style={[styles.note, { color: palette.secondary }]}>{props.gratitude}</Text>
+    </Reveal>
     </View>
     </ScrollView>
     <View onLayout={event=>setFooterHeight(event.nativeEvent.layout.height)}>
@@ -193,8 +211,15 @@ export function AnimatedToday(props: AnimatedTodayProps) {
     </Reveal>
     </View>
 
+    </View>
     {!done ? <Pressable onPress={()=>surface.current?.finish()} style={StyleSheet.absoluteFill}
       accessibilityRole="button" accessibilityLabel={props.labels.skip}/>:null}
+
+    {concealed && <View accessibilityViewIsModal style={[StyleSheet.absoluteFill, styles.privacy, {
+      paddingTop: insets.top, paddingBottom: insets.bottom}]}>
+      <Pressable testID="today-private-sphere" accessibilityRole="button" accessibilityLabel={sphereLabel}
+        onPress={togglePrivacy} style={{width:privateSize,height:privateSize}} />
+    </View>}
 
     {/* The same full content remains available as an accessible focused reading view. */}
     <Modal visible={detail!==null} transparent animationType={access.reduce?'none':'fade'} onRequestClose={()=>setDetail(null)}>
@@ -203,9 +228,11 @@ export function AnimatedToday(props: AnimatedTodayProps) {
           <Text style={{fontSize:16,color:palette.ink}}>{props.labels.close}</Text>
         </Pressable>
         <ScrollView contentContainerStyle={{padding:24}}>
-          <Text style={{fontSize:22,lineHeight:29,color:palette.ink,marginBottom:18}}>{detail?.label}</Text>
+          <Text style={{fontSize:21,lineHeight:26,color:palette.ink,marginBottom:18}}>{detail?.label}</Text>
           <Text style={{fontSize:19,lineHeight:29,color:palette.ink}}>{detail?.text}</Text>
-          <Text style={{fontSize:16,lineHeight:25,color:palette.secondary,marginTop:20}}>↳ {detail?.note}</Text>
+          {props.phaseDescription ? <Text style={[styles.description,{color:palette.secondary}]}>{props.phaseDescription}</Text> : null}
+          {detail?.note ? <Text style={{fontSize:16,lineHeight:25,color:palette.secondary,marginTop:14}}>{detail.note}</Text> : null}
+          <Text style={{fontSize:16,lineHeight:23,color:palette.secondary,marginTop:14}}>{props.gratitude}</Text>
         </ScrollView>
       </View>
     </Modal>
@@ -216,16 +243,19 @@ const styles=StyleSheet.create({
   root:{flex:1,overflow:'hidden'},
   surfaceClip:{position:'absolute',left:0,top:0,overflow:'hidden'},
   scroll:{flex:1},
-  content:{paddingHorizontal:18,paddingBottom:24},
+  content:{paddingHorizontal:22,paddingBottom:12,gap:16,justifyContent:'space-evenly'},
+  privacy:{alignItems:'center',justifyContent:'center'},
   header:{minHeight:44,flexDirection:'row',alignItems:'center',justifyContent:'space-between'},
   brandHit:{width:44,height:44,justifyContent:'center',alignItems:'center'},
   date:{flex:1,textAlign:'center',fontSize:14,lineHeight:20,marginHorizontal:4},
-  phase:{fontSize:22,lineHeight:29,textAlign:'center'},
-  description:{fontSize:15,lineHeight:22,textAlign:'center',marginTop:5},
-  label:{fontSize:15,lineHeight:21,letterSpacing:0.3,textAlign:'center',marginBottom:4},
-  body:{fontSize:17,lineHeight:25,textAlign:'center'},
+  phase:{fontSize:21,lineHeight:26,textAlign:'center'},
+  description:{fontSize:15,lineHeight:19,textAlign:'center',marginTop:2},
+  label:{fontSize:12,lineHeight:16,letterSpacing:0.9,textAlign:'center',marginBottom:8},
+  body:{fontSize:16,lineHeight:22,textAlign:'center'},
+  compactBody:{fontSize:15,lineHeight:20},
+  compactSphere:{minHeight:44,flexBasis:44,marginVertical:2},
   note:{fontSize:14,lineHeight:21,textAlign:'center',marginTop:4},
-  sphereSlot:{marginTop:16,marginBottom:2},
+  sphereSlot:{flexShrink:1,height:'19%',minHeight:52,marginVertical:0,alignItems:'center',justifyContent:'center'},
   footer:{minHeight:48,flexDirection:'row',alignItems:'center',paddingHorizontal:9,gap:8},
   footerStack:{flexDirection:'column',alignItems:'stretch'},
   footerButtonStack:{flex:0},

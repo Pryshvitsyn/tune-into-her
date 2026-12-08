@@ -1,6 +1,8 @@
 import * as SecureStore from 'expo-secure-store';
 import { Linking, Platform } from 'react-native';
 
+import { buildSuffix } from '../../storage/testBuild';
+
 import { isRedemptionURL, offerFromPackage, readPaidCache, stateFromCustomerInfo, type PaidCache } from './paidAccess';
 import type { EntitlementState, PlanChangeResult, PurchaseResult, PurchaseService, RedemptionResult, StoreOffer } from './types';
 
@@ -11,7 +13,7 @@ function cacheNamespace(apiKey: string): string {
   // Namespace public SDK keys without persisting them as part of the storage key.
   let hash = 5381;
   for (const char of apiKey) hash = ((hash << 5) + hash) ^ char.charCodeAt(0);
-  return `tih.paid.v1.${Platform.OS}.${process.env.EXPO_PUBLIC_BILLING_ENVIRONMENT ?? 'sandbox'}.${(hash >>> 0).toString(16)}`;
+  return `tih.paid.v1.${Platform.OS}.${process.env.EXPO_PUBLIC_BILLING_ENVIRONMENT ?? 'sandbox'}.${(hash >>> 0).toString(16)}${buildSuffix}`;
 }
 
 export interface PurchaseClock { wallNow(): number; monotonicNow(): number }

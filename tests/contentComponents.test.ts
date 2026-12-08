@@ -94,7 +94,7 @@ describe('individual blocks in the ninety-day reserve', () => {
     assertFreshComponents(ids, 'daily-phase-changes');
   });
 
-  it('keeps all 484 v3 entries and translations byte-equivalent in value and preserves saved selections', async () => {
+  it('preserves 484 v3 identities and saved selections with the revised editorial translations', async () => {
     const old = getCatalog().filter(item => !item.tags.includes('reserve-v4'));
     expect(old).toHaveLength(484);
     const digest = async (value: unknown) => {

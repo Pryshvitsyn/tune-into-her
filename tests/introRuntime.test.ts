@@ -101,6 +101,34 @@ function start(runtime: Awaited<ReturnType<typeof bootRuntime>>, animate = true,
 }
 
 describe('V5 intro presentation boundaries', () => {
+  it('accelerates only the settled material, without stacking taps or changing its geometry', async () => {
+    const runtime = await bootRuntime(); start(runtime, false);
+    const center = runtime.values.u_center, radius = runtime.values.u_radius;
+    const materialMs = () => Number(runtime.values.u_phase) * 8000 / (2 * Math.PI);
+    runtime.command({ type: 'pulse' }); runtime.command({ type: 'pulse' });
+    runtime.step(250);
+    expect(materialMs()).toBeCloseTo(250 + 0.65 * 125);
+    const atPeak = materialMs();
+    runtime.step(400);
+    expect(materialMs() - atPeak).toBeCloseTo(400 * 1.65);
+    runtime.step(1850);
+    const atRest = materialMs();
+    runtime.step(100);
+    expect(materialMs() - atRest).toBeCloseTo(100);
+    expect(runtime.values.u_center).toEqual(center);
+    expect(runtime.values.u_radius).toBe(radius);
+  });
+
+  it('leaves the intro clock at normal speed and suppresses decorative touch with Reduce Motion', async () => {
+    const runtime = await bootRuntime(); start(runtime);
+    runtime.command({ type: 'pulse' }); runtime.step(500);
+    expect(runtime.values.u_phase).toBeCloseTo(500 / 8000 * 2 * Math.PI);
+    runtime.command({ type: 'reduce-motion', value: true });
+    runtime.command({ type: 'pulse' }); runtime.step(500);
+    expect(runtime.values.u_phase).toBe(0);
+    expect(runtime.frames.size).toBe(0);
+  });
+
   it('associates only the final canvas output, retaining the original straight V4/scene calculations', () => {
     const straight = makeSceneFragment();
     const associated = makeAssociatedAlphaFragment(straight);

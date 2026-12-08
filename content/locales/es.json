@@ -1,7 +1,7 @@
 {
   "menstrual_001": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "menstrual_002": {
@@ -11,23 +11,23 @@
   },
   "menstrual_003": {
     "cue": "Completa tu parte de la colada, incluido doblar y guardar la ropa.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "No uses esta aplicación para ganar una discusión."
   },
   "menstrual_004": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Resume lo que has oído y comprueba si entendiste bien.",
     "context": "Mantén claras y manejables tus responsabilidades."
   },
   "menstrual_005": {
     "cue": "Prepara el desayuno si le viene bien y recoge después.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "menstrual_006": {
     "cue": "Prepara tus cosas para mañana para reducir las prisas matutinas.",
     "support": "Pregunta si prefiere compañía o un rato a solas.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "menstrual_007": {
     "cue": "Saca la basura y cambia la bolsa.",
@@ -36,16 +36,16 @@
   },
   "menstrual_008": {
     "cue": "Despeja una superficie común sin mover sus objetos personales.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Un cambio de planes no necesita una explicación hormonal."
   },
   "menstrual_009": {
     "cue": "Ofrece encargarte de un recado acordado.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "menstrual_010": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
     "support": "Pregunta si le apetece un abrazo y acepta ambas respuestas con cariño.",
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
@@ -61,7 +61,7 @@
   },
   "menstrual_013": {
     "cue": "Haz tu parte de las tareas domésticas para que pueda descansar si quiere.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "menstrual_014": {
@@ -80,8 +80,8 @@
     "context": "Termina la tarea sin dejarle la organización."
   },
   "menstrual_017": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "menstrual_018": {
@@ -91,7 +91,7 @@
   },
   "menstrual_019": {
     "cue": "Propón dos cenas sencillas y pregunta cuál le viene bien.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "menstrual_020": {
@@ -105,7 +105,7 @@
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "menstrual_022": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Comparte algo que valoras de vuestro tiempo juntos.",
     "context": "No conviertas la ayuda en una petición de elogios o intimidad."
   },
@@ -121,26 +121,26 @@
   },
   "menstrual_025": {
     "cue": "Si quiere productos menstruales, consulta cuál usa y trae exactamente ese.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "menstrual_026": {
-    "cue": "Ofrece vaciar discretamente la papelera del baño; respeta su privacidad.",
+    "cue": "Ofrece vaciar discretamente la papelera del baño;\nrespeta su privacidad.",
     "support": "Aparta el teléfono y escucha sin preparar tu respuesta.",
     "context": "No compartas información sobre su ciclo sin su consentimiento."
   },
   "menstrual_027": {
-    "cue": "Si dice que está incómoda, ofrece su objeto habitual de confort; si no, haz una tarea cotidiana.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "cue": "Si dice que está incómoda, ofrece su objeto habitual de confort;\nsi no, haz una tarea cotidiana.",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "No uses esta aplicación para ganar una discusión."
   },
   "menstrual_028": {
-    "cue": "Pregunta si una cena más sencilla ayudaría durante la regla; respeta su apetito.",
+    "cue": "Pregunta si una cena más sencilla ayudaría durante la regla;\nrespeta su apetito.",
     "support": "Resume lo que has oído y comprueba si entendiste bien.",
     "context": "Mantén claras y manejables tus responsabilidades."
   },
   "menstrual_029": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Pregunta si le apetece un abrazo y acepta ambas respuestas con cariño.",
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
@@ -155,8 +155,8 @@
     "context": "Tener preferencias diferentes no significa que alguien esté equivocado."
   },
   "menstrual_032": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "menstrual_033": {
@@ -176,7 +176,7 @@
   },
   "menstrual_036": {
     "cue": "Despeja una superficie común sin mover sus objetos personales.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "menstrual_037": {
@@ -185,8 +185,8 @@
     "context": "Los pequeños actos fiables importan más que una gran promesa."
   },
   "menstrual_038": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "menstrual_039": {
@@ -216,17 +216,17 @@
   },
   "menstrual_044": {
     "cue": "Revisa los productos compartidos del baño y repón lo que se acaba.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "menstrual_045": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
     "support": "Aparta el teléfono y escucha sin preparar tu respuesta.",
     "context": "No compartas información sobre su ciclo sin su consentimiento."
   },
   "menstrual_046": {
     "cue": "Propón un paseo corto y sencillo, con libertad para rechazarlo.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "No uses esta aplicación para ganar una discusión."
   },
   "menstrual_047": {
@@ -236,27 +236,27 @@
   },
   "menstrual_048": {
     "cue": "Termina un trámite administrativo que sea responsabilidad tuya.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "menstrual_049": {
     "cue": "Recoge tus zapatos y pertenencias de la entrada.",
     "support": "Pregunta si prefiere compañía o un rato a solas.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "menstrual_050": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Nombra un esfuerzo que hayas notado y dale las gracias por ello.",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "menstrual_051": {
     "cue": "Ofrece preparar un tentempié o comida para llevar según sus gustos.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Un cambio de planes no necesita una explicación hormonal."
   },
   "menstrual_052": {
     "cue": "Termina una pequeña cosa prometida y avisa de que está hecha.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "menstrual_053": {
@@ -265,23 +265,23 @@
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
   "menstrual_054": {
-    "cue": "Ofrece vaciar discretamente la papelera del baño; respeta su privacidad.",
+    "cue": "Ofrece vaciar discretamente la papelera del baño;\nrespeta su privacidad.",
     "support": "Pregunta qué le gustaría que recordaras para la próxima vez.",
     "context": "Si no entendiste, pregunta con calma en lugar de adivinar intenciones."
   },
   "menstrual_055": {
-    "cue": "Si dice que está incómoda, ofrece su objeto habitual de confort; si no, haz una tarea cotidiana.",
+    "cue": "Si dice que está incómoda, ofrece su objeto habitual de confort;\nsi no, haz una tarea cotidiana.",
     "support": "Reconoce su emoción sin decirle cómo debería sentirse.",
     "context": "Tener preferencias diferentes no significa que alguien esté equivocado."
   },
   "menstrual_056": {
-    "cue": "Pregunta si una cena más sencilla ayudaría durante la regla; respeta su apetito.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "cue": "Pregunta si una cena más sencilla ayudaría durante la regla;\nrespeta su apetito.",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "menstrual_057": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "menstrual_058": {
@@ -295,7 +295,7 @@
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "menstrual_060": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Comparte algo que valoras de vuestro tiempo juntos.",
     "context": "No conviertas la ayuda en una petición de elogios o intimidad."
   },
@@ -311,7 +311,7 @@
   },
   "menstrual_063": {
     "cue": "Saca la basura y cambia la bolsa.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "menstrual_064": {
@@ -321,23 +321,23 @@
   },
   "menstrual_065": {
     "cue": "Ofrece encargarte de un recado acordado.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "No uses esta aplicación para ganar una discusión."
   },
   "menstrual_066": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
     "support": "Resume lo que has oído y comprueba si entendiste bien.",
     "context": "Mantén claras y manejables tus responsabilidades."
   },
   "menstrual_067": {
     "cue": "Ofrece agua o una bebida habitual y deja que elija.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "menstrual_068": {
     "cue": "Organiza los detalles de un trayecto acordado, incluida la vuelta.",
     "support": "Pregunta si prefiere compañía o un rato a solas.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "menstrual_069": {
     "cue": "Haz tu parte de las tareas domésticas para que pueda descansar si quiere.",
@@ -346,12 +346,12 @@
   },
   "menstrual_070": {
     "cue": "Arregla una pequeña molestia doméstica que ya habías acordado resolver.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Un cambio de planes no necesita una explicación hormonal."
   },
   "menstrual_071": {
     "cue": "Guarda las sobras y deja la cocina lista para la siguiente comida.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "menstrual_072": {
@@ -360,7 +360,7 @@
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
   "menstrual_073": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
     "support": "Pregunta qué le gustaría que recordaras para la próxima vez.",
     "context": "Si no entendiste, pregunta con calma en lugar de adivinar intenciones."
   },
@@ -371,7 +371,7 @@
   },
   "menstrual_075": {
     "cue": "Propón dos cenas sencillas y pregunta cuál le viene bien.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "menstrual_076": {
@@ -385,13 +385,13 @@
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
   "menstrual_078": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Agradece un gesto cotidiano que suele pasar desapercibido.",
     "context": "Termina la tarea sin dejarle la organización."
   },
   "menstrual_079": {
     "cue": "Ofrece preparar un tentempié o comida para llevar según sus gustos.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "menstrual_080": {
@@ -401,52 +401,52 @@
   },
   "menstrual_081": {
     "cue": "Si quiere productos menstruales, consulta cuál usa y trae exactamente ese.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "menstrual_082": {
-    "cue": "Ofrece vaciar discretamente la papelera del baño; respeta su privacidad.",
+    "cue": "Ofrece vaciar discretamente la papelera del baño;\nrespeta su privacidad.",
     "support": "Pregunta si quiere tranquilidad mediante palabras o tiempo para pensar.",
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "menstrual_083": {
-    "cue": "Si dice que está incómoda, ofrece su objeto habitual de confort; si no, haz una tarea cotidiana.",
+    "cue": "Si dice que está incómoda, ofrece su objeto habitual de confort;\nsi no, haz una tarea cotidiana.",
     "support": "Recuerda una ocasión en que su cuidado fue importante para ti.",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "menstrual_084": {
-    "cue": "Pregunta si una cena más sencilla ayudaría durante la regla; respeta su apetito.",
+    "cue": "Pregunta si una cena más sencilla ayudaría durante la regla;\nrespeta su apetito.",
     "support": "Comparte algo que valoras de vuestro tiempo juntos.",
     "context": "No conviertas la ayuda en una petición de elogios o intimidad."
   },
   "menstrual_085": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Resume lo que has oído y comprueba si entendiste bien.",
     "context": "Mantén claras y manejables tus responsabilidades."
   },
   "menstrual_086": {
     "cue": "Lava y guarda los platos sin dejarle el último paso.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "menstrual_087": {
     "cue": "Completa tu parte de la colada, incluido doblar y guardar la ropa.",
     "support": "Pregunta si prefiere compañía o un rato a solas.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "menstrual_088": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Nombra un esfuerzo que hayas notado y dale las gracias por ello.",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "menstrual_089": {
     "cue": "Prepara el desayuno si le viene bien y recoge después.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Un cambio de planes no necesita una explicación hormonal."
   },
   "menstrual_090": {
     "cue": "Prepara tus cosas para mañana para reducir las prisas matutinas.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "menstrual_091": {
@@ -465,8 +465,8 @@
     "context": "Tener preferencias diferentes no significa que alguien esté equivocado."
   },
   "menstrual_094": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "menstrual_095": {
@@ -486,7 +486,7 @@
   },
   "menstrual_098": {
     "cue": "Arregla una pequeña molestia doméstica que ya habías acordado resolver.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "menstrual_099": {
@@ -496,17 +496,17 @@
   },
   "menstrual_100": {
     "cue": "Revisa los productos compartidos del baño y repón lo que se acaba.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "follicular_001": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Tener preferencias diferentes no significa que alguien esté equivocado."
   },
   "follicular_002": {
     "cue": "Lava y guarda los platos sin dejarle el último paso.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "follicular_003": {
@@ -515,7 +515,7 @@
     "context": "No cuentes su experiencia personal como un chiste."
   },
   "follicular_004": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Pregunta qué le gustaría que recordaras para la próxima vez.",
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
@@ -526,7 +526,7 @@
   },
   "follicular_006": {
     "cue": "Prepara tus cosas para mañana para reducir las prisas matutinas.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "follicular_007": {
@@ -545,8 +545,8 @@
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "follicular_010": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "follicular_011": {
@@ -556,7 +556,7 @@
   },
   "follicular_012": {
     "cue": "Organiza los detalles de un trayecto acordado, incluida la vuelta.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Haz una pregunta clara en vez de comprobar constantemente cómo está."
   },
   "follicular_013": {
@@ -580,23 +580,23 @@
     "context": "No uses esta aplicación para ganar una discusión."
   },
   "follicular_017": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
     "support": "Di cuándo puedes hablar y reserva ese momento.",
     "context": "Mantén claras y manejables tus responsabilidades."
   },
   "follicular_018": {
     "cue": "Propón un paseo corto y sencillo, con libertad para rechazarlo.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "follicular_019": {
     "cue": "Propón dos cenas sencillas y pregunta cuál le viene bien.",
     "support": "Aparta el teléfono y escucha sin preparar tu respuesta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "follicular_020": {
     "cue": "Termina un trámite administrativo que sea responsabilidad tuya.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "follicular_021": {
@@ -605,8 +605,8 @@
     "context": "Un cambio de planes no necesita una explicación hormonal."
   },
   "follicular_022": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "follicular_023": {
@@ -621,16 +621,16 @@
   },
   "follicular_025": {
     "cue": "Ofrece un pequeño paso en un proyecto que ella eligió sin dar por hecho más energía.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Tener preferencias diferentes no significa que alguien esté equivocado."
   },
   "follicular_026": {
     "cue": "Propón una actividad que disfruta y deja que elija el ritmo.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "follicular_027": {
-    "cue": "Pregunta si quiere planear una salida; quedarse en casa es igual de válido.",
+    "cue": "Pregunta si quiere planear una salida;\nquedarse en casa es igual de válido.",
     "support": "Pregunta si le apetece un abrazo y acepta ambas respuestas con cariño.",
     "context": "No cuentes su experiencia personal como un chiste."
   },
@@ -640,8 +640,8 @@
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
   "follicular_029": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "follicular_030": {
@@ -651,11 +651,11 @@
   },
   "follicular_031": {
     "cue": "Completa tu parte de la colada, incluido doblar y guardar la ropa.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Haz una pregunta clara en vez de comprobar constantemente cómo está."
   },
   "follicular_032": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Pregunta si quiere tranquilidad mediante palabras o tiempo para pensar.",
     "context": "Puedes apoyar sin decidir por ella."
   },
@@ -681,17 +681,17 @@
   },
   "follicular_037": {
     "cue": "Ofrece encargarte de un recado acordado.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "follicular_038": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
     "support": "Aparta el teléfono y escucha sin preparar tu respuesta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "follicular_039": {
     "cue": "Ofrece agua o una bebida habitual y deja que elija.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "follicular_040": {
@@ -701,7 +701,7 @@
   },
   "follicular_041": {
     "cue": "Haz tu parte de las tareas domésticas para que pueda descansar si quiere.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "follicular_042": {
@@ -716,12 +716,12 @@
   },
   "follicular_044": {
     "cue": "Revisa los productos compartidos del baño y repón lo que se acaba.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Tener preferencias diferentes no significa que alguien esté equivocado."
   },
   "follicular_045": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "follicular_046": {
@@ -741,11 +741,11 @@
   },
   "follicular_049": {
     "cue": "Recoge tus zapatos y pertenencias de la entrada.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "follicular_050": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Pregunta si prefiere que vuelvas a preguntar luego o tomar ella la iniciativa.",
     "context": "Los pequeños actos fiables importan más que una gran promesa."
   },
@@ -761,7 +761,7 @@
   },
   "follicular_053": {
     "cue": "Ofrece un pequeño paso en un proyecto que ella eligió sin dar por hecho más energía.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "follicular_054": {
@@ -770,8 +770,8 @@
     "context": "No conviertas la ayuda en una petición de elogios o intimidad."
   },
   "follicular_055": {
-    "cue": "Pregunta si quiere planear una salida; quedarse en casa es igual de válido.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "cue": "Pregunta si quiere planear una salida;\nquedarse en casa es igual de válido.",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Haz una pregunta clara en vez de comprobar constantemente cómo está."
   },
   "follicular_056": {
@@ -780,13 +780,13 @@
     "context": "Puedes apoyar sin decidir por ella."
   },
   "follicular_057": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Aparta el teléfono y escucha sin preparar tu respuesta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "follicular_058": {
     "cue": "Lava y guarda los platos sin dejarle el último paso.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "follicular_059": {
@@ -795,8 +795,8 @@
     "context": "Un cambio de planes no necesita una explicación hormonal."
   },
   "follicular_060": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "follicular_061": {
@@ -811,12 +811,12 @@
   },
   "follicular_063": {
     "cue": "Saca la basura y cambia la bolsa.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Tener preferencias diferentes no significa que alguien esté equivocado."
   },
   "follicular_064": {
     "cue": "Despeja una superficie común sin mover sus objetos personales.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "follicular_065": {
@@ -825,7 +825,7 @@
     "context": "No cuentes su experiencia personal como un chiste."
   },
   "follicular_066": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
     "support": "Pregunta qué le gustaría que recordaras para la próxima vez.",
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
@@ -836,7 +836,7 @@
   },
   "follicular_068": {
     "cue": "Organiza los detalles de un trayecto acordado, incluida la vuelta.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "follicular_069": {
@@ -856,17 +856,17 @@
   },
   "follicular_072": {
     "cue": "Revisa los productos compartidos del baño y repón lo que se acaba.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "follicular_073": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
     "support": "Deja que termine la frase antes de tu siguiente pregunta.",
     "context": "No conviertas la ayuda en una petición de elogios o intimidad."
   },
   "follicular_074": {
     "cue": "Propón un paseo corto y sencillo, con libertad para rechazarlo.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Haz una pregunta clara en vez de comprobar constantemente cómo está."
   },
   "follicular_075": {
@@ -885,7 +885,7 @@
     "context": "No compartas información sobre su ciclo sin su consentimiento."
   },
   "follicular_078": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Pregunta qué tipo de ayuda no quiere hoy.",
     "context": "No uses esta aplicación para ganar una discusión."
   },
@@ -896,31 +896,31 @@
   },
   "follicular_080": {
     "cue": "Termina una pequeña cosa prometida y avisa de que está hecha.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "follicular_081": {
     "cue": "Ofrece un pequeño paso en un proyecto que ella eligió sin dar por hecho más energía.",
     "support": "Aparta el teléfono y escucha sin preparar tu respuesta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "follicular_082": {
     "cue": "Propón una actividad que disfruta y deja que elija el ritmo.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "follicular_083": {
-    "cue": "Pregunta si quiere planear una salida; quedarse en casa es igual de válido.",
+    "cue": "Pregunta si quiere planear una salida;\nquedarse en casa es igual de válido.",
     "support": "Resume lo que has oído y comprueba si entendiste bien.",
     "context": "Un cambio de planes no necesita una explicación hormonal."
   },
   "follicular_084": {
     "cue": "Deja espacio para su afición completando tu tarea doméstica.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "follicular_085": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Pregunta qué le gustaría que recordaras para la próxima vez.",
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
@@ -931,11 +931,11 @@
   },
   "follicular_087": {
     "cue": "Completa tu parte de la colada, incluido doblar y guardar la ropa.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "follicular_088": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Pregunta si prefiere que vuelvas a preguntar luego o tomar ella la iniciativa.",
     "context": "Los pequeños actos fiables importan más que una gran promesa."
   },
@@ -951,7 +951,7 @@
   },
   "follicular_091": {
     "cue": "Saca la basura y cambia la bolsa.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "follicular_092": {
@@ -961,11 +961,11 @@
   },
   "follicular_093": {
     "cue": "Ofrece encargarte de un recado acordado.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Haz una pregunta clara en vez de comprobar constantemente cómo está."
   },
   "follicular_094": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
     "support": "Pregunta si quiere tranquilidad mediante palabras o tiempo para pensar.",
     "context": "Puedes apoyar sin decidir por ella."
   },
@@ -991,17 +991,17 @@
   },
   "follicular_099": {
     "cue": "Guarda las sobras y deja la cocina lista para la siguiente comida.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "follicular_100": {
     "cue": "Revisa los productos compartidos del baño y repón lo que se acaba.",
     "support": "Aparta el teléfono y escucha sin preparar tu respuesta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "follicular_101": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "follicular_102": {
@@ -1011,7 +1011,7 @@
   },
   "follicular_103": {
     "cue": "Propón dos cenas sencillas y pregunta cuál le viene bien.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "follicular_104": {
@@ -1020,7 +1020,7 @@
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
   "mid_cycle_001": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Nombra una cualidad que admiras y un ejemplo reciente.",
     "context": "Haz una pregunta clara en vez de comprobar constantemente cómo está."
   },
@@ -1031,17 +1031,17 @@
   },
   "mid_cycle_003": {
     "cue": "Completa tu parte de la colada, incluido doblar y guardar la ropa.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "mid_cycle_004": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Deja que termine la frase antes de tu siguiente pregunta.",
     "context": "No compartas información sobre su ciclo sin su consentimiento."
   },
   "mid_cycle_005": {
     "cue": "Prepara el desayuno si le viene bien y recoge después.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "No uses esta aplicación para ganar una discusión."
   },
   "mid_cycle_006": {
@@ -1057,7 +1057,7 @@
   "mid_cycle_008": {
     "cue": "Despeja una superficie común sin mover sus objetos personales.",
     "support": "Comparte algo que valoras de vuestro tiempo juntos.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "mid_cycle_009": {
     "cue": "Ofrece encargarte de un recado acordado.",
@@ -1065,13 +1065,13 @@
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "mid_cycle_010": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
     "support": "Di cuándo puedes hablar y reserva ese momento.",
     "context": "Un cambio de planes no necesita una explicación hormonal."
   },
   "mid_cycle_011": {
     "cue": "Ofrece agua o una bebida habitual y deja que elija.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "mid_cycle_012": {
@@ -1081,7 +1081,7 @@
   },
   "mid_cycle_013": {
     "cue": "Haz tu parte de las tareas domésticas para que pueda descansar si quiere.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Si no entendiste, pregunta con calma en lugar de adivinar intenciones."
   },
   "mid_cycle_014": {
@@ -1091,7 +1091,7 @@
   },
   "mid_cycle_015": {
     "cue": "Guarda las sobras y deja la cocina lista para la siguiente comida.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "mid_cycle_016": {
@@ -1100,18 +1100,18 @@
     "context": "No cuentes su experiencia personal como un chiste."
   },
   "mid_cycle_017": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
     "support": "Nombra un esfuerzo que hayas notado y dale las gracias por ello.",
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
   "mid_cycle_018": {
     "cue": "Propón un paseo corto y sencillo, con libertad para rechazarlo.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Termina la tarea sin dejarle la organización."
   },
   "mid_cycle_019": {
     "cue": "Propón dos cenas sencillas y pregunta cuál le viene bien.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "mid_cycle_020": {
@@ -1125,13 +1125,13 @@
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "mid_cycle_022": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Reconoce su emoción sin decirle cómo debería sentirse.",
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "mid_cycle_023": {
     "cue": "Ofrece preparar un tentempié o comida para llevar según sus gustos.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "mid_cycle_024": {
@@ -1145,13 +1145,13 @@
     "context": "Haz una pregunta clara en vez de comprobar constantemente cómo está."
   },
   "mid_cycle_026": {
-    "cue": "Pregunta qué cercanía desea; una tarde tranquila es una respuesta completa.",
+    "cue": "Pregunta qué cercanía desea;\nuna tarde tranquila es una respuesta completa.",
     "support": "Agradece un gesto cotidiano que suele pasar desapercibido.",
     "context": "Puedes apoyar sin decidir por ella."
   },
   "mid_cycle_027": {
     "cue": "Ayuda a organizar una cita que ambos queráis, con margen para cambiar el plan.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "mid_cycle_028": {
@@ -1160,13 +1160,13 @@
     "context": "No compartas información sobre su ciclo sin su consentimiento."
   },
   "mid_cycle_029": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Di cuándo puedes hablar y reserva ese momento.",
     "context": "Un cambio de planes no necesita una explicación hormonal."
   },
   "mid_cycle_030": {
     "cue": "Lava y guarda los platos sin dejarle el último paso.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "mid_cycle_031": {
@@ -1175,8 +1175,8 @@
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
   "mid_cycle_032": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Si no entendiste, pregunta con calma en lugar de adivinar intenciones."
   },
   "mid_cycle_033": {
@@ -1186,7 +1186,7 @@
   },
   "mid_cycle_034": {
     "cue": "Prepara tus cosas para mañana para reducir las prisas matutinas.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "mid_cycle_035": {
@@ -1201,12 +1201,12 @@
   },
   "mid_cycle_037": {
     "cue": "Ofrece encargarte de un recado acordado.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Termina la tarea sin dejarle la organización."
   },
   "mid_cycle_038": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "mid_cycle_039": {
@@ -1226,7 +1226,7 @@
   },
   "mid_cycle_042": {
     "cue": "Arregla una pequeña molestia doméstica que ya habías acordado resolver.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "mid_cycle_043": {
@@ -1240,13 +1240,13 @@
     "context": "Haz una pregunta clara en vez de comprobar constantemente cómo está."
   },
   "mid_cycle_045": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
     "support": "Agradece un gesto cotidiano que suele pasar desapercibido.",
     "context": "Puedes apoyar sin decidir por ella."
   },
   "mid_cycle_046": {
     "cue": "Propón un paseo corto y sencillo, con libertad para rechazarlo.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "mid_cycle_047": {
@@ -1256,7 +1256,7 @@
   },
   "mid_cycle_048": {
     "cue": "Termina un trámite administrativo que sea responsabilidad tuya.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "No uses esta aplicación para ganar una discusión."
   },
   "mid_cycle_049": {
@@ -1265,14 +1265,14 @@
     "context": "Mantén claras y manejables tus responsabilidades."
   },
   "mid_cycle_050": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Recuerda una ocasión en que su cuidado fue importante para ti.",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "mid_cycle_051": {
     "cue": "Ofrece preparar un tentempié o comida para llevar según sus gustos.",
     "support": "Comparte algo que valoras de vuestro tiempo juntos.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "mid_cycle_052": {
     "cue": "Termina una pequeña cosa prometida y avisa de que está hecha.",
@@ -1285,8 +1285,8 @@
     "context": "Un cambio de planes no necesita una explicación hormonal."
   },
   "mid_cycle_054": {
-    "cue": "Pregunta qué cercanía desea; una tarde tranquila es una respuesta completa.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "cue": "Pregunta qué cercanía desea;\nuna tarde tranquila es una respuesta completa.",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "mid_cycle_055": {
@@ -1296,12 +1296,12 @@
   },
   "mid_cycle_056": {
     "cue": "Respeta el tiempo personal acordado sin asumir que quiere compañía.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Si no entendiste, pregunta con calma en lugar de adivinar intenciones."
   },
   "mid_cycle_057": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "mid_cycle_058": {
@@ -1315,13 +1315,13 @@
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "mid_cycle_060": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Reconoce su emoción sin decirle cómo debería sentirse.",
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "mid_cycle_061": {
     "cue": "Prepara el desayuno si le viene bien y recoge después.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "mid_cycle_062": {
@@ -1341,17 +1341,17 @@
   },
   "mid_cycle_065": {
     "cue": "Ofrece encargarte de un recado acordado.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "mid_cycle_066": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
     "support": "Deja que termine la frase antes de tu siguiente pregunta.",
     "context": "No compartas información sobre su ciclo sin su consentimiento."
   },
   "mid_cycle_067": {
     "cue": "Ofrece agua o una bebida habitual y deja que elija.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "No uses esta aplicación para ganar una discusión."
   },
   "mid_cycle_068": {
@@ -1367,7 +1367,7 @@
   "mid_cycle_070": {
     "cue": "Arregla una pequeña molestia doméstica que ya habías acordado resolver.",
     "support": "Comparte algo que valoras de vuestro tiempo juntos.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "mid_cycle_071": {
     "cue": "Guarda las sobras y deja la cocina lista para la siguiente comida.",
@@ -1380,8 +1380,8 @@
     "context": "Un cambio de planes no necesita una explicación hormonal."
   },
   "mid_cycle_073": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "mid_cycle_074": {
@@ -1391,7 +1391,7 @@
   },
   "mid_cycle_075": {
     "cue": "Propón dos cenas sencillas y pregunta cuál le viene bien.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Si no entendiste, pregunta con calma en lugar de adivinar intenciones."
   },
   "mid_cycle_076": {
@@ -1401,11 +1401,11 @@
   },
   "mid_cycle_077": {
     "cue": "Recoge tus zapatos y pertenencias de la entrada.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "mid_cycle_078": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Pregunta si prefiere compañía o un rato a solas.",
     "context": "No cuentes su experiencia personal como un chiste."
   },
@@ -1416,16 +1416,16 @@
   },
   "mid_cycle_080": {
     "cue": "Termina una pequeña cosa prometida y avisa de que está hecha.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Termina la tarea sin dejarle la organización."
   },
   "mid_cycle_081": {
     "cue": "Propón tiempo juntos sin interpretar una fase estimada como consentimiento.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "mid_cycle_082": {
-    "cue": "Pregunta qué cercanía desea; una tarde tranquila es una respuesta completa.",
+    "cue": "Pregunta qué cercanía desea;\nuna tarde tranquila es una respuesta completa.",
     "support": "Pregunta si le apetece un abrazo y acepta ambas respuestas con cariño.",
     "context": "Los pequeños actos fiables importan más que una gran promesa."
   },
@@ -1440,13 +1440,13 @@
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "mid_cycle_085": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Deja que termine la frase antes de tu siguiente pregunta.",
     "context": "No compartas información sobre su ciclo sin su consentimiento."
   },
   "mid_cycle_086": {
     "cue": "Lava y guarda los platos sin dejarle el último paso.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "No uses esta aplicación para ganar una discusión."
   },
   "mid_cycle_087": {
@@ -1455,14 +1455,14 @@
     "context": "Mantén claras y manejables tus responsabilidades."
   },
   "mid_cycle_088": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Recuerda una ocasión en que su cuidado fue importante para ti.",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "mid_cycle_089": {
     "cue": "Prepara el desayuno si le viene bien y recoge después.",
     "support": "Comparte algo que valoras de vuestro tiempo juntos.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "mid_cycle_090": {
     "cue": "Prepara tus cosas para mañana para reducir las prisas matutinas.",
@@ -1476,7 +1476,7 @@
   },
   "mid_cycle_092": {
     "cue": "Despeja una superficie común sin mover sus objetos personales.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "mid_cycle_093": {
@@ -1485,8 +1485,8 @@
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
   "mid_cycle_094": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Si no entendiste, pregunta con calma en lugar de adivinar intenciones."
   },
   "mid_cycle_095": {
@@ -1496,7 +1496,7 @@
   },
   "mid_cycle_096": {
     "cue": "Organiza los detalles de un trayecto acordado, incluida la vuelta.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "mid_cycle_097": {
@@ -1511,16 +1511,16 @@
   },
   "mid_cycle_099": {
     "cue": "Guarda las sobras y deja la cocina lista para la siguiente comida.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Termina la tarea sin dejarle la organización."
   },
   "mid_cycle_100": {
     "cue": "Revisa los productos compartidos del baño y repón lo que se acaba.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "luteal_001": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Comparte algo que valoras de vuestro tiempo juntos.",
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
@@ -1535,8 +1535,8 @@
     "context": "Tener preferencias diferentes no significa que alguien esté equivocado."
   },
   "luteal_004": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "luteal_005": {
@@ -1546,7 +1546,7 @@
   },
   "luteal_006": {
     "cue": "Prepara tus cosas para mañana para reducir las prisas matutinas.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
   "luteal_007": {
@@ -1556,7 +1556,7 @@
   },
   "luteal_008": {
     "cue": "Despeja una superficie común sin mover sus objetos personales.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "luteal_009": {
@@ -1565,18 +1565,18 @@
     "context": "Los pequeños actos fiables importan más que una gran promesa."
   },
   "luteal_010": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
     "support": "Nombra un esfuerzo que hayas notado y dale las gracias por ello.",
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "luteal_011": {
     "cue": "Ofrece agua o una bebida habitual y deja que elija.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "luteal_012": {
     "cue": "Organiza los detalles de un trayecto acordado, incluida la vuelta.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "luteal_013": {
@@ -1596,11 +1596,11 @@
   },
   "luteal_016": {
     "cue": "Revisa los productos compartidos del baño y repón lo que se acaba.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "luteal_017": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
     "support": "Pregunta si prefiere que vuelvas a preguntar luego o tomar ella la iniciativa.",
     "context": "No compartas información sobre su ciclo sin su consentimiento."
   },
@@ -1616,17 +1616,17 @@
   },
   "luteal_020": {
     "cue": "Termina un trámite administrativo que sea responsabilidad tuya.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "luteal_021": {
     "cue": "Recoge tus zapatos y pertenencias de la entrada.",
     "support": "Deja que termine la frase antes de tu siguiente pregunta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "luteal_022": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "luteal_023": {
@@ -1656,26 +1656,26 @@
   },
   "luteal_028": {
     "cue": "Revisa tu parte de las próximas tareas sin asumir cómo se siente.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "luteal_029": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Nombra un esfuerzo que hayas notado y dale las gracias por ello.",
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "luteal_030": {
     "cue": "Lava y guarda los platos sin dejarle el último paso.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "luteal_031": {
     "cue": "Completa tu parte de la colada, incluido doblar y guardar la ropa.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "luteal_032": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Pregunta si le apetece un abrazo y acepta ambas respuestas con cariño.",
     "context": "No conviertas la ayuda en una petición de elogios o intimidad."
   },
@@ -1691,7 +1691,7 @@
   },
   "luteal_035": {
     "cue": "Saca la basura y cambia la bolsa.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "luteal_036": {
@@ -1705,23 +1705,23 @@
     "context": "No uses esta aplicación para ganar una discusión."
   },
   "luteal_038": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
     "support": "Agradece un gesto cotidiano que suele pasar desapercibido.",
     "context": "Mantén claras y manejables tus responsabilidades."
   },
   "luteal_039": {
     "cue": "Ofrece agua o una bebida habitual y deja que elija.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "luteal_040": {
     "cue": "Organiza los detalles de un trayecto acordado, incluida la vuelta.",
     "support": "Deja que termine la frase antes de tu siguiente pregunta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "luteal_041": {
     "cue": "Haz tu parte de las tareas domésticas para que pueda descansar si quiere.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "luteal_042": {
@@ -1740,7 +1740,7 @@
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
   "luteal_045": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
     "support": "Pregunta qué tipo de ayuda no quiere hoy.",
     "context": "Si no entendiste, pregunta con calma en lugar de adivinar intenciones."
   },
@@ -1751,7 +1751,7 @@
   },
   "luteal_047": {
     "cue": "Propón dos cenas sencillas y pregunta cuál le viene bien.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "luteal_048": {
@@ -1761,17 +1761,17 @@
   },
   "luteal_049": {
     "cue": "Recoge tus zapatos y pertenencias de la entrada.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
   "luteal_050": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Resume lo que has oído y comprueba si entendiste bien.",
     "context": "Termina la tarea sin dejarle la organización."
   },
   "luteal_051": {
     "cue": "Ofrece preparar un tentempié o comida para llevar según sus gustos.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "luteal_052": {
@@ -1786,12 +1786,12 @@
   },
   "luteal_054": {
     "cue": "Ofrece preparar con antelación una comida acordada para una tarde con menos prisas.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "luteal_055": {
     "cue": "Si pide aligerar la agenda, encárgate de un cambio práctico.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "luteal_056": {
@@ -1800,23 +1800,23 @@
     "context": "No conviertas la ayuda en una petición de elogios o intimidad."
   },
   "luteal_057": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Agradece un gesto cotidiano que suele pasar desapercibido.",
     "context": "Mantén claras y manejables tus responsabilidades."
   },
   "luteal_058": {
     "cue": "Lava y guarda los platos sin dejarle el último paso.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "luteal_059": {
     "cue": "Completa tu parte de la colada, incluido doblar y guardar la ropa.",
     "support": "Deja que termine la frase antes de tu siguiente pregunta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "luteal_060": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "luteal_061": {
@@ -1845,8 +1845,8 @@
     "context": "Tener preferencias diferentes no significa que alguien esté equivocado."
   },
   "luteal_066": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "luteal_067": {
@@ -1856,7 +1856,7 @@
   },
   "luteal_068": {
     "cue": "Organiza los detalles de un trayecto acordado, incluida la vuelta.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
   "luteal_069": {
@@ -1866,7 +1866,7 @@
   },
   "luteal_070": {
     "cue": "Arregla una pequeña molestia doméstica que ya habías acordado resolver.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "luteal_071": {
@@ -1880,13 +1880,13 @@
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "luteal_073": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "luteal_074": {
     "cue": "Propón un paseo corto y sencillo, con libertad para rechazarlo.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "luteal_075": {
@@ -1905,8 +1905,8 @@
     "context": "Puedes apoyar sin decidir por ella."
   },
   "luteal_078": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "luteal_079": {
@@ -1926,22 +1926,22 @@
   },
   "luteal_082": {
     "cue": "Ofrece preparar con antelación una comida acordada para una tarde con menos prisas.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "luteal_083": {
     "cue": "Si pide aligerar la agenda, encárgate de un cambio práctico.",
     "support": "Deja que termine la frase antes de tu siguiente pregunta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "luteal_084": {
     "cue": "Revisa tu parte de las próximas tareas sin asumir cómo se siente.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "luteal_085": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "luteal_086": {
@@ -1951,17 +1951,17 @@
   },
   "luteal_087": {
     "cue": "Completa tu parte de la colada, incluido doblar y guardar la ropa.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
   "luteal_088": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Resume lo que has oído y comprueba si entendiste bien.",
     "context": "Termina la tarea sin dejarle la organización."
   },
   "luteal_089": {
     "cue": "Prepara el desayuno si le viene bien y recoge después.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "luteal_090": {
@@ -1976,16 +1976,16 @@
   },
   "luteal_092": {
     "cue": "Despeja una superficie común sin mover sus objetos personales.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "luteal_093": {
     "cue": "Ofrece encargarte de un recado acordado.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "luteal_094": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
     "support": "Pregunta si le apetece un abrazo y acepta ambas respuestas con cariño.",
     "context": "No conviertas la ayuda en una petición de elogios o intimidad."
   },
@@ -2001,7 +2001,7 @@
   },
   "luteal_097": {
     "cue": "Haz tu parte de las tareas domésticas para que pueda descansar si quiere.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "luteal_098": {
@@ -2020,18 +2020,18 @@
     "context": "Mantén claras y manejables tus responsabilidades."
   },
   "luteal_101": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "luteal_102": {
     "cue": "Propón un paseo corto y sencillo, con libertad para rechazarlo.",
     "support": "Deja que termine la frase antes de tu siguiente pregunta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "luteal_103": {
     "cue": "Propón dos cenas sencillas y pregunta cuál le viene bien.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "luteal_104": {
@@ -2045,7 +2045,7 @@
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "luteal_106": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Comparte algo que valoras de vuestro tiempo juntos.",
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
@@ -2061,7 +2061,7 @@
   },
   "luteal_109": {
     "cue": "Antes de la regla estimada, pregunta si necesita reponer sus productos habituales.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "luteal_110": {
@@ -2071,7 +2071,7 @@
   },
   "luteal_111": {
     "cue": "Si pide aligerar la agenda, encárgate de un cambio práctico.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
   "luteal_112": {
@@ -2080,7 +2080,7 @@
     "context": "Termina la tarea sin dejarle la organización."
   },
   "luteal_113": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Pregunta si le apetece un abrazo y acepta ambas respuestas con cariño.",
     "context": "No conviertas la ayuda en una petición de elogios o intimidad."
   },
@@ -2095,8 +2095,8 @@
     "context": "Puedes apoyar sin decidir por ella."
   },
   "luteal_116": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "luteal_117": {
@@ -2116,17 +2116,17 @@
   },
   "luteal_120": {
     "cue": "Despeja una superficie común sin mover sus objetos personales.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "luteal_121": {
     "cue": "Ofrece encargarte de un recado acordado.",
     "support": "Deja que termine la frase antes de tu siguiente pregunta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "luteal_122": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "luteal_123": {
@@ -2156,17 +2156,17 @@
   },
   "luteal_128": {
     "cue": "Revisa los productos compartidos del baño y repón lo que se acaba.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "luteal_129": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
     "support": "Aparta el teléfono y escucha sin preparar tu respuesta.",
     "context": "No cuentes su experiencia personal como un chiste."
   },
   "luteal_130": {
     "cue": "Propón un paseo corto y sencillo, con libertad para rechazarlo.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
   "luteal_131": {
@@ -2176,7 +2176,7 @@
   },
   "luteal_132": {
     "cue": "Termina un trámite administrativo que sea responsabilidad tuya.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "luteal_133": {
@@ -2185,18 +2185,18 @@
     "context": "Los pequeños actos fiables importan más que una gran promesa."
   },
   "luteal_134": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Nombra un esfuerzo que hayas notado y dale las gracias por ello.",
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "luteal_135": {
     "cue": "Ofrece preparar un tentempié o comida para llevar según sus gustos.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "luteal_136": {
     "cue": "Termina una pequeña cosa prometida y avisa de que está hecha.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "luteal_137": {
@@ -2216,12 +2216,12 @@
   },
   "luteal_140": {
     "cue": "Revisa tu parte de las próximas tareas sin asumir cómo se siente.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "luteal_141": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "luteal_142": {
@@ -2235,7 +2235,7 @@
     "context": "Una promesa resulta más fiable con un plazo realista."
   },
   "luteal_144": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Comparte algo que valoras de vuestro tiempo juntos.",
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
@@ -2251,7 +2251,7 @@
   },
   "luteal_147": {
     "cue": "Saca la basura y cambia la bolsa.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "Puedes escuchar con atención sin coincidir en cada detalle."
   },
   "luteal_148": {
@@ -2261,17 +2261,17 @@
   },
   "luteal_149": {
     "cue": "Ofrece encargarte de un recado acordado.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "Una oferta ayuda solo si «no» es una opción real."
   },
   "luteal_150": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
     "support": "Resume lo que has oído y comprueba si entendiste bien.",
     "context": "Termina la tarea sin dejarle la organización."
   },
   "luteal_151": {
     "cue": "Ofrece agua o una bebida habitual y deja que elija.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "luteal_152": {
@@ -2286,12 +2286,12 @@
   },
   "luteal_154": {
     "cue": "Arregla una pequeña molestia doméstica que ya habías acordado resolver.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "luteal_155": {
     "cue": "Guarda las sobras y deja la cocina lista para la siguiente comida.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "luteal_156": {
@@ -2300,7 +2300,7 @@
     "context": "No conviertas la ayuda en una petición de elogios o intimidad."
   },
   "luteal_157": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
     "support": "Pregunta qué le gustaría que recordaras para la próxima vez.",
     "context": "Haz una pregunta clara en vez de comprobar constantemente cómo está."
   },
@@ -2311,7 +2311,7 @@
   },
   "luteal_159": {
     "cue": "Propón dos cenas sencillas y pregunta cuál le viene bien.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "luteal_160": {
@@ -2325,23 +2325,23 @@
     "context": "No uses esta aplicación para ganar una discusión."
   },
   "luteal_162": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Agradece un gesto cotidiano que suele pasar desapercibido.",
     "context": "Mantén claras y manejables tus responsabilidades."
   },
   "luteal_163": {
     "cue": "Ofrece preparar un tentempié o comida para llevar según sus gustos.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "Pregunta antes de tocar o mover pertenencias personales."
   },
   "luteal_164": {
     "cue": "Termina una pequeña cosa prometida y avisa de que está hecha.",
     "support": "Deja que termine la frase antes de tu siguiente pregunta.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "luteal_165": {
     "cue": "Antes de la regla estimada, pregunta si necesita reponer sus productos habituales.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Respeta un límite aunque no entiendas su motivo."
   },
   "luteal_166": {
@@ -2360,13 +2360,13 @@
     "context": "Una disculpa nombra tu acción y cómo vas a repararla."
   },
   "luteal_169": {
-    "cue": "Ofrece preparar la cena; pregunta primero qué le apetece.",
+    "cue": "Ofrece preparar la cena;\npregunta primero qué le apetece.",
     "support": "Resume lo que has oído y comprueba si entendiste bien.",
     "context": "Termina la tarea sin dejarle la organización."
   },
   "luteal_170": {
     "cue": "Lava y guarda los platos sin dejarle el último paso.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Sentirse bien no obliga a socializar ni a tener intimidad."
   },
   "luteal_171": {
@@ -2375,18 +2375,18 @@
     "context": "Los pequeños actos fiables importan más que una gran promesa."
   },
   "luteal_172": {
-    "cue": "Compra los alimentos acordados; consulta antes de sustituirlos.",
+    "cue": "Compra los alimentos acordados;\nconsulta antes de sustituirlos.",
     "support": "Nombra un esfuerzo que hayas notado y dale las gracias por ello.",
     "context": "No deduzcas su ánimo de la fase estimada del ciclo."
   },
   "luteal_173": {
     "cue": "Prepara el desayuno si le viene bien y recoge después.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Pausad una conversación tensa y acordad cuándo retomarla."
   },
   "luteal_174": {
     "cue": "Prepara tus cosas para mañana para reducir las prisas matutinas.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "Observa qué ayudó y pregunta antes de repetirlo otro día."
   },
   "luteal_175": {
@@ -2405,8 +2405,8 @@
     "context": "Puedes apoyar sin decidir por ella."
   },
   "luteal_178": {
-    "cue": "Pregunta si ayudaría llevar las bolsas pesadas; acepta su respuesta.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "cue": "Pregunta si ayudaría llevar las bolsas pesadas;\nacepta su respuesta.",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "Lo que dice sobre su bienestar importa más que la estimación del calendario."
   },
   "luteal_179": {
@@ -2440,7 +2440,7 @@
     "context": "No sugieras medicamentos basándote en este calendario."
   },
   "reserve_menstrual_002": {
-    "cue": "Ofrece vaciar discretamente la papelera del baño; respeta su privacidad.",
+    "cue": "Ofrece vaciar discretamente la papelera del baño;\nrespeta su privacidad.",
     "support": "Pregunta qué parte de una nueva responsabilidad no está clara.",
     "context": "Una rutina cambiada merece un acuerdo actualizado."
   },
@@ -2450,7 +2450,7 @@
     "context": "Una rutina cambiada merece un acuerdo actualizado."
   },
   "reserve_mid_cycle_002": {
-    "cue": "Pregunta qué cercanía desea; una tarde tranquila es una respuesta completa.",
+    "cue": "Pregunta qué cercanía desea;\nuna tarde tranquila es una respuesta completa.",
     "support": "Pregunta qué parte de una nueva responsabilidad no está clara.",
     "context": "Una rutina cambiada merece un acuerdo actualizado."
   },
@@ -2460,12 +2460,12 @@
     "context": "Una rutina cambiada merece un acuerdo actualizado."
   },
   "reserve_menstrual_003": {
-    "cue": "Si dice que está incómoda, ofrece su objeto habitual de confort; si no, haz una tarea cotidiana.",
+    "cue": "Si dice que está incómoda, ofrece su objeto habitual de confort;\nsi no, haz una tarea cotidiana.",
     "support": "Pregunta qué hizo satisfactoria una tarea reciente.",
     "context": "No compares su capacidad actual con la de otra persona."
   },
   "reserve_follicular_003": {
-    "cue": "Pregunta si quiere planear una salida; quedarse en casa es igual de válido.",
+    "cue": "Pregunta si quiere planear una salida;\nquedarse en casa es igual de válido.",
     "support": "Pregunta qué hizo satisfactoria una tarea reciente.",
     "context": "No compares su capacidad actual con la de otra persona."
   },
@@ -2480,7 +2480,7 @@
     "context": "No compares su capacidad actual con la de otra persona."
   },
   "reserve_menstrual_004": {
-    "cue": "Pregunta si una cena más sencilla ayudaría durante la regla; respeta su apetito.",
+    "cue": "Pregunta si una cena más sencilla ayudaría durante la regla;\nrespeta su apetito.",
     "support": "Pregunta si para decidir hace falta más información o más tiempo.",
     "context": "Un plazo elegido por ti no es automáticamente su urgencia."
   },
@@ -2555,7 +2555,7 @@
     "context": "No gastes dinero compartido en una sorpresa sin límites acordados."
   },
   "reserve_luteal_007": {
-    "cue": "Pregunta si quiere un fin de semana flexible; no decidas por la fase.",
+    "cue": "Pregunta si quiere un fin de semana flexible;\nno decidas por la fase.",
     "support": "Pregunta para qué compromiso quiere reservar tiempo esta semana.",
     "context": "No gastes dinero compartido en una sorpresa sin límites acordados."
   },
@@ -2680,7 +2680,7 @@
     "context": "Sus metas profesionales merecen tiempo junto a las obligaciones compartidas."
   },
   "reserve_all_017": {
-    "cue": "Ofrece cambiar las sábanas; acuerda primero el momento.",
+    "cue": "Ofrece cambiar las sábanas;\nacuerda primero el momento.",
     "support": "Pregunta si quiere fijar una hora de fin para los planes sociales de hoy.",
     "context": "Ayudar con un formulario no te autoriza a firmarlo por ella."
   },
@@ -2705,7 +2705,7 @@
     "context": "Una preferencia puede ser concreta sin ser irrazonable."
   },
   "reserve_all_022": {
-    "cue": "Dividid una tarea grande en pasos; completa tu parte acordada.",
+    "cue": "Dividid una tarea grande en pasos;\ncompleta tu parte acordada.",
     "support": "Pregunta si quiere que estés presente en una llamada difícil acordada.",
     "context": "No la conviertas en público de tus quejas por ayudarla."
   },
@@ -2867,7 +2867,7 @@
   "reserve_all_054": {
     "cue": "Revisa el vencimiento de una factura compartida y tu parte acordada.",
     "support": "Pregunta qué fuente de información le daría confianza para esta decisión.",
-    "context": "El silencio puede ser cómodo; pregunta antes de llenarlo."
+    "context": "A veces se está a gusto en silencio.\nLa conversación puede esperar."
   },
   "reserve_all_055": {
     "cue": "Ofrece medir el espacio antes de comprar un mueble compartido.",
@@ -2931,7 +2931,7 @@
   },
   "reserve_all_067": {
     "cue": "Ofrece estar en casa en la franja de entrega acordada.",
-    "support": "Pregunta: «¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
+    "support": "«¿Quieres que escuche, que proponga ideas o que ayude con algo?»",
     "context": "El trabajo doméstico incluye notar qué hay que hacer."
   },
   "reserve_all_068": {
@@ -2941,7 +2941,7 @@
   },
   "reserve_all_069": {
     "cue": "Ofrece cambiar de hora tu tarea ruidosa.",
-    "support": "Pregunta: «¿Qué haría tu tarde más fácil?»",
+    "support": "«¿Qué haría tu tarde más fácil?»",
     "context": "El permiso para ayudar no autoriza a leer mensajes privados."
   },
   "reserve_all_070": {
@@ -2951,7 +2951,7 @@
   },
   "reserve_all_071": {
     "cue": "Ofrece imprimir u ordenar los documentos de viaje compartidos acordados.",
-    "support": "Di: «Podemos cambiar el plan si ya no te viene bien».",
+    "support": "«Podemos cambiar el plan si ya no te viene bien».",
     "context": "Sus amistades no necesitan tu supervisión."
   },
   "reserve_all_072": {
@@ -2966,12 +2966,12 @@
   },
   "reserve_all_074": {
     "cue": "Pon un recordatorio para tu tarea doméstica habitual.",
-    "support": "Pregunta qué parte del día fue más difícil; ella elige cuánto contar.",
+    "support": "Pregunta qué parte del día fue más difícil;\nella elige cuánto contar.",
     "context": "Una estimación de la app no puede determinar un día fértil."
   },
   "reserve_all_075": {
     "cue": "Ofrece gestionar la renovación de la suscripción compartida acordada.",
-    "support": "Di: «No tienes que explicarlo todo ahora».",
+    "support": "«Estoy aquí cuando te apetezca hablar».",
     "context": "El consentimiento pasado no sustituye una respuesta actual."
   },
   "reserve_all_076": {
@@ -2991,7 +2991,7 @@
   },
   "reserve_all_079": {
     "cue": "Despeja su espacio de trabajo retirando tus trastos.",
-    "support": "Di: «Me encargo de mi parte; no tienes que recordármelo».",
+    "support": "«Me encargo de mi parte;\nno tienes que recordármelo».",
     "context": "No comprometas su tiempo con familiares o amigos."
   },
   "reserve_all_080": {
@@ -3011,7 +3011,7 @@
   },
   "reserve_all_083": {
     "cue": "Comprueba que llevas tus llaves antes de salir juntos.",
-    "support": "Pregunta: «¿Hay algo que quieras celebrar hoy?»",
+    "support": "«¿Hay algo que quieras celebrar hoy?»",
     "context": "La equidad considera tiempo y esfuerzo, no solo el número de tareas."
   },
   "reserve_all_084": {
@@ -3021,7 +3021,7 @@
   },
   "reserve_all_085": {
     "cue": "Ofrece probar la videollamada antes de la llamada familiar acordada.",
-    "support": "Di: «Entiendo que esto es importante para ti».",
+    "support": "«Entiendo que esto es importante para ti».",
     "context": "Evita hablar de asuntos confidenciales donde otros puedan oír."
   },
   "reserve_all_086": {
