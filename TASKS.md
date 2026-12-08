@@ -1,5 +1,8 @@
 # TASKS
 
+Internal build 5 revises Today spacing and reduces the sphere. After review of the 318 English source lines, the sandbox uses 17 editorial combinations across the existing 11 locales. This is a short TestFlight review set. A replacement 90-day editorial reserve and physical device review remain open.
+
+
 Build 4 — each iOS sandbox archive starts with its own setup, cycle, history and card-free trial identity. Repeat launches of the same build retain progress. The setup shows the native archive number and the calendar explains the date. Apple signing, upload and device verification pending.
 
 

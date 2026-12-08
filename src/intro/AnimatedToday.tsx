@@ -112,7 +112,7 @@ export function AnimatedToday(props: AnimatedTodayProps) {
   const target = useMemo(() => slot ? {
     x:slot.x+slot.width/2,
     y:slot.y+slot.height/2-scrollY,
-    radius:Math.max(1,Math.min(slot.width,slot.height,360)/2),
+    radius:Math.max(1,Math.min(slot.width,slot.height,175)/2),
   }:null,[slot,scrollY]);
   const onRootLayout = useCallback((event: LayoutChangeEvent) => {
     const {width,height}=event.nativeEvent.layout;
@@ -128,13 +128,13 @@ export function AnimatedToday(props: AnimatedTodayProps) {
     const first = requestAnimationFrame(() => { second = requestAnimationFrame(() => reportScreenReady('/today')); });
     return () => { cancelAnimationFrame(first); if (second !== undefined) cancelAnimationFrame(second); };
   }, [surfaceReady, focus, appActive, pauseDestination, target, reportScreenReady, props.dateLine, props.phaseTitle, props.mind.text, props.support.text, props.action.text]);
-  const sphereLimit = Math.max(48, Math.min(280, view.width - 56));
+  const sphereLimit = Math.max(48, Math.min(175, view.width * 0.46, view.height * 0.24));
   const tapSize = slot ? Math.min(slot.height, slot.width, sphereLimit) : 0;
   const stackedFooter = fontScale > 1.35;
   const shortViewport = view.height > 0 && view.height - insets.top - insets.bottom < 600;
 
   function advice(part: AdvicePart, stage: 'mind'|'support'|'action') {
-    return <Reveal clock={clock} name={stage} done={done} style={{marginTop:shortViewport ? 4 : 8}}>
+    return <Reveal clock={clock} name={stage} done={done} >
       <Pressable onPress={()=>setDetail(part)} accessibilityRole="button"
         accessibilityLabel={`${part.label}. ${part.text}`}>
         <Text style={[styles.label,{color:palette.ink}]}>{part.label}</Text>
@@ -171,14 +171,14 @@ export function AnimatedToday(props: AnimatedTodayProps) {
       <Text style={[styles.date,{color:palette.ink}]}>{props.dateLine}</Text>
       <BrandHomeButton size={34} color={palette.ink} style={styles.brandHit}/>
     </Reveal>
-    <Reveal clock={clock} name="phase" done={done} style={{marginTop:4}}>
+    <Reveal clock={clock} name="phase" done={done}>
       <Text style={[styles.phase,{color:palette.ink}]}>{props.phaseTitle}</Text>
-      {props.phaseDescription ? <Text style={[styles.description,{color:palette.secondary}]}>{props.phaseDescription}</Text>:null}
+      
       {props.disclosure ? <Text style={styles.disclosure}>{props.disclosure}</Text>:null}
     </Reveal>
     {advice(props.mind,'mind')}
     {/* Text keeps its natural height; the unchanged surface follows this measured scroll slot. */}
-    <View onLayout={onSlotLayout} style={[styles.sphereSlot, shortViewport && styles.compactSphere, { maxHeight: sphereLimit }]}>
+    <View onLayout={onSlotLayout} style={[styles.sphereSlot, shortViewport && styles.compactSphere, { height: sphereLimit, maxHeight: sphereLimit }]}>
       {done && focus && appActive && !pauseDestination && !access.reduce && !access.reader ? (
         <Pressable accessible={false} testID="today-sphere" onPress={() => surface.current?.pulse()}
           style={{ position: 'absolute', width: tapSize, height: tapSize, borderRadius: tapSize / 2 }} />
@@ -213,6 +213,7 @@ export function AnimatedToday(props: AnimatedTodayProps) {
         <ScrollView contentContainerStyle={{padding:24}}>
           <Text style={{fontSize:21,lineHeight:26,color:palette.ink,marginBottom:18}}>{detail?.label}</Text>
           <Text style={{fontSize:19,lineHeight:29,color:palette.ink}}>{detail?.text}</Text>
+          {props.phaseDescription ? <Text style={[styles.description,{color:palette.secondary}]}>{props.phaseDescription}</Text> : null}
           {detail?.note ? <Text style={{fontSize:16,lineHeight:25,color:palette.secondary,marginTop:14}}>{detail.note}</Text> : null}
           <Text style={{fontSize:16,lineHeight:23,color:palette.secondary,marginTop:14}}>{props.gratitude}</Text>
         </ScrollView>
@@ -225,7 +226,7 @@ const styles=StyleSheet.create({
   root:{flex:1,overflow:'hidden'},
   surfaceClip:{position:'absolute',left:0,top:0,overflow:'hidden'},
   scroll:{flex:1},
-  content:{paddingHorizontal:18,paddingBottom:8},
+  content:{paddingHorizontal:22,paddingBottom:14,gap:8,justifyContent:'space-evenly'},
   header:{minHeight:44,flexDirection:'row',alignItems:'center',justifyContent:'space-between'},
   brandHit:{width:44,height:44,justifyContent:'center',alignItems:'center'},
   date:{flex:1,textAlign:'center',fontSize:14,lineHeight:20,marginHorizontal:4},
@@ -236,7 +237,7 @@ const styles=StyleSheet.create({
   compactBody:{fontSize:15,lineHeight:20},
   compactSphere:{minHeight:44,flexBasis:44,marginVertical:2},
   note:{fontSize:14,lineHeight:21,textAlign:'center',marginTop:4},
-  sphereSlot:{flexGrow:1,flexBasis:52,minHeight:52,marginVertical:4,alignItems:'center',justifyContent:'center'},
+  sphereSlot:{flexShrink:1,height:'19%',minHeight:52,marginVertical:0,alignItems:'center',justifyContent:'center'},
   footer:{minHeight:48,flexDirection:'row',alignItems:'center',paddingHorizontal:9,gap:8},
   footerStack:{flexDirection:'column',alignItems:'stretch'},
   footerButtonStack:{flex:0},
