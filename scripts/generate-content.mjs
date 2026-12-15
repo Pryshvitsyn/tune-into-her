@@ -1,6 +1,8 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
+import { choiceContent } from './choice-content.mjs';
+
 // Editorial source of truth: aligned, independently readable sentences per locale.
 // Combinations are varied daily bundles, not hundreds of independent principles.
 const root = process.cwd();
@@ -91,3 +93,4 @@ for (const [file, value] of Object.entries(outputs)) {
   } else await writeFile(path.join(root, file), text);
 }
 console.log(`${checkOnly ? 'Checked' : 'Generated'} ${catalog.length} distinct three-part bundles across ${languages.length} locales from 318 editorial texts per locale (90 per section plus 48 phase actions).`);
+await choiceContent(languages, checkOnly);

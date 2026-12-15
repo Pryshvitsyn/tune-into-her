@@ -1,5 +1,13 @@
 # TASKS
 
+## 15 December 2026 · Build 8
+
+- [x] Preserve legacy identities and import the reviewed English bank verbatim in isolated internal mode.
+- [x] Bundle 11 locales, wire Today, preview, demo, history and optional stock follow-up, and exercise all 400 IDs.
+- [x] Run content checks, tests, font checks, both Hermes exports, headless renderer comparisons and the store readiness check. [Proof and outstanding gates](release/evidence/choice-v1/README.md).
+- [ ] Create a local 1.0.0 (8) archive on the configured signing Mac. No upload has been authorized.
+- [ ] Complete physical-device and simulator QA, native-speaker and Baba Malay community review, clinical review and the remaining release checklist. Keep the PR in draft.
+
 Build 7 distributes vertical space between Today sections and resizes the existing live sphere in privacy mode. Signed iPhone visual verification pending.
 
 Build 6 device check: open setup and edit date, verify cancellation, toggle the sphere twice with a background/foreground round trip, and inspect Today with large text. Signing and TestFlight processing require the configured Mac.

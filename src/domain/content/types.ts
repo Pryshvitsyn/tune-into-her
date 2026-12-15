@@ -17,7 +17,10 @@ export interface LocalizedCue {
   support: string;
 }
 
+export type SupplyStatus = 'open' | 'enough' | 'declined';
+
 export interface DailySelection {
+  supply?: SupplyStatus;
   date: string;
   cueId: string;
   cycleFingerprint: string;

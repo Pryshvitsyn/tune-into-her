@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 
 import type { DailySelection, SelectionStore } from '../src/domain/content/types';
 import { NotificationScheduler, type NotificationBackend } from '../src/services/notifications/NotificationScheduler';
@@ -10,7 +10,7 @@ class FakeBackend implements NotificationBackend {
   async cancel(identifier: string) { this.scheduled = this.scheduled.filter((item) => item.identifier !== identifier); }
   async schedule(date: Date, title: string, body: string, data: Record<string, string>) { const identifier = `notification-${data.date}`; this.scheduled.push({ identifier, date, title, body, content: { data } }); return identifier; }
   async requestPermission() { return true; }
-  async permissionStatus() { return 'granted' as const; }
+  async permissionStatus(): ReturnType<NotificationBackend['permissionStatus']> { return 'granted'; }
 }
 
 const base = { settings: { lastKnownPeriodStart: '2026-01-01' as const, typicalCycleLength: 28, typicalPeriodLength: 5 }, language: 'en' as const, reminder: { enabled: true, hour: 8, minute: 30 }, brandName: 'Test Brand' };
@@ -53,6 +53,27 @@ describe('notification scheduler', () => {
 
 
 describe('notification privacy and deletion', () => {
+  it.each(['denied', 'undetermined', 'disabled', 'unavailable'] as const)('keeps daily selections independent of %s notifications', async status => {
+    const backend = new FakeBackend();
+    const store = new MemoryStore();
+    const scheduler = new NotificationScheduler(backend, store);
+    const read = vi.spyOn(store, 'readAll');
+    const write = vi.spyOn(store, 'writeAll');
+    await scheduler.rebuild(base, new Date(2026, 0, 2, 7));
+    expect(backend.scheduled.length).toBeGreaterThan(0);
+    const permission = vi.spyOn(backend, 'requestPermission').mockResolvedValue(false);
+    const check = vi.spyOn(backend, 'permissionStatus');
+    if (status === 'unavailable') {
+      check.mockRejectedValue(new Error('No platform service'));
+      permission.mockRejectedValue(new Error('No dialog'));
+    } else if (status !== 'disabled') check.mockResolvedValue(status);
+    await scheduler.rebuild({ ...base, reminder: { enabled: status !== 'disabled', hour: 8, minute: 0 } });
+    expect(backend.scheduled).toHaveLength(0);
+    expect(permission).not.toHaveBeenCalled();
+    expect(read).not.toHaveBeenCalled();
+    expect(write).not.toHaveBeenCalled();
+    if (status !== 'disabled') expect(await scheduler.requestPermission()).toBe(false);
+  });
   it('never exposes cycle day or personalized context on the lock screen', async () => {
     const backend = new FakeBackend(); const scheduler = new NotificationScheduler(backend, new MemoryStore());
     await scheduler.rebuild(base, new Date(2026, 0, 2, 7));

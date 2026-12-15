@@ -12,14 +12,13 @@ import uk from '../../../content/locales/uk.json';
 import zhHans from '../../../content/locales/zh-Hans.json';
 import type { SupportedLanguage } from '../../config/constants';
 
+import { choiceCatalog, choiceCue, choiceEnabled } from './choice';
 import type { CueMetadata, LocalizedCue } from './types';
 
 const catalog = catalogJson as CueMetadata[];
 const locales = { en, it, ru, uk, es, fr, de, hi, "zh-Hans": zhHans, ms, mbf } as Record<SupportedLanguage, Record<string, LocalizedCue>>;
 
-// Reviewed combinations for internal phone testing. Resolve existing translations by
-// component identity so the same idea reaches preview, Today and history.
-const phases = ['menstrual', 'follicular', 'mid_cycle', 'luteal'] as const;
+// This prior 17-item set is read-only. A saved review5_* ID must keep its original text.
 const reviewed = [
   ['action_10', 5, 2], ['action_17', 21, 16], ['action_18', 11, 17],
   ['action_22', 0, 68], ['support_68', 17, 39], ['support_13', 8, 11],
@@ -39,19 +38,16 @@ const bundles = reviewed.map(([actionId, supportIndex, contextIndex], index) => 
   const action = source(spokenAction ? 'supportId' : 'actionId', actionId);
   const support = source('supportId', 'support_' + supportIndex);
   const context = source('contextId', 'context_' + contextIndex);
-  const eligible = spokenAction || actionId.startsWith('action_') ? [...phases] : action.phases;
-  const meta: CueMetadata = { ...action, id: 'review5_' + (index + 1), phases: eligible,
-    tags: ['reviewed'], actionId, supportId: support.supportId, contextId: context.contextId };
-  return { meta, action, spokenAction, support, context };
+  return { id: 'review5_' + (index + 1), action, spokenAction, support, context };
 });
-const reviewedCatalog = bundles.map(bundle => bundle.meta);
 
 export function getCatalog(): CueMetadata[] {
-  return process.env.EXPO_PUBLIC_BILLING_ENVIRONMENT === 'sandbox' ? reviewedCatalog : catalog;
+  return choiceEnabled() ? choiceCatalog : catalog;
 }
 
 export function getLocalizedCue(language: SupportedLanguage, id: string): LocalizedCue {
-  const bundle = bundles.find(item => item.meta.id === id);
+  if (id.startsWith('cf1_')) return choiceCue(language,id);
+  const bundle = bundles.find(item => item.id === id);
   if (bundle) {
     const bank = locales[language];
     return { cue: bank[bundle.action.id]![bundle.spokenAction ? 'support' : 'cue'], support: bank[bundle.support.id]!.support,

@@ -89,7 +89,7 @@ export async function buildDemoDays(language: SupportedLanguage): Promise<DemoDa
       phase,
       cueId,
       cue: { ...getLocalizedCue(language, cueId) },
-      reminders: dailyReminders(date, language),
+      reminders: dailyReminders(date, language, cueId),
     });
   }
   return days;

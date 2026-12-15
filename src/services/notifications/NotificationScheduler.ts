@@ -35,6 +35,8 @@ export class NotificationScheduler {
       if (item.content.data?.kind === 'daily-cycle-cue') await this.backend.cancel(item.identifier);
     }
     if (!request.reminder.enabled) return;
+    // Permission may have changed since setup. A background rebuild must never prompt.
+    if (await this.backend.permissionStatus().catch(() => 'undetermined') !== 'granted') return;
 
     const today = toDateOnly(now);
     for (let offset = 0; offset < NOTIFICATION_HORIZON_DAYS; offset += 1) {
@@ -59,7 +61,8 @@ export class NotificationScheduler {
   }
 
   async requestPermission(): Promise<boolean> {
-    return this.backend.requestPermission();
+    // An unavailable permission dialog should never block setup.
+    return this.backend.requestPermission().catch(() => false);
   }
 
   async permissionStatus(): Promise<'granted' | 'denied' | 'undetermined'> {

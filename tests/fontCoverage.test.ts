@@ -3,10 +3,13 @@ import { existsSync, readFileSync } from 'node:fs';
 
 import { describe, expect, it } from 'vitest';
 
+import records from '../content/choice-v1/en.json';
 import { SUPPORTED_LANGUAGES } from '../src/config/constants';
 import languages from '../src/config/languages.json';
+import { phrase } from '../src/domain/content/choice';
 import { dailyReminders } from '../src/domain/content/dailyGuidance';
 import { addCalendarDays } from '../src/domain/cycle/dateOnly';
+import rhythms from '../src/education/rhythms.json';
 import { getDemoCopy } from '../src/i18n/acceleratedDemo';
 import interfaceCopy from '../src/i18n/interface.json';
 import releaseCopy from '../src/i18n/releaseCopy.json';
@@ -104,7 +107,8 @@ describe('bundled original Linux Libertine O', () => {
     const guidance = Array.from({ length: 90 }, (_, index) => dailyReminders(
       addCalendarDays('2026-01-01', index), language));
     const ui = [resources[language].translation, interfaceCopy[language], releaseCopy[language],
-      theaCopy[language], getDemoCopy(language), content, guidance, dates, weekdays];
+      theaCopy[language], getDemoCopy(language), content, guidance, dates, weekdays, rhythms[language],
+      records.map(record => phrase(language, record.id))];
     const characters = new Set(ui.flatMap(textValues).join(''));
     const missing = [...characters].filter(character => !/\s/u.test(character) && !glyphIndex(character.codePointAt(0)!));
     expect(missing, `${language}: missing actual font glyphs`).toEqual([]);

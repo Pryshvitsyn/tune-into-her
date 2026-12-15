@@ -1,5 +1,12 @@
 # ARCHITECTURE
-Updated: 2026-11-15 (Europe/Rome); final UX/education/private-QA work preserves the approved launch and monetization architecture.
+
+## Internal offline catalog · 15 December 2026
+
+The candidate is selected only with `EXPO_PUBLIC_CONTENT_MODE=choice-v1` and `EXPO_PUBLIC_DISTRIBUTION=internal`. `scripts/choice-content.mjs` validates the frozen English payload and 10 matching ID dictionaries. The checked-in pairing plan generates 170 metadata rows and a separate 318-slot identity map. The original generator continues to verify the legacy 610 rows independently. The release script rejects the internal switches.
+
+New selections with `contentVersion=5` use `cf1_` IDs. The serialized selection store keeps the ID, date, fingerprint and at most one optional local supply response across history. Existing selections win for the same day. The 08:00 boundary remains independent of permission and reminder time. Only elapsed dates before the selected day influence the next selection. After an unconfirmed rollover, only the 106 all-phase packages are eligible.
+
+The onboarding preview uses the same selector against a read-only store. Demo history stays in memory. Detail prompts rotate by guidance date while gratitude follows the selected package. The historic `review5_` lookups remain available for prior days. Education content and source links have no input into the cycle engine.
 
 ## Frontend
 

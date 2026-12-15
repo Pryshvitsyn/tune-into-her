@@ -1,0 +1,3210 @@
+[
+  {
+    "id": "cf1_actions_001",
+    "actionId": "actions_001",
+    "supportId": "support_092",
+    "contextId": "context_097",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_002",
+    "actionId": "actions_002",
+    "supportId": "support_013",
+    "contextId": "context_025",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_003",
+    "actionId": "actions_003",
+    "supportId": "support_050",
+    "contextId": "context_036",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_004",
+    "actionId": "actions_004",
+    "supportId": "support_085",
+    "contextId": "context_087",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_005",
+    "actionId": "actions_005",
+    "supportId": "support_074",
+    "contextId": "context_044",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_006",
+    "actionId": "actions_006",
+    "supportId": "support_055",
+    "contextId": "context_022",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_007",
+    "actionId": "actions_007",
+    "supportId": "support_010",
+    "contextId": "context_091",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_008",
+    "actionId": "actions_008",
+    "supportId": "support_080",
+    "contextId": "context_005",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_009",
+    "actionId": "actions_009",
+    "supportId": "support_045",
+    "contextId": "context_088",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_010",
+    "actionId": "actions_010",
+    "supportId": "support_011",
+    "contextId": "context_076",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_011",
+    "actionId": "actions_011",
+    "supportId": "support_023",
+    "contextId": "context_003",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_012",
+    "actionId": "actions_012",
+    "supportId": "support_067",
+    "contextId": "context_046",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_013",
+    "actionId": "actions_013",
+    "supportId": "support_038",
+    "contextId": "context_102",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_014",
+    "actionId": "actions_014",
+    "supportId": "support_082",
+    "contextId": "context_009",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_015",
+    "actionId": "actions_015",
+    "supportId": "support_099",
+    "contextId": "context_058",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_016",
+    "actionId": "actions_016",
+    "supportId": "support_057",
+    "contextId": "context_093",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_017",
+    "actionId": "actions_017",
+    "supportId": "support_096",
+    "contextId": "context_109",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_018",
+    "actionId": "actions_018",
+    "supportId": "support_006",
+    "contextId": "context_017",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_019",
+    "actionId": "actions_019",
+    "supportId": "support_020",
+    "contextId": "context_021",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_020",
+    "actionId": "actions_020",
+    "supportId": "support_034",
+    "contextId": "context_065",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_021",
+    "actionId": "actions_021",
+    "supportId": "support_083",
+    "contextId": "context_070",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_022",
+    "actionId": "actions_022",
+    "supportId": "support_060",
+    "contextId": "context_089",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_023",
+    "actionId": "actions_023",
+    "supportId": "support_008",
+    "contextId": "context_049",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_024",
+    "actionId": "actions_024",
+    "supportId": "support_024",
+    "contextId": "context_106",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_025",
+    "actionId": "actions_025",
+    "supportId": "support_007",
+    "contextId": "context_004",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_026",
+    "actionId": "actions_026",
+    "supportId": "support_104",
+    "contextId": "context_067",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_027",
+    "actionId": "actions_027",
+    "supportId": "support_037",
+    "contextId": "context_069",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_028",
+    "actionId": "actions_028",
+    "supportId": "support_070",
+    "contextId": "context_010",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_029",
+    "actionId": "actions_029",
+    "supportId": "support_015",
+    "contextId": "context_072",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_030",
+    "actionId": "actions_030",
+    "supportId": "support_048",
+    "contextId": "context_028",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_031",
+    "actionId": "actions_031",
+    "supportId": "support_062",
+    "contextId": "context_038",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_032",
+    "actionId": "actions_032",
+    "supportId": "support_018",
+    "contextId": "context_101",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_033",
+    "actionId": "actions_033",
+    "supportId": "support_056",
+    "contextId": "context_047",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_034",
+    "actionId": "actions_034",
+    "supportId": "support_094",
+    "contextId": "context_079",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_035",
+    "actionId": "actions_035",
+    "supportId": "support_036",
+    "contextId": "context_073",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_036",
+    "actionId": "actions_036",
+    "supportId": "support_025",
+    "contextId": "context_053",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_037",
+    "actionId": "actions_037",
+    "supportId": "support_047",
+    "contextId": "context_041",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_038",
+    "actionId": "actions_038",
+    "supportId": "support_027",
+    "contextId": "context_078",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_039",
+    "actionId": "actions_039",
+    "supportId": "support_028",
+    "contextId": "context_026",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_040",
+    "actionId": "actions_040",
+    "supportId": "support_046",
+    "contextId": "context_043",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_041",
+    "actionId": "actions_041",
+    "supportId": "support_052",
+    "contextId": "context_066",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_042",
+    "actionId": "actions_042",
+    "supportId": "support_051",
+    "contextId": "context_083",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_043",
+    "actionId": "actions_043",
+    "supportId": "support_097",
+    "contextId": "context_096",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_044",
+    "actionId": "actions_044",
+    "supportId": "support_105",
+    "contextId": "context_108",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_045",
+    "actionId": "actions_045",
+    "supportId": "support_054",
+    "contextId": "context_030",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_046",
+    "actionId": "actions_046",
+    "supportId": "support_043",
+    "contextId": "context_042",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_047",
+    "actionId": "actions_047",
+    "supportId": "support_072",
+    "contextId": "context_045",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_048",
+    "actionId": "actions_048",
+    "supportId": "support_102",
+    "contextId": "context_092",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_049",
+    "actionId": "actions_049",
+    "supportId": "support_041",
+    "contextId": "context_054",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_050",
+    "actionId": "actions_050",
+    "supportId": "support_098",
+    "contextId": "context_077",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_051",
+    "actionId": "actions_051",
+    "supportId": "support_001",
+    "contextId": "context_006",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_052",
+    "actionId": "actions_052",
+    "supportId": "support_014",
+    "contextId": "context_074",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_053",
+    "actionId": "actions_053",
+    "supportId": "support_026",
+    "contextId": "context_080",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_054",
+    "actionId": "actions_054",
+    "supportId": "support_058",
+    "contextId": "context_055",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_055",
+    "actionId": "actions_055",
+    "supportId": "support_044",
+    "contextId": "context_084",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_056",
+    "actionId": "actions_056",
+    "supportId": "support_053",
+    "contextId": "context_029",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_057",
+    "actionId": "actions_057",
+    "supportId": "support_012",
+    "contextId": "context_048",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_058",
+    "actionId": "actions_058",
+    "supportId": "support_066",
+    "contextId": "context_098",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_059",
+    "actionId": "actions_059",
+    "supportId": "support_063",
+    "contextId": "context_068",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_060",
+    "actionId": "actions_060",
+    "supportId": "support_004",
+    "contextId": "context_016",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_061",
+    "actionId": "actions_061",
+    "supportId": "support_090",
+    "contextId": "context_051",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_062",
+    "actionId": "actions_062",
+    "supportId": "support_030",
+    "contextId": "context_107",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_063",
+    "actionId": "actions_063",
+    "supportId": "support_064",
+    "contextId": "context_050",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_064",
+    "actionId": "actions_064",
+    "supportId": "support_005",
+    "contextId": "context_002",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_065",
+    "actionId": "actions_065",
+    "supportId": "support_078",
+    "contextId": "context_100",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_066",
+    "actionId": "actions_066",
+    "supportId": "support_075",
+    "contextId": "context_064",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_067",
+    "actionId": "actions_067",
+    "supportId": "support_049",
+    "contextId": "context_052",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_068",
+    "actionId": "actions_068",
+    "supportId": "support_103",
+    "contextId": "context_012",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_069",
+    "actionId": "actions_069",
+    "supportId": "support_061",
+    "contextId": "context_039",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_070",
+    "actionId": "actions_070",
+    "supportId": "support_065",
+    "contextId": "context_018",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_071",
+    "actionId": "actions_071",
+    "supportId": "support_086",
+    "contextId": "context_027",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_072",
+    "actionId": "actions_072",
+    "supportId": "support_019",
+    "contextId": "context_090",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_073",
+    "actionId": "actions_073",
+    "supportId": "support_076",
+    "contextId": "context_059",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_074",
+    "actionId": "actions_074",
+    "supportId": "support_071",
+    "contextId": "context_031",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_075",
+    "actionId": "actions_075",
+    "supportId": "support_077",
+    "contextId": "context_057",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_076",
+    "actionId": "actions_076",
+    "supportId": "support_091",
+    "contextId": "context_060",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_077",
+    "actionId": "actions_077",
+    "supportId": "support_009",
+    "contextId": "context_071",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_078",
+    "actionId": "actions_078",
+    "supportId": "support_035",
+    "contextId": "context_015",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_079",
+    "actionId": "actions_079",
+    "supportId": "support_084",
+    "contextId": "context_014",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_080",
+    "actionId": "actions_080",
+    "supportId": "support_087",
+    "contextId": "context_001",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_081",
+    "actionId": "actions_081",
+    "supportId": "support_039",
+    "contextId": "context_008",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_082",
+    "actionId": "actions_082",
+    "supportId": "support_016",
+    "contextId": "context_061",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_083",
+    "actionId": "actions_083",
+    "supportId": "support_069",
+    "contextId": "context_011",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_084",
+    "actionId": "actions_084",
+    "supportId": "support_108",
+    "contextId": "context_037",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_085",
+    "actionId": "actions_085",
+    "supportId": "support_032",
+    "contextId": "context_056",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_086",
+    "actionId": "actions_086",
+    "supportId": "support_017",
+    "contextId": "context_040",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_087",
+    "actionId": "actions_087",
+    "supportId": "support_107",
+    "contextId": "context_105",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_088",
+    "actionId": "actions_088",
+    "supportId": "support_042",
+    "contextId": "context_081",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_089",
+    "actionId": "actions_089",
+    "supportId": "support_093",
+    "contextId": "context_007",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_090",
+    "actionId": "actions_090",
+    "supportId": "support_081",
+    "contextId": "context_033",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_091",
+    "actionId": "actions_091",
+    "supportId": "support_002",
+    "contextId": "context_095",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_092",
+    "actionId": "actions_092",
+    "supportId": "support_003",
+    "contextId": "context_062",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_093",
+    "actionId": "actions_093",
+    "supportId": "support_059",
+    "contextId": "context_032",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_094",
+    "actionId": "actions_094",
+    "supportId": "support_031",
+    "contextId": "context_086",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_095",
+    "actionId": "actions_095",
+    "supportId": "support_079",
+    "contextId": "context_063",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_096",
+    "actionId": "actions_096",
+    "supportId": "support_088",
+    "contextId": "context_104",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_097",
+    "actionId": "actions_097",
+    "supportId": "support_101",
+    "contextId": "context_013",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_098",
+    "actionId": "actions_098",
+    "supportId": "support_089",
+    "contextId": "context_035",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_099",
+    "actionId": "actions_099",
+    "supportId": "support_095",
+    "contextId": "context_110",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_100",
+    "actionId": "actions_100",
+    "supportId": "support_040",
+    "contextId": "context_019",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_101",
+    "actionId": "actions_101",
+    "supportId": "support_106",
+    "contextId": "context_103",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_102",
+    "actionId": "actions_102",
+    "supportId": "support_022",
+    "contextId": "context_099",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_103",
+    "actionId": "actions_103",
+    "supportId": "support_100",
+    "contextId": "context_094",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_104",
+    "actionId": "actions_104",
+    "supportId": "support_073",
+    "contextId": "context_020",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_105",
+    "actionId": "actions_105",
+    "supportId": "support_029",
+    "contextId": "context_034",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_actions_106",
+    "actionId": "actions_106",
+    "supportId": "support_033",
+    "contextId": "context_023",
+    "phases": [
+      "menstrual",
+      "follicular",
+      "mid_cycle",
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_menstrual_001",
+    "actionId": "menstrual_001",
+    "supportId": "support_082",
+    "contextId": "context_087",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_002",
+    "actionId": "menstrual_002",
+    "supportId": "support_013",
+    "contextId": "context_008",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_003",
+    "actionId": "menstrual_003",
+    "supportId": "support_023",
+    "contextId": "context_048",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_004",
+    "actionId": "menstrual_004",
+    "supportId": "support_092",
+    "contextId": "context_001",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_005",
+    "actionId": "menstrual_005",
+    "supportId": "support_103",
+    "contextId": "context_007",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_006",
+    "actionId": "menstrual_006",
+    "supportId": "support_065",
+    "contextId": "context_020",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_007",
+    "actionId": "menstrual_007",
+    "supportId": "support_067",
+    "contextId": "context_049",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_008",
+    "actionId": "menstrual_008",
+    "supportId": "support_038",
+    "contextId": "context_076",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_009",
+    "actionId": "menstrual_009",
+    "supportId": "support_045",
+    "contextId": "context_093",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_010",
+    "actionId": "menstrual_010",
+    "supportId": "support_068",
+    "contextId": "context_021",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_011",
+    "actionId": "menstrual_011",
+    "supportId": "support_096",
+    "contextId": "context_075",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_012",
+    "actionId": "menstrual_012",
+    "supportId": "support_036",
+    "contextId": "context_019",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_013",
+    "actionId": "menstrual_013",
+    "supportId": "support_003",
+    "contextId": "context_097",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_014",
+    "actionId": "menstrual_014",
+    "supportId": "support_104",
+    "contextId": "context_058",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_015",
+    "actionId": "menstrual_015",
+    "supportId": "support_056",
+    "contextId": "context_005",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_menstrual_016",
+    "actionId": "menstrual_016",
+    "supportId": "support_011",
+    "contextId": "context_085",
+    "phases": [
+      "menstrual"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "menstrual"
+  },
+  {
+    "id": "cf1_follicular_001",
+    "actionId": "follicular_001",
+    "supportId": "support_060",
+    "contextId": "context_038",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_002",
+    "actionId": "follicular_002",
+    "supportId": "support_062",
+    "contextId": "context_017",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_003",
+    "actionId": "follicular_003",
+    "supportId": "support_087",
+    "contextId": "context_057",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_004",
+    "actionId": "follicular_004",
+    "supportId": "support_029",
+    "contextId": "context_078",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_005",
+    "actionId": "follicular_005",
+    "supportId": "support_076",
+    "contextId": "context_088",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_006",
+    "actionId": "follicular_006",
+    "supportId": "support_028",
+    "contextId": "context_065",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_007",
+    "actionId": "follicular_007",
+    "supportId": "support_049",
+    "contextId": "context_064",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_008",
+    "actionId": "follicular_008",
+    "supportId": "support_072",
+    "contextId": "context_055",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_009",
+    "actionId": "follicular_009",
+    "supportId": "support_084",
+    "contextId": "context_026",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_010",
+    "actionId": "follicular_010",
+    "supportId": "support_053",
+    "contextId": "context_037",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_011",
+    "actionId": "follicular_011",
+    "supportId": "support_051",
+    "contextId": "context_005",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_012",
+    "actionId": "follicular_012",
+    "supportId": "support_059",
+    "contextId": "context_021",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_013",
+    "actionId": "follicular_013",
+    "supportId": "support_035",
+    "contextId": "context_082",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_014",
+    "actionId": "follicular_014",
+    "supportId": "support_031",
+    "contextId": "context_098",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_015",
+    "actionId": "follicular_015",
+    "supportId": "support_090",
+    "contextId": "context_038",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_follicular_016",
+    "actionId": "follicular_016",
+    "supportId": "support_061",
+    "contextId": "context_028",
+    "phases": [
+      "follicular"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "follicular"
+  },
+  {
+    "id": "cf1_mid_cycle_001",
+    "actionId": "mid_cycle_001",
+    "supportId": "support_025",
+    "contextId": "context_007",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_002",
+    "actionId": "mid_cycle_002",
+    "supportId": "support_103",
+    "contextId": "context_093",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_003",
+    "actionId": "mid_cycle_003",
+    "supportId": "support_042",
+    "contextId": "context_017",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_004",
+    "actionId": "mid_cycle_004",
+    "supportId": "support_029",
+    "contextId": "context_088",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_005",
+    "actionId": "mid_cycle_005",
+    "supportId": "support_078",
+    "contextId": "context_018",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_006",
+    "actionId": "mid_cycle_006",
+    "supportId": "support_066",
+    "contextId": "context_053",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_007",
+    "actionId": "mid_cycle_007",
+    "supportId": "support_006",
+    "contextId": "context_033",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_008",
+    "actionId": "mid_cycle_008",
+    "supportId": "support_077",
+    "contextId": "context_002",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_009",
+    "actionId": "mid_cycle_009",
+    "supportId": "support_073",
+    "contextId": "context_020",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_010",
+    "actionId": "mid_cycle_010",
+    "supportId": "support_036",
+    "contextId": "context_029",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_011",
+    "actionId": "mid_cycle_011",
+    "supportId": "support_099",
+    "contextId": "context_051",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_012",
+    "actionId": "mid_cycle_012",
+    "supportId": "support_062",
+    "contextId": "context_107",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_013",
+    "actionId": "mid_cycle_013",
+    "supportId": "support_087",
+    "contextId": "context_096",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_014",
+    "actionId": "mid_cycle_014",
+    "supportId": "support_027",
+    "contextId": "context_038",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_015",
+    "actionId": "mid_cycle_015",
+    "supportId": "support_019",
+    "contextId": "context_090",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_mid_cycle_016",
+    "actionId": "mid_cycle_016",
+    "supportId": "support_005",
+    "contextId": "context_032",
+    "phases": [
+      "mid_cycle"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "mid_cycle"
+  },
+  {
+    "id": "cf1_luteal_001",
+    "actionId": "luteal_001",
+    "supportId": "support_023",
+    "contextId": "context_008",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_002",
+    "actionId": "luteal_002",
+    "supportId": "support_092",
+    "contextId": "context_058",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_003",
+    "actionId": "luteal_003",
+    "supportId": "support_063",
+    "contextId": "context_021",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_004",
+    "actionId": "luteal_004",
+    "supportId": "support_050",
+    "contextId": "context_041",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_005",
+    "actionId": "luteal_005",
+    "supportId": "support_045",
+    "contextId": "context_087",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_006",
+    "actionId": "luteal_006",
+    "supportId": "support_085",
+    "contextId": "context_059",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_007",
+    "actionId": "luteal_007",
+    "supportId": "support_077",
+    "contextId": "context_001",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_008",
+    "actionId": "luteal_008",
+    "supportId": "support_091",
+    "contextId": "context_093",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_009",
+    "actionId": "luteal_009",
+    "supportId": "support_074",
+    "contextId": "context_102",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_010",
+    "actionId": "luteal_010",
+    "supportId": "support_067",
+    "contextId": "context_007",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_011",
+    "actionId": "luteal_011",
+    "supportId": "support_065",
+    "contextId": "context_069",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_012",
+    "actionId": "luteal_012",
+    "supportId": "support_021",
+    "contextId": "context_017",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_013",
+    "actionId": "luteal_013",
+    "supportId": "support_097",
+    "contextId": "context_024",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_014",
+    "actionId": "luteal_014",
+    "supportId": "support_040",
+    "contextId": "context_030",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_015",
+    "actionId": "luteal_015",
+    "supportId": "support_005",
+    "contextId": "context_094",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  },
+  {
+    "id": "cf1_luteal_016",
+    "actionId": "luteal_016",
+    "supportId": "support_096",
+    "contextId": "context_109",
+    "phases": [
+      "luteal"
+    ],
+    "dayRange": [
+      1,
+      90
+    ],
+    "tags": [
+      "choice-v1"
+    ],
+    "learnMoreId": "luteal"
+  }
+]

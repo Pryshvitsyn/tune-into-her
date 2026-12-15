@@ -19,7 +19,7 @@ import { SphereIntroSurface, type SphereIntroHandle } from './SphereIntroSurface
 import { hasConsumedAppIntro, markAppIntroConsumed } from './introSession';
 import { INTRO_MS, REVEAL, type RevealName } from './timeline';
 
-export interface AdvicePart { label: string; text: string; note?: string }
+export interface AdvicePart { label: string; text: string; note?: string; options?(close:()=>void): ReactNode }
 export interface AnimatedTodayProps {
   /** Already localized: e.g. “12 ноября · День 10 цикла”. No invented cycle values. */
   dateLine: string;
@@ -46,9 +46,9 @@ export interface AnimatedTodayProps {
 const LIGHT = {ink:'#243D50',secondary:'#62788B',edge:'#DCE3E9',center:'#F9FBFC'};
 const DARK = {ink:'#EFF4FA',secondary:'#A1B3C3',edge:'#10171E',center:'#26313D'};
 
-function Reveal({children,clock,name,done,style}: {
+function Reveal({children,clock,name,done,style,onLayout}: {
   children: ReactNode; clock: SharedValue<number>; name: RevealName;
-  done: boolean; style?: ViewStyle;
+  done: boolean; style?: ViewStyle; onLayout?(event: LayoutChangeEvent): void;
 }) {
   const [start,end] = REVEAL[name];
   const animation = useAnimatedStyle(() => {
@@ -57,7 +57,7 @@ function Reveal({children,clock,name,done,style}: {
     // Only opacity: children reserve their final space from the first layout.
     return {opacity:fade};
   });
-  return <Animated.View style={[style,animation]} pointerEvents={done?'auto':'none'}
+  return <Animated.View onLayout={onLayout} style={[style,animation]} pointerEvents={done?'auto':'none'}
     accessibilityElementsHidden={!done} importantForAccessibility={done?'auto':'no-hide-descendants'}>
     {children}
   </Animated.View>;
@@ -88,6 +88,11 @@ export function AnimatedToday(props: AnimatedTodayProps) {
   const [focus,setFocus] = useState(() => navigation.isFocused());
   const [appActive,setAppActive] = useState(AppState.currentState !== 'background');
   const [access,setAccess] = useState({ready:false,reduce:false,reader:false});
+  const [blocks,setBlocks] = useState<Record<string,number>>({});
+  const measure = (key:string) => (event:LayoutChangeEvent) => {
+    const h = Math.ceil(event.nativeEvent.layout.height);
+    setBlocks(old=>old[key]===h ? old : {...old,[key]:h});
+  };
   const [view,setView] = useState({width:0,height:0});
   const [slot,setSlot] = useState<{x:number;y:number;width:number;height:number}|null>(null);
   const [concealed, setConcealed] = useState(false);
@@ -114,7 +119,7 @@ export function AnimatedToday(props: AnimatedTodayProps) {
   const target = useMemo(() => slot ? {
     x:slot.x+slot.width/2,
     y:slot.y+slot.height/2-scrollY,
-    radius:Math.max(1,Math.min(slot.width,slot.height,175)/2),
+    radius:Math.max(1,Math.min(slot.width,slot.height,184)/2),
   }:null,[slot,scrollY]);
   const onRootLayout = useCallback((event: LayoutChangeEvent) => {
     const {width,height}=event.nativeEvent.layout;
@@ -130,12 +135,17 @@ export function AnimatedToday(props: AnimatedTodayProps) {
     const first = requestAnimationFrame(() => { second = requestAnimationFrame(() => reportScreenReady('/today')); });
     return () => { cancelAnimationFrame(first); if (second !== undefined) cancelAnimationFrame(second); };
   }, [surfaceReady, focus, appActive, pauseDestination, target, reportScreenReady, props.dateLine, props.phaseTitle, props.mind.text, props.support.text, props.action.text]);
-  const sphereLimit = Math.max(48, Math.min(175, view.width * 0.46, view.height * 0.24));
+  // Reserve space for actual wrapped lines, insets and nav before sizing the live surface.
+  const available = view.height - insets.top - footerHeight;
+  const spare = available - Object.values(blocks).reduce((a,b)=>a+b,0) - 18;
+  const gap = Math.max(4, Math.min(16, Math.floor((spare-68)/9)));
+  const sphereLimit = Math.max(44, Math.min(184,view.width*0.48,spare - gap*6));
   const tapSize = slot ? Math.min(slot.height, slot.width, sphereLimit) : 0;
   const stackedFooter = fontScale > 1.35;
-  const shortViewport = view.height > 0 && view.height - insets.top - insets.bottom < 600;
+  const shortViewport = view.height > 0 && (available < 650 || view.width < 365);
 
   const togglePrivacy = () => {
+    if (access.ready && !access.reduce && !access.reader && focus && appActive) surface.current?.pulse();
     props.onPrivacyChange?.(!concealed);
     setConcealed(!concealed);
   };
@@ -143,10 +153,10 @@ export function AnimatedToday(props: AnimatedTodayProps) {
   const privateSize = Math.max(1, Math.min(view.width - 20, view.height - insets.top - insets.bottom - 8));
 
   function advice(part: AdvicePart, stage: 'mind'|'support'|'action') {
-    return <Reveal clock={clock} name={stage} done={done} >
+    return <Reveal clock={clock} name={stage} done={done} onLayout={measure(stage)}>
       <Pressable onPress={()=>setDetail(part)} accessibilityRole="button"
         accessibilityLabel={`${part.label}. ${part.text}`}>
-        <Text style={[styles.label,{color:palette.secondary}]}>{part.label}</Text>
+        <Text style={[styles.label,shortViewport && {marginBottom:4},{color:palette.secondary}]}>{part.label}</Text>
         <Text style={[styles.body,shortViewport && styles.compactBody,{color:palette.ink}]}>{part.text}</Text>
       </Pressable>
     </Reveal>;
@@ -173,15 +183,15 @@ export function AnimatedToday(props: AnimatedTodayProps) {
     <View style={{flex:1, opacity:concealed ? 0 : 1}} pointerEvents={concealed ? "none" : "auto"} accessibilityElementsHidden={concealed} importantForAccessibility={concealed ? "no-hide-descendants" : "auto"}>
     <ScrollView style={styles.scroll} scrollEnabled={done} scrollEventThrottle={16}
       onScroll={event=>setScrollY(event.nativeEvent.contentOffset.y)}>
-    <View style={[styles.content,{minHeight:Math.max(0,view.height-footerHeight),paddingTop:insets.top+6}]}>
-    <Reveal clock={clock} name="chrome" done={done} style={styles.header}>
+    <View style={[styles.content,{gap,paddingHorizontal:shortViewport ? 16 : 22,minHeight:Math.max(0,view.height-footerHeight),paddingTop:insets.top+6}]}>
+    <Reveal clock={clock} name="chrome" done={done} onLayout={measure("header")} style={styles.header}>
       <Pressable onPress={props.onAbout} accessibilityRole="button" accessibilityLabel="THEA" style={styles.brandHit}>
         <BrandMark corporate size={27} color={palette.secondary}/>
       </Pressable>
       <Text style={[styles.date,{color:palette.ink}]}>{props.dateLine}</Text>
       <BrandHomeButton size={34} color={palette.ink} style={styles.brandHit}/>
     </Reveal>
-    <Reveal clock={clock} name="phase" done={done}>
+    <Reveal clock={clock} name="phase" done={done} onLayout={measure("phase")}>
       <Text style={[styles.phase,{color:palette.ink}]}>{props.phaseTitle}</Text>
       
       {props.disclosure ? <Text style={styles.disclosure}>{props.disclosure}</Text>:null}
@@ -196,17 +206,17 @@ export function AnimatedToday(props: AnimatedTodayProps) {
     </View>
     {advice(props.support,'support')}
     {advice(props.action,'action')}
-    <Reveal clock={clock} name="action" done={done}>
-      <Text style={[styles.note, { color: palette.secondary }]}>{props.gratitude}</Text>
+    <Reveal clock={clock} name="action" done={done} onLayout={measure("thanks")}>
+      <Text style={[styles.note,shortViewport && {lineHeight:18}, { color: palette.secondary }]}>{props.gratitude}</Text>
     </Reveal>
     </View>
     </ScrollView>
     <View onLayout={event=>setFooterHeight(event.nativeEvent.layout.height)}>
     <Reveal clock={clock} name="chrome" done={done} style={{paddingBottom:Math.max(insets.bottom,8),backgroundColor:palette.edge}}>
-      <View style={[styles.footer,stackedFooter && styles.footerStack]}>{footer.map(item=><Pressable key={item.kind} pointerEvents="box-only" onPress={() => item.onPress()}
+      <View style={[styles.footer,view.width < 380 && {paddingHorizontal:4,gap:2},stackedFooter && styles.footerStack]}>{footer.map(item=><Pressable key={item.kind} pointerEvents="box-only" onPress={() => item.onPress()}
         accessibilityRole="button" accessibilityLabel={item.label} style={[styles.footerButton,stackedFooter && styles.footerButtonStack]}>
         <FooterIcon kind={item.kind} color={palette.ink}/>
-        <Text style={[styles.footerLabel,{color:palette.ink}]}>{item.label}</Text>
+        <Text style={[styles.footerLabel,view.width < 380 && {marginLeft:3},{color:palette.ink}]}>{item.label}</Text>
       </Pressable>)}</View>
     </Reveal>
     </View>
@@ -233,6 +243,7 @@ export function AnimatedToday(props: AnimatedTodayProps) {
           {props.phaseDescription ? <Text style={[styles.description,{color:palette.secondary}]}>{props.phaseDescription}</Text> : null}
           {detail?.note ? <Text style={{fontSize:16,lineHeight:25,color:palette.secondary,marginTop:14}}>{detail.note}</Text> : null}
           <Text style={{fontSize:16,lineHeight:23,color:palette.secondary,marginTop:14}}>{props.gratitude}</Text>
+          {detail?.options?.(() => setDetail(null))}
         </ScrollView>
       </View>
     </Modal>
@@ -251,11 +262,11 @@ const styles=StyleSheet.create({
   phase:{fontSize:21,lineHeight:26,textAlign:'center'},
   description:{fontSize:15,lineHeight:19,textAlign:'center',marginTop:2},
   label:{fontSize:12,lineHeight:16,letterSpacing:0.9,textAlign:'center',marginBottom:8},
-  body:{fontSize:16,lineHeight:22,textAlign:'center'},
-  compactBody:{fontSize:15,lineHeight:20},
-  compactSphere:{minHeight:44,flexBasis:44,marginVertical:2},
+  body:{fontSize:16,lineHeight:21,textAlign:'center'},
+  compactBody:{fontSize:15,lineHeight:19},
+  compactSphere:{minHeight:44},
   note:{fontSize:14,lineHeight:21,textAlign:'center',marginTop:4},
-  sphereSlot:{flexShrink:1,height:'19%',minHeight:52,marginVertical:0,alignItems:'center',justifyContent:'center'},
+  sphereSlot:{flexShrink:1,height:'19%',minHeight:44,marginVertical:0,alignItems:'center',justifyContent:'center'},
   footer:{minHeight:48,flexDirection:'row',alignItems:'center',paddingHorizontal:9,gap:8},
   footerStack:{flexDirection:'column',alignItems:'stretch'},
   footerButtonStack:{flex:0},

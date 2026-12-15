@@ -1,5 +1,11 @@
 # PRODUCT SNAPSHOT
 
+## 15 December 2026 · 1.0.0 (8) internal candidate
+
+The isolated choice-v1 build uses 400 original English records and ten draft translations, with 170 daily packages. Each includes three cues and one gratitude prompt. Older IDs remain readable. Content selection is independent of billing. Setup and Today adapt to available space. A sphere tap hides the text and pulses the live surface for 2.5 seconds when motion is enabled.
+
+[Results, limitations and local archive instructions](release/evidence/choice-v1/README.md) cover the 568 passing tests, 4,860 simulated dates, unsigned Hermes exports and browser checks. No signed Build 8 exists from this run. Language, educational, device and store approval remain open. Earlier build notes below describe the respective historical candidates.
+
 Build 7 distributes vertical space between Today sections and resizes the existing live sphere in privacy mode. Signed iPhone visual verification pending.
 
 Internal build 6 uses the Cycle month grid for date entry and a tap-to-hide sphere on Today. The Today layout and the eleven editorial banks use revised spacing and wording.

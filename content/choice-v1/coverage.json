@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "cycle": 21,
+      "supplyResponse": "open",
+      "days": 540,
+      "packages": 142,
+      "minimumDistinctPerBlockIn90": 84
+    },
+    {
+      "cycle": 28,
+      "supplyResponse": "open",
+      "days": 540,
+      "packages": 143,
+      "minimumDistinctPerBlockIn90": 81
+    },
+    {
+      "cycle": 35,
+      "supplyResponse": "open",
+      "days": 540,
+      "packages": 150,
+      "minimumDistinctPerBlockIn90": 83
+    },
+    {
+      "cycle": 40,
+      "supplyResponse": "open",
+      "days": 540,
+      "packages": 147,
+      "minimumDistinctPerBlockIn90": 84
+    },
+    {
+      "cycle": 24,
+      "supplyResponse": "unanswered",
+      "days": 540,
+      "packages": 146,
+      "minimumDistinctPerBlockIn90": 86
+    },
+    {
+      "cycle": 28,
+      "supplyResponse": "declined",
+      "days": 540,
+      "packages": 148,
+      "minimumDistinctPerBlockIn90": 89
+    },
+    {
+      "cycle": 31,
+      "supplyResponse": "enough",
+      "days": 540,
+      "packages": 134,
+      "minimumDistinctPerBlockIn90": 88
+    },
+    {
+      "cycle": 33,
+      "supplyResponse": "unanswered",
+      "days": 540,
+      "packages": 137,
+      "minimumDistinctPerBlockIn90": 88
+    },
+    {
+      "cycle": "unconfirmed",
+      "supplyResponse": "unconfirmed",
+      "days": 540,
+      "packages": 106,
+      "minimumDistinctPerBlockIn90": 90
+    }
+  ],
+  "sourceIdsDisplayed": 400,
+  "missing": []
+}

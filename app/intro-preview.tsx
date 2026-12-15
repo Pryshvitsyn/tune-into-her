@@ -29,7 +29,7 @@ export default function IntroPreview() {
     support={{ label: copy.support, text: cue.support }}
     action={{ label: copy.do, text: cue.cue }}
     gratitude={gratitude}
-    labels={{ info: t('today.learnMore'), update: t('today.update'), settings: t('today.settings'), skip: t('today.skipIntro'), close: t('common.close') }}
+    labels={{ info: t('today.learnMore'), update: t('today.update'), settings: copy.settings, skip: t('today.skipIntro'), close: t('common.close') }}
     onInfo={() => router.push({ pathname: '/learn/[phase]', params: { phase: 'mid_cycle' } })}
     onUpdate={() => router.push('/cycle')} onSettings={() => router.push('/settings')} onAbout={() => router.push('/thea')}
   />;

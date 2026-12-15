@@ -17,7 +17,10 @@ import { Button } from "../src/components/Button";
 import { FeedbackControl } from "../src/components/FeedbackControl";
 import { PaywallCard } from "../src/components/PaywallCard";
 import { Screen } from "../src/components/Screen";
+import { SupplyOptions } from '../src/components/SupplyOptions';
 import { useApp } from "../src/context/AppContext";
+import { choiceEnabled } from '../src/domain/content/choice';
+import { awaitingStart, isSupply } from '../src/domain/content/choiceSelection';
 import { getLocalizedCue } from "../src/domain/content/contentRepository";
 import { selectDailyCue } from "../src/domain/content/dailyCueService";
 import { dailyReminders, gratitudeForCue } from "../src/domain/content/dailyGuidance";
@@ -122,34 +125,39 @@ function TodayScreen() {
   const cue = current?.id
     ? getLocalizedCue(preferences.language, current.id)
     : null;
+  const pending = estimate.requiresPeriodConfirmation ||
+    (choiceEnabled() && cycleSettings && awaitingStart(cycleSettings, localDate));
   const sphereSize = Math.max(216, Math.min(280, width - 56));
 
   // INTRO_V1: presentation only. Preserve the existing entitlement and cycle gates.
   if (hasAccess && !failed && !cue) return <IntroLoading dark={dark}/>;
   if (hasAccess && cue && current?.id && !failed) {
-    const privacyNote = dailyReminders(today, preferences.language).find(item => item.id === 'periodPrivacy');
+    const notes = dailyReminders(today, preferences.language,current.id);
+    const candidate = current.id.startsWith('cf1_');
+    const privacyNote = candidate ? notes[0] : notes.find(item => item.id === 'periodPrivacy');
     return <AnimatedToday
       dark={dark}
       onPrivacyChange={hidden => setPrivateClock(hidden ? clock : null)}
       dateLine={[
         introDateLabel(localDate, preferences.language),
-        estimate.requiresPeriodConfirmation ? "" : t("today.day", { day: estimate.estimatedCycleDay }),
+        pending ? "" : t("today.day", { day: estimate.estimatedCycleDay }),
       ].filter(Boolean).join(" · ")}
-      phaseTitle={estimate.requiresPeriodConfirmation
+      phaseTitle={pending
         ? c.wellbeing
         : cycleSettings && cycleSettings.typicalCycleLength - estimate.estimatedCycleDay < 5
           ? c.before : c[estimate.estimatedPhase]}
       phaseDescription={t("today.estimated")}
       mind={{label:c.mind,text:cue.context,note:privacyNote?.text}}
-      support={{label:c.support,text:cue.support}}
-      action={{label:c.do,text:cue.cue}}
+      support={{label:c.support,text:cue.support,note:candidate ? notes[1]?.text : undefined}}
+      action={{label:c.do,text:cue.cue,options:isSupply(current.id)
+        ? close => <SupplyOptions date={today} id={current.id!} close={close}/> : undefined}}
       gratitude={gratitudeForCue(current.id, preferences.language)}
       disclosure={(qaActive || entitlement.isMock) ? t("paywall.mock") : undefined}
       labels={{
         sphere:sphereNames[preferences.language],
         info:t("today.learnMore"),
         update:t("today.update"),
-        settings:t("today.settings"),
+        settings:c.settings,
         skip:t("today.skipIntro"),
         close:t("common.back"),
       }}
@@ -163,12 +171,12 @@ function TodayScreen() {
     <Screen>
       <View style={{ alignItems: "center", marginTop: 12, marginBottom: 28 }}>
         <Text style={{ color: colors.text, fontSize: 18, lineHeight: 24, textAlign: "center", fontWeight: '400' }}>
-          {estimate.requiresPeriodConfirmation
+          {pending
             ? c.wellbeing
             : cycleSettings && cycleSettings.typicalCycleLength - estimate.estimatedCycleDay < 5
               ? c.before : c[estimate.estimatedPhase]}
         </Text>
-        {estimate.requiresPeriodConfirmation ? (
+        {pending ? (
           <Pressable
             accessibilityRole="button"
             onPress={() => router.push("/cycle")}
@@ -204,7 +212,7 @@ function TodayScreen() {
       ) : (
         <ActivityIndicator color={colors.primary} />
       )}
-      {!estimate.requiresPeriodConfirmation ? (
+      {!pending ? (
         <Pressable
           accessibilityRole="button"
           onPress={() =>

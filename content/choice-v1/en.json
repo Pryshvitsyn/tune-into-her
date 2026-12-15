@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "context_001",
+    "group": "context",
+    "number": 1,
+    "text": "Her stated wellbeing matters more than the calendar estimate."
+  },
+  {
+    "id": "context_002",
+    "group": "context",
+    "number": 2,
+    "text": "A changed plan does not require an explanation about hormones."
+  },
+  {
+    "id": "context_003",
+    "group": "context",
+    "number": 3,
+    "text": "An offer is useful only when “no” is a real option."
+  },
+  {
+    "id": "context_004",
+    "group": "context",
+    "number": 4,
+    "text": "Practical help can be a quiet expression of care, with nothing expected in return."
+  },
+  {
+    "id": "context_005",
+    "group": "context",
+    "number": 5,
+    "text": "Asking before moving personal belongings respects her space."
+  },
+  {
+    "id": "context_006",
+    "group": "context",
+    "number": 6,
+    "text": "Different preferences do not mean that either person is wrong."
+  },
+  {
+    "id": "context_007",
+    "group": "context",
+    "number": 7,
+    "text": "The cycle offers context, not a prediction of how she feels."
+  },
+  {
+    "id": "context_008",
+    "group": "context",
+    "number": 8,
+    "text": "Information about her cycle belongs to her, and sharing it requires her consent."
+  },
+  {
+    "id": "context_009",
+    "group": "context",
+    "number": 9,
+    "text": "A promise is easier to trust when you give a realistic time."
+  },
+  {
+    "id": "context_010",
+    "group": "context",
+    "number": 10,
+    "text": "Completing a task from start to finish can ease her mental load."
+  },
+  {
+    "id": "context_011",
+    "group": "context",
+    "number": 11,
+    "text": "One thoughtful question can feel more caring than repeated check-ins."
+  },
+  {
+    "id": "context_012",
+    "group": "context",
+    "number": 12,
+    "text": "A quiet moment can be comfortable without needing to be filled."
+  },
+  {
+    "id": "context_013",
+    "group": "context",
+    "number": 13,
+    "text": "You can listen carefully without agreeing on every detail."
+  },
+  {
+    "id": "context_014",
+    "group": "context",
+    "number": 14,
+    "text": "A little breathing room can make it easier to express what matters."
+  },
+  {
+    "id": "context_015",
+    "group": "context",
+    "number": 15,
+    "text": "Her own experience matters more than any interpretation of this app."
+  },
+  {
+    "id": "context_016",
+    "group": "context",
+    "number": 16,
+    "text": "Feeling heard can matter more than finding the perfect words."
+  },
+  {
+    "id": "context_017",
+    "group": "context",
+    "number": 17,
+    "text": "Feeling well leaves room for her to choose how to spend her energy."
+  },
+  {
+    "id": "context_018",
+    "group": "context",
+    "number": 18,
+    "text": "You can offer support without taking over her decisions."
+  },
+  {
+    "id": "context_019",
+    "group": "context",
+    "number": 19,
+    "text": "A personal boundary deserves respect, even when its reason is not clear."
+  },
+  {
+    "id": "context_020",
+    "group": "context",
+    "number": 20,
+    "text": "Her personal experiences are hers to share, not material for a joke."
+  },
+  {
+    "id": "context_021",
+    "group": "context",
+    "number": 21,
+    "text": "What felt helpful yesterday may not feel helpful today."
+  },
+  {
+    "id": "context_022",
+    "group": "context",
+    "number": 22,
+    "text": "Managing your own responsibilities can give her more room to focus on hers."
+  },
+  {
+    "id": "context_023",
+    "group": "context",
+    "number": 23,
+    "text": "A gentle question can clarify a misunderstanding better than a guess about her intentions."
+  },
+  {
+    "id": "context_024",
+    "group": "context",
+    "number": 24,
+    "text": "Small reliable actions matter more than a grand promise."
+  },
+  {
+    "id": "context_025",
+    "group": "context",
+    "number": 25,
+    "text": "Household work includes noticing what needs doing."
+  },
+  {
+    "id": "context_026",
+    "group": "context",
+    "number": 26,
+    "text": "A shared budget needs both people's agreement."
+  },
+  {
+    "id": "context_027",
+    "group": "context",
+    "number": 27,
+    "text": "Permission to help does not include permission to inspect private messages."
+  },
+  {
+    "id": "context_028",
+    "group": "context",
+    "number": 28,
+    "text": "A work deadline does not erase the need for rest."
+  },
+  {
+    "id": "context_029",
+    "group": "context",
+    "number": 29,
+    "text": "Her friendships are part of her independent life."
+  },
+  {
+    "id": "context_030",
+    "group": "context",
+    "number": 30,
+    "text": "A guest invitation changes both people's home time."
+  },
+  {
+    "id": "context_031",
+    "group": "context",
+    "number": 31,
+    "text": "A missed message is not proof of rejection."
+  },
+  {
+    "id": "context_032",
+    "group": "context",
+    "number": 32,
+    "text": "The calendar provides an estimate; her lived experience provides personal context."
+  },
+  {
+    "id": "context_033",
+    "group": "context",
+    "number": 33,
+    "text": "Past consent does not replace a current answer."
+  },
+  {
+    "id": "context_034",
+    "group": "context",
+    "number": 34,
+    "text": "Specific observations can make a conversation feel clearer and less personal."
+  },
+  {
+    "id": "context_035",
+    "group": "context",
+    "number": 35,
+    "text": "She gets to choose how and with whom her achievements are shared."
+  },
+  {
+    "id": "context_036",
+    "group": "context",
+    "number": 36,
+    "text": "A task done differently is not automatically done badly."
+  },
+  {
+    "id": "context_037",
+    "group": "context",
+    "number": 37,
+    "text": "Her time is hers to offer, including to family and friends."
+  },
+  {
+    "id": "context_038",
+    "group": "context",
+    "number": 38,
+    "text": "A private hobby does not need a productivity goal."
+  },
+  {
+    "id": "context_039",
+    "group": "context",
+    "number": 39,
+    "text": "A clear message about urgency can reduce unnecessary pressure."
+  },
+  {
+    "id": "context_040",
+    "group": "context",
+    "number": 40,
+    "text": "Listening to the meaning of her story can matter more than correcting small details."
+  },
+  {
+    "id": "context_041",
+    "group": "context",
+    "number": 41,
+    "text": "Fairness considers time and effort, not just task counts."
+  },
+  {
+    "id": "context_042",
+    "group": "context",
+    "number": 42,
+    "text": "An unanswered offer can wait without pressure."
+  },
+  {
+    "id": "context_043",
+    "group": "context",
+    "number": 43,
+    "text": "Sensitive conversations deserve a private setting."
+  },
+  {
+    "id": "context_044",
+    "group": "context",
+    "number": 44,
+    "text": "A slower start may reflect a need for fewer demands rather than more encouragement."
+  },
+  {
+    "id": "context_045",
+    "group": "context",
+    "number": 45,
+    "text": "Money worries deserve the same care as other concerns."
+  },
+  {
+    "id": "context_046",
+    "group": "context",
+    "number": 46,
+    "text": "Flexible travel plans can make it easier for either partner to rest."
+  },
+  {
+    "id": "context_047",
+    "group": "context",
+    "number": 47,
+    "text": "A shared calendar can support coordination without becoming a way to monitor her."
+  },
+  {
+    "id": "context_048",
+    "group": "context",
+    "number": 48,
+    "text": "Her account of pain deserves to be taken seriously, without a need for proof."
+  },
+  {
+    "id": "context_049",
+    "group": "context",
+    "number": 49,
+    "text": "Comfort and practical support can be meaningful even when you cannot change how she feels."
+  },
+  {
+    "id": "context_050",
+    "group": "context",
+    "number": 50,
+    "text": "A change in routine can be a good reason to revisit old arrangements together."
+  },
+  {
+    "id": "context_051",
+    "group": "context",
+    "number": 51,
+    "text": "Her capacity today is personal; comparisons with other people tell you little about it."
+  },
+  {
+    "id": "context_052",
+    "group": "context",
+    "number": 52,
+    "text": "Your own deadlines may have different priorities from hers."
+  },
+  {
+    "id": "context_053",
+    "group": "context",
+    "number": 53,
+    "text": "Knowing when you are available can make shared plans easier."
+  },
+  {
+    "id": "context_054",
+    "group": "context",
+    "number": 54,
+    "text": "An invitation feels clearer when the time and effort involved are understood."
+  },
+  {
+    "id": "context_055",
+    "group": "context",
+    "number": 55,
+    "text": "Shared spending works best within limits both partners have chosen."
+  },
+  {
+    "id": "context_056",
+    "group": "context",
+    "number": 56,
+    "text": "A message sender's privacy still matters when a message is read together."
+  },
+  {
+    "id": "context_057",
+    "group": "context",
+    "number": 57,
+    "text": "She can enjoy an activity without wanting to repeat it weekly."
+  },
+  {
+    "id": "context_058",
+    "group": "context",
+    "number": 58,
+    "text": "Tiredness is not a character flaw."
+  },
+  {
+    "id": "context_059",
+    "group": "context",
+    "number": 59,
+    "text": "A plan can include doing less than the available time allows."
+  },
+  {
+    "id": "context_060",
+    "group": "context",
+    "number": 60,
+    "text": "Tears can be a way of expressing emotion; their meaning is personal."
+  },
+  {
+    "id": "context_061",
+    "group": "context",
+    "number": 61,
+    "text": "Care can be freely given without creating a debt between partners."
+  },
+  {
+    "id": "context_062",
+    "group": "context",
+    "number": 62,
+    "text": "A clear request names the action, not a judgment about personality."
+  },
+  {
+    "id": "context_063",
+    "group": "context",
+    "number": 63,
+    "text": "Personal boundaries are often easier to discuss in private."
+  },
+  {
+    "id": "context_064",
+    "group": "context",
+    "number": 64,
+    "text": "Her professional goals deserve time alongside shared obligations."
+  },
+  {
+    "id": "context_065",
+    "group": "context",
+    "number": 65,
+    "text": "Offering help with a form does not transfer the authority to sign it."
+  },
+  {
+    "id": "context_066",
+    "group": "context",
+    "number": 66,
+    "text": "She can choose whether or not to discuss her symptoms."
+  },
+  {
+    "id": "context_067",
+    "group": "context",
+    "number": 67,
+    "text": "Taking care of a shared home is part of being a partner, not a special favor."
+  },
+  {
+    "id": "context_068",
+    "group": "context",
+    "number": 68,
+    "text": "Your own reminders can reduce the effort she spends coordinating shared responsibilities."
+  },
+  {
+    "id": "context_069",
+    "group": "context",
+    "number": 69,
+    "text": "A preference can be specific without being unreasonable."
+  },
+  {
+    "id": "context_070",
+    "group": "context",
+    "number": 70,
+    "text": "Quietly taking care of a task can feel kinder than making the effort the focus of attention."
+  },
+  {
+    "id": "context_071",
+    "group": "context",
+    "number": 71,
+    "text": "She can take time to understand and express her feelings, at her own pace."
+  },
+  {
+    "id": "context_072",
+    "group": "context",
+    "number": 72,
+    "text": "Appreciation can be meaningful without revealing anything personal to others."
+  },
+  {
+    "id": "context_073",
+    "group": "context",
+    "number": 73,
+    "text": "A realistic estimate includes preparation and cleanup."
+  },
+  {
+    "id": "context_074",
+    "group": "context",
+    "number": 74,
+    "text": "A quiet journey can mean many things, including simply enjoying the silence."
+  },
+  {
+    "id": "context_075",
+    "group": "context",
+    "number": 75,
+    "text": "Useful support is easier to understand when her preferences are part of the conversation."
+  },
+  {
+    "id": "context_076",
+    "group": "context",
+    "number": 76,
+    "text": "Asking for help is a normal part of everyday life, not a measure of competence."
+  },
+  {
+    "id": "context_077",
+    "group": "context",
+    "number": 77,
+    "text": "Shared access to a device is not consent to open every file."
+  },
+  {
+    "id": "context_078",
+    "group": "context",
+    "number": 78,
+    "text": "A personal interest can be enjoyed without advice or instruction."
+  },
+  {
+    "id": "context_079",
+    "group": "context",
+    "number": 79,
+    "text": "Late notice has a cost even when the change is unavoidable."
+  },
+  {
+    "id": "context_080",
+    "group": "context",
+    "number": 80,
+    "text": "A skill she has does not make every related task her responsibility."
+  },
+  {
+    "id": "context_081",
+    "group": "context",
+    "number": 81,
+    "text": "She can respond to an unexpected gesture in whatever way feels genuine."
+  },
+  {
+    "id": "context_082",
+    "group": "context",
+    "number": 82,
+    "text": "Support can include admitting that you do not know the answer."
+  },
+  {
+    "id": "context_083",
+    "group": "context",
+    "number": 83,
+    "text": "Needing a more comfortable or accessible setting says little about a person's motivation."
+  },
+  {
+    "id": "context_084",
+    "group": "context",
+    "number": 84,
+    "text": "Shared goals can leave room for either person to change their role."
+  },
+  {
+    "id": "context_085",
+    "group": "context",
+    "number": 85,
+    "text": "A refusal can be accepted without returning to the same question later in the day."
+  },
+  {
+    "id": "context_086",
+    "group": "context",
+    "number": 86,
+    "text": "Her experience of receiving help can tell you more than your intention alone."
+  },
+  {
+    "id": "context_087",
+    "group": "context",
+    "number": 87,
+    "text": "Her choice of products reflects personal preferences worth respecting."
+  },
+  {
+    "id": "context_088",
+    "group": "context",
+    "number": 88,
+    "text": "Free time does not automatically mean availability for requests."
+  },
+  {
+    "id": "context_089",
+    "group": "context",
+    "number": 89,
+    "text": "A compromise needs a clear agreement about who does what."
+  },
+  {
+    "id": "context_090",
+    "group": "context",
+    "number": 90,
+    "text": "Her concerns deserve attention without comparisons to anyone else's difficulties."
+  },
+  {
+    "id": "context_091",
+    "group": "context",
+    "number": 91,
+    "text": "Ordinary, dependable kindness can be meaningful on its own."
+  },
+  {
+    "id": "context_092",
+    "group": "context",
+    "number": 92,
+    "text": "Questions that can wait until morning are one less interruption to her sleep."
+  },
+  {
+    "id": "context_093",
+    "group": "context",
+    "number": 93,
+    "text": "Even in a shared home, personal space can be important to each partner."
+  },
+  {
+    "id": "context_094",
+    "group": "context",
+    "number": 94,
+    "text": "An estimate on this screen is a prompt for care, not a diagnosis."
+  },
+  {
+    "id": "context_095",
+    "group": "context",
+    "number": 95,
+    "text": "A softer tone may make a conversation feel more comfortable."
+  },
+  {
+    "id": "context_096",
+    "group": "context",
+    "number": 96,
+    "text": "A quiet evening can be perfectly welcome just as it is."
+  },
+  {
+    "id": "context_097",
+    "group": "context",
+    "number": 97,
+    "text": "Her appetite can change from day to day without needing commentary."
+  },
+  {
+    "id": "context_098",
+    "group": "context",
+    "number": 98,
+    "text": "A flexible plan can leave room for a change in either person's needs."
+  },
+  {
+    "id": "context_099",
+    "group": "context",
+    "number": 99,
+    "text": "Care given freely can stay separate from other conversations or decisions."
+  },
+  {
+    "id": "context_100",
+    "group": "context",
+    "number": 100,
+    "text": "Privacy can include the simple comfort of typing a message without someone watching."
+  },
+  {
+    "id": "context_101",
+    "group": "context",
+    "number": 101,
+    "text": "Not every small inconvenience needs a detailed discussion."
+  },
+  {
+    "id": "context_102",
+    "group": "context",
+    "number": 102,
+    "text": "Rest does not have to be earned through a productive morning."
+  },
+  {
+    "id": "context_103",
+    "group": "context",
+    "number": 103,
+    "text": "A boundary stated calmly is just as valid as one stated in frustration."
+  },
+  {
+    "id": "context_104",
+    "group": "context",
+    "number": 104,
+    "text": "You can take a concern seriously without seeing the situation in exactly the same way."
+  },
+  {
+    "id": "context_105",
+    "group": "context",
+    "number": 105,
+    "text": "Napping or lying down during the day does not need an excuse."
+  },
+  {
+    "id": "context_106",
+    "group": "context",
+    "number": 106,
+    "text": "Consistent everyday kindness can help build emotional safety."
+  },
+  {
+    "id": "context_107",
+    "group": "context",
+    "number": 107,
+    "text": "Wanting time alone can simply be a personal need, not a sign of a relationship problem."
+  },
+  {
+    "id": "context_108",
+    "group": "context",
+    "number": 108,
+    "text": "Sensitive conversations may be easier when both people have time and energy for them."
+  },
+  {
+    "id": "context_109",
+    "group": "context",
+    "number": 109,
+    "text": "Physical comfort is personal, and whether touch is welcome is her choice."
+  },
+  {
+    "id": "context_110",
+    "group": "context",
+    "number": 110,
+    "text": "Rest can take different forms for different people."
+  },
+  {
+    "id": "support_001",
+    "group": "support",
+    "number": 1,
+    "text": "If she wants to talk, you might ask, “Would listening, ideas, or practical help feel best?”"
+  },
+  {
+    "id": "support_002",
+    "group": "support",
+    "number": 2,
+    "text": "Giving her your undivided attention can be a simple way to show you care."
+  },
+  {
+    "id": "support_003",
+    "group": "support",
+    "number": 3,
+    "text": "A gentle question such as “What would make today easier for you?” can open a conversation."
+  },
+  {
+    "id": "support_004",
+    "group": "support",
+    "number": 4,
+    "text": "Reflecting what you heard may help her feel understood, especially if you check you got it right."
+  },
+  {
+    "id": "support_005",
+    "group": "support",
+    "number": 5,
+    "text": "If a plan no longer feels right for her, “We can change it” may be reassuring."
+  },
+  {
+    "id": "support_006",
+    "group": "support",
+    "number": 6,
+    "text": "If you're spending time together, she might appreciate the choice of company or quiet time."
+  },
+  {
+    "id": "support_007",
+    "group": "support",
+    "number": 7,
+    "text": "Noticing an effort and appreciating it can help her feel seen."
+  },
+  {
+    "id": "support_008",
+    "group": "support",
+    "number": 8,
+    "text": "If she wants to share her day, listening to what mattered to her may be enough."
+  },
+  {
+    "id": "support_009",
+    "group": "support",
+    "number": 9,
+    "text": "“There's no need to explain everything right now” can be a comforting response if she's overwhelmed."
+  },
+  {
+    "id": "support_010",
+    "group": "support",
+    "number": 10,
+    "text": "A little warmth in your voice can offer comfort without asking anything of her."
+  },
+  {
+    "id": "support_011",
+    "group": "support",
+    "number": 11,
+    "text": "If something helped, she may welcome a chance to tell you what made it useful."
+  },
+  {
+    "id": "support_012",
+    "group": "support",
+    "number": 12,
+    "text": "Acknowledging how she feels can be more helpful than suggesting how she ought to feel."
+  },
+  {
+    "id": "support_013",
+    "group": "support",
+    "number": 13,
+    "text": "Taking care of your part can reassure her that she doesn't need to coordinate everything."
+  },
+  {
+    "id": "support_014",
+    "group": "support",
+    "number": 14,
+    "text": "She might appreciate the option to talk later or start the conversation herself."
+  },
+  {
+    "id": "support_015",
+    "group": "support",
+    "number": 15,
+    "text": "Sharing a quality you genuinely appreciate can make an ordinary moment feel meaningful."
+  },
+  {
+    "id": "support_016",
+    "group": "support",
+    "number": 16,
+    "text": "Small, specific expressions of thanks can recognize everyday care."
+  },
+  {
+    "id": "support_017",
+    "group": "support",
+    "number": 17,
+    "text": "If she shares something positive, showing genuine interest can be a form of support."
+  },
+  {
+    "id": "support_018",
+    "group": "support",
+    "number": 18,
+    "text": "Giving her time to finish a thought can help a conversation feel unhurried."
+  },
+  {
+    "id": "support_019",
+    "group": "support",
+    "number": 19,
+    "text": "“I hear that this matters to you” can show that her words have your attention."
+  },
+  {
+    "id": "support_020",
+    "group": "support",
+    "number": 20,
+    "text": "If she seems unsure, you could offer reassurance or simply give her time to think."
+  },
+  {
+    "id": "support_021",
+    "group": "support",
+    "number": 21,
+    "text": "Letting her know when her kindness made a difference can help her feel appreciated."
+  },
+  {
+    "id": "support_022",
+    "group": "support",
+    "number": 22,
+    "text": "Mentioning something you value about being partners can be a quiet gesture of gratitude."
+  },
+  {
+    "id": "support_023",
+    "group": "support",
+    "number": 23,
+    "text": "It may help to find out what kind of support feels welcome to her today."
+  },
+  {
+    "id": "support_024",
+    "group": "support",
+    "number": 24,
+    "text": "Being clear about when you have time to listen can make an offer feel dependable."
+  },
+  {
+    "id": "support_025",
+    "group": "support",
+    "number": 25,
+    "text": "If she has something important coming up, an offer of help may be welcome."
+  },
+  {
+    "id": "support_026",
+    "group": "support",
+    "number": 26,
+    "text": "If she's taking on something new, she may appreciate a chance to share what feels unclear."
+  },
+  {
+    "id": "support_027",
+    "group": "support",
+    "number": 27,
+    "text": "If she mentions a task she enjoyed, showing interest in what made it satisfying can encourage her."
+  },
+  {
+    "id": "support_028",
+    "group": "support",
+    "number": 28,
+    "text": "If she's weighing a choice, she may benefit from more information or simply more time."
+  },
+  {
+    "id": "support_029",
+    "group": "support",
+    "number": 29,
+    "text": "If she has an interest she'd like to explore, curiosity about it can be encouraging."
+  },
+  {
+    "id": "support_030",
+    "group": "support",
+    "number": 30,
+    "text": "If she's preparing to speak about something important, she may appreciate a willing listener."
+  },
+  {
+    "id": "support_031",
+    "group": "support",
+    "number": 31,
+    "text": "Time for something she values can matter as much as time for shared responsibilities."
+  },
+  {
+    "id": "support_032",
+    "group": "support",
+    "number": 32,
+    "text": "If she is looking for words, an offer to think them through together may help."
+  },
+  {
+    "id": "support_033",
+    "group": "support",
+    "number": 33,
+    "text": "When she shares a moment of feeling included, it can be worth listening to what made it meaningful."
+  },
+  {
+    "id": "support_034",
+    "group": "support",
+    "number": 34,
+    "text": "If paperwork feels tedious, quiet company may be welcome if she wants it."
+  },
+  {
+    "id": "support_035",
+    "group": "support",
+    "number": 35,
+    "text": "If she mentions a choice she's proud of, recognizing her own judgment can be encouraging."
+  },
+  {
+    "id": "support_036",
+    "group": "support",
+    "number": 36,
+    "text": "If an event is coming up, she may welcome help thinking through practical details."
+  },
+  {
+    "id": "support_037",
+    "group": "support",
+    "number": 37,
+    "text": "If she's comparing options, exploring them together without steering her choice may help."
+  },
+  {
+    "id": "support_038",
+    "group": "support",
+    "number": 38,
+    "text": "A break can be an option even when something is unfinished."
+  },
+  {
+    "id": "support_039",
+    "group": "support",
+    "number": 39,
+    "text": "If family expectations come up, listening to her preferences can make it easier to understand them."
+  },
+  {
+    "id": "support_040",
+    "group": "support",
+    "number": 40,
+    "text": "If someone is visiting, she may have preferences about what they know or how the visit goes."
+  },
+  {
+    "id": "support_041",
+    "group": "support",
+    "number": 41,
+    "text": "If you have social plans, agreeing on a flexible end time may make them easier to enjoy."
+  },
+  {
+    "id": "support_042",
+    "group": "support",
+    "number": 42,
+    "text": "Showing interest in a skill she values may be more meaningful than general praise."
+  },
+  {
+    "id": "support_043",
+    "group": "support",
+    "number": 43,
+    "text": "If she asks for feedback, she might prefer it now or after a little rest."
+  },
+  {
+    "id": "support_044",
+    "group": "support",
+    "number": 44,
+    "text": "If you're working toward something together, she may enjoy choosing which part to lead."
+  },
+  {
+    "id": "support_045",
+    "group": "support",
+    "number": 45,
+    "text": "An offer that is easy to accept or decline can make asking for help feel more comfortable."
+  },
+  {
+    "id": "support_046",
+    "group": "support",
+    "number": 46,
+    "text": "If she has a difficult call to make, your presence may help if she wants it."
+  },
+  {
+    "id": "support_047",
+    "group": "support",
+    "number": 47,
+    "text": "If a shared decision comes up, listening to what feels fair to her can be useful."
+  },
+  {
+    "id": "support_048",
+    "group": "support",
+    "number": 48,
+    "text": "If interruptions are making something harder, a quieter arrangement may be worth exploring together."
+  },
+  {
+    "id": "support_049",
+    "group": "support",
+    "number": 49,
+    "text": "If she has a deadline, uninterrupted time may be a welcome kind of support."
+  },
+  {
+    "id": "support_050",
+    "group": "support",
+    "number": 50,
+    "text": "If household responsibilities feel uneven, she may value a chance to revisit them together."
+  },
+  {
+    "id": "support_051",
+    "group": "support",
+    "number": 51,
+    "text": "If she needs a place to concentrate, small changes to the space may make it more comfortable."
+  },
+  {
+    "id": "support_052",
+    "group": "support",
+    "number": 52,
+    "text": "If she has an appointment, she might welcome help remembering a question she wants to ask."
+  },
+  {
+    "id": "support_053",
+    "group": "support",
+    "number": 53,
+    "text": "If she mentions a friend, showing interest in what she shares can be a natural way to connect."
+  },
+  {
+    "id": "support_054",
+    "group": "support",
+    "number": 54,
+    "text": "If visitors are expected, she may appreciate help maintaining the boundaries she has chosen."
+  },
+  {
+    "id": "support_055",
+    "group": "support",
+    "number": 55,
+    "text": "If part of her routine feels rushed, a little extra time or help may make it easier."
+  },
+  {
+    "id": "support_056",
+    "group": "support",
+    "number": 56,
+    "text": "For shared arrangements, she may find written details easier to refer to than repeated reminders."
+  },
+  {
+    "id": "support_057",
+    "group": "support",
+    "number": 57,
+    "text": "If she wants to talk about her responsibilities, listening can help you understand the load she's carrying."
+  },
+  {
+    "id": "support_058",
+    "group": "support",
+    "number": 58,
+    "text": "If a shared purchase is being considered, a spending limit you both choose can make it simpler."
+  },
+  {
+    "id": "support_059",
+    "group": "support",
+    "number": 59,
+    "text": "When routines change, keeping something she values may help preserve a sense of comfort."
+  },
+  {
+    "id": "support_060",
+    "group": "support",
+    "number": 60,
+    "text": "If a task feels overwhelming, an offer to help identify one small step may be useful."
+  },
+  {
+    "id": "support_061",
+    "group": "support",
+    "number": 61,
+    "text": "If she wants to concentrate, her preferred surroundings may matter more than extra encouragement."
+  },
+  {
+    "id": "support_062",
+    "group": "support",
+    "number": 62,
+    "text": "Uninterrupted time for a personal interest can be a thoughtful form of support."
+  },
+  {
+    "id": "support_063",
+    "group": "support",
+    "number": 63,
+    "text": "If you are handling something together, an update in the format she prefers may reduce uncertainty."
+  },
+  {
+    "id": "support_064",
+    "group": "support",
+    "number": 64,
+    "text": "If an old arrangement no longer suits either of you, revisiting it may help."
+  },
+  {
+    "id": "support_065",
+    "group": "support",
+    "number": 65,
+    "text": "If she wants help, she can choose what to hand over and what to keep doing herself."
+  },
+  {
+    "id": "support_066",
+    "group": "support",
+    "number": 66,
+    "text": "If a commitment is uncertain, a backup option may make it easier for her to decide."
+  },
+  {
+    "id": "support_067",
+    "group": "support",
+    "number": 67,
+    "text": "If you're traveling together, asking what would make the journey more comfortable may be helpful."
+  },
+  {
+    "id": "support_068",
+    "group": "support",
+    "number": 68,
+    "text": "If you're expecting guests, noticing the preparation she would otherwise handle can be supportive."
+  },
+  {
+    "id": "support_069",
+    "group": "support",
+    "number": 69,
+    "text": "Remembering a detail she chose to share can show that you were listening."
+  },
+  {
+    "id": "support_070",
+    "group": "support",
+    "number": 70,
+    "text": "If she talks about a tiring day, it may be useful to learn what helped her recover."
+  },
+  {
+    "id": "support_071",
+    "group": "support",
+    "number": 71,
+    "text": "Letting her choose when to hear your questions may make a conversation feel easier."
+  },
+  {
+    "id": "support_072",
+    "group": "support",
+    "number": 72,
+    "text": "If a shared expense comes up, making space for her views can support a fair decision."
+  },
+  {
+    "id": "support_073",
+    "group": "support",
+    "number": 73,
+    "text": "If she shares a personal milestone, you can let her choose whether it stays private."
+  },
+  {
+    "id": "support_074",
+    "group": "support",
+    "number": 74,
+    "text": "If mornings feel rushed, she may appreciate a chance to describe what an easier one looks like."
+  },
+  {
+    "id": "support_075",
+    "group": "support",
+    "number": 75,
+    "text": "If she has a lot to finish, an offer to help create a comfortable stopping point may be useful."
+  },
+  {
+    "id": "support_076",
+    "group": "support",
+    "number": 76,
+    "text": "If she is deciding whether to take something on, clear expectations may help her choose."
+  },
+  {
+    "id": "support_077",
+    "group": "support",
+    "number": 77,
+    "text": "If an arrangement changes, understanding what it means for her personal time can be thoughtful."
+  },
+  {
+    "id": "support_078",
+    "group": "support",
+    "number": 78,
+    "text": "If she is looking for information, her preferred sources can guide how you offer help."
+  },
+  {
+    "id": "support_079",
+    "group": "support",
+    "number": 79,
+    "text": "If a problem is difficult to explain, writing it down together may help if she likes that approach."
+  },
+  {
+    "id": "support_080",
+    "group": "support",
+    "number": 80,
+    "text": "If you share a space, her ideas about what makes it feel welcoming may be worth exploring."
+  },
+  {
+    "id": "support_081",
+    "group": "support",
+    "number": 81,
+    "text": "If she wants to decline an invitation, your support may make it easier to do so in her own words."
+  },
+  {
+    "id": "support_082",
+    "group": "support",
+    "number": 82,
+    "text": "If she asks for help, a brief check of the details can make your support more useful."
+  },
+  {
+    "id": "support_083",
+    "group": "support",
+    "number": 83,
+    "text": "After a tiring day, a calm return home may be welcome if that's what she prefers."
+  },
+  {
+    "id": "support_084",
+    "group": "support",
+    "number": 84,
+    "text": "If she's learning something challenging, recognizing her effort can feel encouraging."
+  },
+  {
+    "id": "support_085",
+    "group": "support",
+    "number": 85,
+    "text": "If you are doing errands together, choosing the order together may make the day easier."
+  },
+  {
+    "id": "support_086",
+    "group": "support",
+    "number": 86,
+    "text": "If you've made an arrangement, a brief check of what you both understood can avoid confusion."
+  },
+  {
+    "id": "support_087",
+    "group": "support",
+    "number": 87,
+    "text": "Leaving some time unplanned may be welcome if she wants flexibility in her week."
+  },
+  {
+    "id": "support_088",
+    "group": "support",
+    "number": 88,
+    "text": "If she shares a difficulty, being curious rather than trying to solve it can be supportive."
+  },
+  {
+    "id": "support_089",
+    "group": "support",
+    "number": 89,
+    "text": "A shared goal can leave space for her preferences and independent choices."
+  },
+  {
+    "id": "support_090",
+    "group": "support",
+    "number": 90,
+    "text": "If she is considering a new commitment, an offer to check its details may help her decide."
+  },
+  {
+    "id": "support_091",
+    "group": "support",
+    "number": 91,
+    "text": "If the room feels uncomfortable, she may welcome softer lighting or less noise."
+  },
+  {
+    "id": "support_092",
+    "group": "support",
+    "number": 92,
+    "text": "If deciding what to eat feels tiring, you could offer to handle meal planning for a day or two."
+  },
+  {
+    "id": "support_093",
+    "group": "support",
+    "number": 93,
+    "text": "If there are weekend plans, she may appreciate the option to reconsider what feels obligatory."
+  },
+  {
+    "id": "support_094",
+    "group": "support",
+    "number": 94,
+    "text": "If she mentions a frustrating errand, offering company may be helpful if she wants it."
+  },
+  {
+    "id": "support_095",
+    "group": "support",
+    "number": 95,
+    "text": "If you share a morning or evening routine, taking on a little more of it may give her time to rest."
+  },
+  {
+    "id": "support_096",
+    "group": "support",
+    "number": 96,
+    "text": "She may welcome the chance to say what kind of physical comfort, if any, feels right today."
+  },
+  {
+    "id": "support_097",
+    "group": "support",
+    "number": 97,
+    "text": "If she wants a break from something, a distraction or quiet company could be options."
+  },
+  {
+    "id": "support_098",
+    "group": "support",
+    "number": 98,
+    "text": "If she has a difficult message to write, she may welcome an offer to help find the words."
+  },
+  {
+    "id": "support_099",
+    "group": "support",
+    "number": 99,
+    "text": "Her actual energy today may be a better guide than the pace of a planned schedule."
+  },
+  {
+    "id": "support_100",
+    "group": "support",
+    "number": 100,
+    "text": "If she has a busy tomorrow, you might explore together whether anything can wait."
+  },
+  {
+    "id": "support_101",
+    "group": "support",
+    "number": 101,
+    "text": "If she wants to talk, a setting she finds comfortable may make the conversation easier."
+  },
+  {
+    "id": "support_102",
+    "group": "support",
+    "number": 102,
+    "text": "If she wants more sleep, leaving her morning unhurried may be a welcome gesture."
+  },
+  {
+    "id": "support_103",
+    "group": "support",
+    "number": 103,
+    "text": "If she wants quiet, she can choose whether company or time alone feels better."
+  },
+  {
+    "id": "support_104",
+    "group": "support",
+    "number": 104,
+    "text": "If it's hard for her to switch off, an offer to handle something practical may make rest easier."
+  },
+  {
+    "id": "support_105",
+    "group": "support",
+    "number": 105,
+    "text": "If a conversation feels demanding, a more comfortable time may work better for both of you."
+  },
+  {
+    "id": "support_106",
+    "group": "support",
+    "number": 106,
+    "text": "She may appreciate the option to leave a difficult topic for another day."
+  },
+  {
+    "id": "support_107",
+    "group": "support",
+    "number": 107,
+    "text": "The rest she wants may be sleep, quiet, or simply a break from decisions."
+  },
+  {
+    "id": "support_108",
+    "group": "support",
+    "number": 108,
+    "text": "If you're spending time with guests or family, an offer to handle practical details may help her take a break."
+  },
+  {
+    "id": "actions_001",
+    "group": "actions",
+    "number": 1,
+    "text": "If a meal would help, cooking something she enjoys could be a thoughtful gesture."
+  },
+  {
+    "id": "actions_002",
+    "group": "actions",
+    "number": 2,
+    "text": "Washing and putting away the dishes can leave one less task for her to notice."
+  },
+  {
+    "id": "actions_003",
+    "group": "actions",
+    "number": 3,
+    "text": "Doing a full load of shared laundry, including putting it away, can ease the household load."
+  },
+  {
+    "id": "actions_004",
+    "group": "actions",
+    "number": 4,
+    "text": "If groceries are needed, picking up the agreed items could save her a trip."
+  },
+  {
+    "id": "actions_005",
+    "group": "actions",
+    "number": 5,
+    "text": "Preparing breakfast and leaving the kitchen clean may make the morning a little easier."
+  },
+  {
+    "id": "actions_006",
+    "group": "actions",
+    "number": 6,
+    "text": "Getting your own things ready in advance can make a shared morning less rushed."
+  },
+  {
+    "id": "actions_007",
+    "group": "actions",
+    "number": 7,
+    "text": "Taking out the trash and replacing the bag could be a useful small gesture today."
+  },
+  {
+    "id": "actions_008",
+    "group": "actions",
+    "number": 8,
+    "text": "Clearing a shared surface can make the space calmer while leaving her belongings undisturbed."
+  },
+  {
+    "id": "actions_009",
+    "group": "actions",
+    "number": 9,
+    "text": "If she has an errand to run, offering to take it on may free up some of her time."
+  },
+  {
+    "id": "actions_010",
+    "group": "actions",
+    "number": 10,
+    "text": "If there are heavy bags to carry, an offer to help may be welcome."
+  },
+  {
+    "id": "actions_011",
+    "group": "actions",
+    "number": 11,
+    "text": "A glass of water or a drink she likes can be a small gesture if she wants one."
+  },
+  {
+    "id": "actions_012",
+    "group": "actions",
+    "number": 12,
+    "text": "If a shared journey is planned, handling the agreed travel details could lighten her load."
+  },
+  {
+    "id": "actions_013",
+    "group": "actions",
+    "number": 13,
+    "text": "Taking care of your share of a household task can make a break easier for her."
+  },
+  {
+    "id": "actions_014",
+    "group": "actions",
+    "number": 14,
+    "text": "If a small repair is waiting, completing your agreed part could make home more comfortable."
+  },
+  {
+    "id": "actions_015",
+    "group": "actions",
+    "number": 15,
+    "text": "Putting leftovers away and leaving the kitchen ready may save both of you effort later."
+  },
+  {
+    "id": "actions_016",
+    "group": "actions",
+    "number": 16,
+    "text": "Checking and replenishing shared bathroom supplies is one way to notice what needs doing."
+  },
+  {
+    "id": "actions_017",
+    "group": "actions",
+    "number": 17,
+    "text": "If fresh bedding would be welcome, offering to change it at a convenient time may help."
+  },
+  {
+    "id": "actions_018",
+    "group": "actions",
+    "number": 18,
+    "text": "If she feels like moving, a gentle walk could be an option at a pace she enjoys."
+  },
+  {
+    "id": "actions_019",
+    "group": "actions",
+    "number": 19,
+    "text": "If meal choices feel tiring, a couple of options based on her preferences may make dinner easier."
+  },
+  {
+    "id": "actions_020",
+    "group": "actions",
+    "number": 20,
+    "text": "Taking care of your own outstanding paperwork can leave her with one less responsibility."
+  },
+  {
+    "id": "actions_021",
+    "group": "actions",
+    "number": 21,
+    "text": "Putting your belongings away can make a shared entrance more welcoming."
+  },
+  {
+    "id": "actions_022",
+    "group": "actions",
+    "number": 22,
+    "text": "If a shared task feels large, completing one agreed part could help it feel manageable."
+  },
+  {
+    "id": "actions_023",
+    "group": "actions",
+    "number": 23,
+    "text": "A snack or lunch she enjoys may be a thoughtful offer if she's hungry."
+  },
+  {
+    "id": "actions_024",
+    "group": "actions",
+    "number": 24,
+    "text": "Following through on a small promise can make everyday support feel dependable."
+  },
+  {
+    "id": "actions_025",
+    "group": "actions",
+    "number": 25,
+    "text": "Leaving the sink clean after use can make the bathroom or kitchen easier for both of you."
+  },
+  {
+    "id": "actions_026",
+    "group": "actions",
+    "number": 26,
+    "text": "If the kettle needs cleaning, taking care of it could be one useful thing to do today."
+  },
+  {
+    "id": "actions_027",
+    "group": "actions",
+    "number": 27,
+    "text": "If the fridge needs sorting, offering to help with agreed items could make it easier to use."
+  },
+  {
+    "id": "actions_028",
+    "group": "actions",
+    "number": 28,
+    "text": "Cleaning a cool stovetop after cooking can make the next meal easier to prepare."
+  },
+  {
+    "id": "actions_029",
+    "group": "actions",
+    "number": 29,
+    "text": "Replacing a used kitchen towel with a clean one can be an unnoticed but useful gesture."
+  },
+  {
+    "id": "actions_030",
+    "group": "actions",
+    "number": 30,
+    "text": "If a shared room needs vacuuming, doing it at a comfortable time could help."
+  },
+  {
+    "id": "actions_031",
+    "group": "actions",
+    "number": 31,
+    "text": "Moving your papers off a shared table may give her more space for her own activities."
+  },
+  {
+    "id": "actions_032",
+    "group": "actions",
+    "number": 32,
+    "text": "Returning shared items to their usual places can spare both of you time looking for them."
+  },
+  {
+    "id": "actions_033",
+    "group": "actions",
+    "number": 33,
+    "text": "If you're considering shared plans, checking the agreed schedule may prevent extra coordination."
+  },
+  {
+    "id": "actions_034",
+    "group": "actions",
+    "number": 34,
+    "text": "If an errand is planned, confirming the opening hours could save an unnecessary trip."
+  },
+  {
+    "id": "actions_035",
+    "group": "actions",
+    "number": 35,
+    "text": "Packing your own bag in advance can make a shared outing easier to begin."
+  },
+  {
+    "id": "actions_036",
+    "group": "actions",
+    "number": 36,
+    "text": "If a parcel needs collecting, an offer to pick it up may be useful."
+  },
+  {
+    "id": "actions_037",
+    "group": "actions",
+    "number": 37,
+    "text": "Taking care of the shared recycling could be one practical way to help today."
+  },
+  {
+    "id": "actions_038",
+    "group": "actions",
+    "number": 38,
+    "text": "If shared plants need water, looking after them could be a simple contribution."
+  },
+  {
+    "id": "actions_039",
+    "group": "actions",
+    "number": 39,
+    "text": "Tidying a shared shopping list may make the next grocery trip simpler."
+  },
+  {
+    "id": "actions_040",
+    "group": "actions",
+    "number": 40,
+    "text": "If a delivery is expected, offering to receive it could free up her time."
+  },
+  {
+    "id": "actions_041",
+    "group": "actions",
+    "number": 41,
+    "text": "If you need to arrange a shared appointment, handling the agreed booking may help."
+  },
+  {
+    "id": "actions_042",
+    "group": "actions",
+    "number": 42,
+    "text": "Putting shared kitchen items within comfortable reach can make daily tasks easier."
+  },
+  {
+    "id": "actions_043",
+    "group": "actions",
+    "number": 43,
+    "text": "Leaving the dining area clean after eating can give both of you more time to relax."
+  },
+  {
+    "id": "actions_044",
+    "group": "actions",
+    "number": 44,
+    "text": "If shared towels need washing, taking care of them could be a useful gesture."
+  },
+  {
+    "id": "actions_045",
+    "group": "actions",
+    "number": 45,
+    "text": "If visitors are expected, preparing the shared space may lighten the work of hosting."
+  },
+  {
+    "id": "actions_046",
+    "group": "actions",
+    "number": 46,
+    "text": "If a shared purchase might need returning, checking the return period could be useful."
+  },
+  {
+    "id": "actions_047",
+    "group": "actions",
+    "number": 47,
+    "text": "Keeping a receipt for a shared expense in its usual place can make budgeting easier."
+  },
+  {
+    "id": "actions_048",
+    "group": "actions",
+    "number": 48,
+    "text": "Setting your own alarm can leave her free to follow her own sleep schedule."
+  },
+  {
+    "id": "actions_049",
+    "group": "actions",
+    "number": 49,
+    "text": "If a shared visit is planned, comparing transport options could save her some effort."
+  },
+  {
+    "id": "actions_050",
+    "group": "actions",
+    "number": 50,
+    "text": "Clearing your own files from a shared device may make it easier for her to use."
+  },
+  {
+    "id": "actions_051",
+    "group": "actions",
+    "number": 51,
+    "text": "If the room needs a temperature change, finding a setting comfortable for both of you may help."
+  },
+  {
+    "id": "actions_052",
+    "group": "actions",
+    "number": 52,
+    "text": "If you're going somewhere together, a quieter route could be an option if she prefers it."
+  },
+  {
+    "id": "actions_053",
+    "group": "actions",
+    "number": 53,
+    "text": "Putting away tools after a repair can make the shared space more comfortable."
+  },
+  {
+    "id": "actions_054",
+    "group": "actions",
+    "number": 54,
+    "text": "If a shared bill is due, handling your agreed contribution can ease coordination."
+  },
+  {
+    "id": "actions_055",
+    "group": "actions",
+    "number": 55,
+    "text": "If you're considering furniture together, checking its dimensions could make the choice easier."
+  },
+  {
+    "id": "actions_056",
+    "group": "actions",
+    "number": 56,
+    "text": "Cleaning reusable shopping bags when needed is a small contribution to shared routines."
+  },
+  {
+    "id": "actions_057",
+    "group": "actions",
+    "number": 57,
+    "text": "Replacing empty soap can make everyday routines run a little more smoothly."
+  },
+  {
+    "id": "actions_058",
+    "group": "actions",
+    "number": 58,
+    "text": "If you're preparing for a shared trip, an agreed packing list may save time."
+  },
+  {
+    "id": "actions_059",
+    "group": "actions",
+    "number": 59,
+    "text": "If you've taken responsibility for an appointment, confirming it could spare her a reminder."
+  },
+  {
+    "id": "actions_060",
+    "group": "actions",
+    "number": 60,
+    "text": "If you share a meal, silencing your own work notifications may create a calmer moment."
+  },
+  {
+    "id": "actions_061",
+    "group": "actions",
+    "number": 61,
+    "text": "If you are visiting somewhere new, checking practical access needs together could be helpful."
+  },
+  {
+    "id": "actions_062",
+    "group": "actions",
+    "number": 62,
+    "text": "Cleaning the coffee maker after use can make the next cup easier for whoever wants it."
+  },
+  {
+    "id": "actions_063",
+    "group": "actions",
+    "number": 63,
+    "text": "If you have agreed items to donate, taking care of the drop-off may help."
+  },
+  {
+    "id": "actions_064",
+    "group": "actions",
+    "number": 64,
+    "text": "Drying shared umbrellas before storing them can keep the entrance easier to use."
+  },
+  {
+    "id": "actions_065",
+    "group": "actions",
+    "number": 65,
+    "text": "If a shared device is needed away from home, charging it in advance could save hassle."
+  },
+  {
+    "id": "actions_066",
+    "group": "actions",
+    "number": 66,
+    "text": "Keeping your own medication or personal supplies organized can ease shared routines."
+  },
+  {
+    "id": "actions_067",
+    "group": "actions",
+    "number": 67,
+    "text": "If a household delivery has been arranged, offering to cover the time slot may free her up."
+  },
+  {
+    "id": "actions_068",
+    "group": "actions",
+    "number": 68,
+    "text": "Leaving the shared shower clean is a small way to make the next person's routine easier."
+  },
+  {
+    "id": "actions_069",
+    "group": "actions",
+    "number": 69,
+    "text": "If noise might disturb her, moving your own noisy task to another time could be considerate."
+  },
+  {
+    "id": "actions_070",
+    "group": "actions",
+    "number": 70,
+    "text": "If you're cooking, checking ingredients first may save a last-minute trip."
+  },
+  {
+    "id": "actions_071",
+    "group": "actions",
+    "number": 71,
+    "text": "If shared travel documents are needed, organizing agreed copies could lighten the preparation."
+  },
+  {
+    "id": "actions_072",
+    "group": "actions",
+    "number": 72,
+    "text": "Clearing your empty containers from the fridge can make room for what both of you use."
+  },
+  {
+    "id": "actions_073",
+    "group": "actions",
+    "number": 73,
+    "text": "If you are choosing a service together, gathering a couple of options may help with the decision."
+  },
+  {
+    "id": "actions_074",
+    "group": "actions",
+    "number": 74,
+    "text": "A personal reminder for your own household responsibility can reduce her need to coordinate it."
+  },
+  {
+    "id": "actions_075",
+    "group": "actions",
+    "number": 75,
+    "text": "If a shared subscription needs attention, handling your agreed part may save her time."
+  },
+  {
+    "id": "actions_076",
+    "group": "actions",
+    "number": 76,
+    "text": "If lighting feels uncomfortable, finding a setting that suits both of you could help."
+  },
+  {
+    "id": "actions_077",
+    "group": "actions",
+    "number": 77,
+    "text": "Putting away or washing your used cups can be a small contribution to a calmer shared space."
+  },
+  {
+    "id": "actions_078",
+    "group": "actions",
+    "number": 78,
+    "text": "If an agreed broken item needs disposal, looking into the options could save some effort."
+  },
+  {
+    "id": "actions_079",
+    "group": "actions",
+    "number": 79,
+    "text": "Moving your own clutter could make more space for her if she needs a place to work."
+  },
+  {
+    "id": "actions_080",
+    "group": "actions",
+    "number": 80,
+    "text": "If outdoor plans are being considered, checking the weather may make planning easier."
+  },
+  {
+    "id": "actions_081",
+    "group": "actions",
+    "number": 81,
+    "text": "If you both want to review shared emergency contacts, an agreed update may be useful."
+  },
+  {
+    "id": "actions_082",
+    "group": "actions",
+    "number": 82,
+    "text": "If she has a dietary preference, preparing a suitable portion when cooking could be thoughtful."
+  },
+  {
+    "id": "actions_083",
+    "group": "actions",
+    "number": 83,
+    "text": "Getting your keys and other essentials ready can spare both of you a last-minute search."
+  },
+  {
+    "id": "actions_084",
+    "group": "actions",
+    "number": 84,
+    "text": "If you've had visitors, taking care of your part of the cleanup may give her time to unwind."
+  },
+  {
+    "id": "actions_085",
+    "group": "actions",
+    "number": 85,
+    "text": "If a shared video call is planned, checking your own setup beforehand could help."
+  },
+  {
+    "id": "actions_086",
+    "group": "actions",
+    "number": 86,
+    "text": "If you use a dryer, leaving its filter clean can make the next load easier to start."
+  },
+  {
+    "id": "actions_087",
+    "group": "actions",
+    "number": 87,
+    "text": "If a long wait is expected, finding an available place to sit may make it more comfortable."
+  },
+  {
+    "id": "actions_088",
+    "group": "actions",
+    "number": 88,
+    "text": "Labeling shared leftovers with the preparation date can make meal decisions easier later."
+  },
+  {
+    "id": "actions_089",
+    "group": "actions",
+    "number": 89,
+    "text": "If you are booking something together, checking the cancellation terms could preserve flexibility."
+  },
+  {
+    "id": "actions_090",
+    "group": "actions",
+    "number": 90,
+    "text": "If you're traveling together, checking ways to get home could make the return less stressful."
+  },
+  {
+    "id": "actions_091",
+    "group": "actions",
+    "number": 91,
+    "text": "Refilling the water pitcher or kettle after use can be a quiet gesture of consideration."
+  },
+  {
+    "id": "actions_092",
+    "group": "actions",
+    "number": 92,
+    "text": "Handling your agreed recurring bills on time can take one worry out of shared routines."
+  },
+  {
+    "id": "actions_093",
+    "group": "actions",
+    "number": 93,
+    "text": "If a long journey is planned, offering to pack water and a snack may be helpful."
+  },
+  {
+    "id": "actions_094",
+    "group": "actions",
+    "number": 94,
+    "text": "Putting your clean laundry away can leave shared space available for both of you."
+  },
+  {
+    "id": "actions_095",
+    "group": "actions",
+    "number": 95,
+    "text": "If she wants help with a service-provider call, offering to handle the agreed details may save time."
+  },
+  {
+    "id": "actions_096",
+    "group": "actions",
+    "number": 96,
+    "text": "Returning shared chargers to their usual place can save both of you a search later."
+  },
+  {
+    "id": "actions_097",
+    "group": "actions",
+    "number": 97,
+    "text": "If she would like a warm drink, preparing it yourself could be a small moment of care."
+  },
+  {
+    "id": "actions_098",
+    "group": "actions",
+    "number": 98,
+    "text": "If an outing is planned, getting your agreed passes or tickets ready could make the start easier."
+  },
+  {
+    "id": "actions_099",
+    "group": "actions",
+    "number": 99,
+    "text": "Clearing your dishes from a shared resting area can make it more comfortable to settle down."
+  },
+  {
+    "id": "actions_100",
+    "group": "actions",
+    "number": 100,
+    "text": "If visitors are leaving, offering to see them out may give her a chance to rest."
+  },
+  {
+    "id": "actions_101",
+    "group": "actions",
+    "number": 101,
+    "text": "If she is sleeping, dimming your screen and lowering your volume could help preserve the quiet."
+  },
+  {
+    "id": "actions_102",
+    "group": "actions",
+    "number": 102,
+    "text": "Replenishing shared food staples you used can be one way to take care of everyday needs."
+  },
+  {
+    "id": "actions_103",
+    "group": "actions",
+    "number": 103,
+    "text": "If she is resting, keeping nearby noise low can make the space more peaceful."
+  },
+  {
+    "id": "actions_104",
+    "group": "actions",
+    "number": 104,
+    "text": "If you choose to decline an invitation, speaking for yourself preserves her privacy."
+  },
+  {
+    "id": "actions_105",
+    "group": "actions",
+    "number": 105,
+    "text": "If she is sleeping, choosing a quieter task for now may be a considerate alternative."
+  },
+  {
+    "id": "actions_106",
+    "group": "actions",
+    "number": 106,
+    "text": "If you need to make calls in a shared quiet space, keeping them brief or moving elsewhere may help."
+  },
+  {
+    "id": "menstrual_001",
+    "group": "menstrual",
+    "number": 1,
+    "text": "If period supplies are still needed, offering to buy the product she prefers could be helpful."
+  },
+  {
+    "id": "menstrual_002",
+    "group": "menstrual",
+    "number": 2,
+    "text": "If the shared bathroom bin needs emptying, doing it discreetly can be a thoughtful gesture."
+  },
+  {
+    "id": "menstrual_003",
+    "group": "menstrual",
+    "number": 3,
+    "text": "If she mentions discomfort, offering a familiar comfort item or taking on a chore may help."
+  },
+  {
+    "id": "menstrual_004",
+    "group": "menstrual",
+    "number": 4,
+    "text": "If food would be welcome, preparing something that suits her appetite could be useful."
+  },
+  {
+    "id": "menstrual_005",
+    "group": "menstrual",
+    "number": 5,
+    "text": "If she wants to rest during her period, a quieter shared space may make that easier."
+  },
+  {
+    "id": "menstrual_006",
+    "group": "menstrual",
+    "number": 6,
+    "text": "If she mentions a stain and wants help, discreetly handling the laundry could ease the task."
+  },
+  {
+    "id": "menstrual_007",
+    "group": "menstrual",
+    "number": 7,
+    "text": "If you have plans to go out during her period, a shorter journey could be an option if she prefers."
+  },
+  {
+    "id": "menstrual_008",
+    "group": "menstrual",
+    "number": 8,
+    "text": "If discomfort makes a task difficult, an offer to finish the agreed part may be welcome."
+  },
+  {
+    "id": "menstrual_009",
+    "group": "menstrual",
+    "number": 9,
+    "text": "If she's preparing to go out and wants extra clothing, offering to help gather it could be useful."
+  },
+  {
+    "id": "menstrual_010",
+    "group": "menstrual",
+    "number": 10,
+    "text": "If there are visitors and she would prefer some quiet, rescheduling together may be an option."
+  },
+  {
+    "id": "menstrual_011",
+    "group": "menstrual",
+    "number": 11,
+    "text": "If a comfort item she uses needs cleaning, offering to prepare it for next time may help."
+  },
+  {
+    "id": "menstrual_012",
+    "group": "menstrual",
+    "number": 12,
+    "text": "If she needs a bathroom stop while out, finding one discreetly could make the journey easier."
+  },
+  {
+    "id": "menstrual_013",
+    "group": "menstrual",
+    "number": 13,
+    "text": "A warm or cold drink she chooses today might be a welcome gesture of comfort."
+  },
+  {
+    "id": "menstrual_014",
+    "group": "menstrual",
+    "number": 14,
+    "text": "If she wants an early night, taking care of your own evening tasks may give her more room to rest."
+  },
+  {
+    "id": "menstrual_015",
+    "group": "menstrual",
+    "number": 15,
+    "text": "If she wants spare period products in a shared bag or car, checking that agreed stock may be useful."
+  },
+  {
+    "id": "menstrual_016",
+    "group": "menstrual",
+    "number": 16,
+    "text": "If the question of period supplies is still open, a brief offer to pick them up may be welcome."
+  },
+  {
+    "id": "follicular_001",
+    "group": "follicular",
+    "number": 1,
+    "text": "If she has chosen a project, offering help with one small step may be encouraging."
+  },
+  {
+    "id": "follicular_002",
+    "group": "follicular",
+    "number": 2,
+    "text": "An activity she already enjoys could be an option if she feels like it, at her own pace."
+  },
+  {
+    "id": "follicular_003",
+    "group": "follicular",
+    "number": 3,
+    "text": "If she is interested in going out, exploring a few options may help; staying in is equally valid."
+  },
+  {
+    "id": "follicular_004",
+    "group": "follicular",
+    "number": 4,
+    "text": "Completing a household task could free some time for a hobby she wants to enjoy."
+  },
+  {
+    "id": "follicular_005",
+    "group": "follicular",
+    "number": 5,
+    "text": "If she is considering a class, checking its schedule at her request may be useful."
+  },
+  {
+    "id": "follicular_006",
+    "group": "follicular",
+    "number": 6,
+    "text": "If she has a project in mind, an offer to gather the materials she chooses could help."
+  },
+  {
+    "id": "follicular_007",
+    "group": "follicular",
+    "number": 7,
+    "text": "If she wants time to study, handling your own tasks could make that time easier to protect."
+  },
+  {
+    "id": "follicular_008",
+    "group": "follicular",
+    "number": 8,
+    "text": "If she is interested in an outing, checking its cost together may help her decide."
+  },
+  {
+    "id": "follicular_009",
+    "group": "follicular",
+    "number": 9,
+    "text": "If she's exploring a hobby, a small trial step could be an option before buying equipment."
+  },
+  {
+    "id": "follicular_010",
+    "group": "follicular",
+    "number": 10,
+    "text": "If she wants to spend time with a friend, taking care of an agreed shared task may free up time."
+  },
+  {
+    "id": "follicular_011",
+    "group": "follicular",
+    "number": 11,
+    "text": "If she wants to organize a project shelf, helping with items she chooses could be useful."
+  },
+  {
+    "id": "follicular_012",
+    "group": "follicular",
+    "number": 12,
+    "text": "If she prefers familiar routines today, making them easier can be just as supportive as new plans."
+  },
+  {
+    "id": "follicular_013",
+    "group": "follicular",
+    "number": 13,
+    "text": "If she shares an idea, listening with interest may help her explore it in her own way."
+  },
+  {
+    "id": "follicular_014",
+    "group": "follicular",
+    "number": 14,
+    "text": "Taking on an agreed routine errand could leave her free time to use however she chooses."
+  },
+  {
+    "id": "follicular_015",
+    "group": "follicular",
+    "number": 15,
+    "text": "If she wants to try something new, you could help find a simple way to explore it without commitments."
+  },
+  {
+    "id": "follicular_016",
+    "group": "follicular",
+    "number": 16,
+    "text": "If she has chosen a project, clearing your own things from a desk may help her get started."
+  },
+  {
+    "id": "mid_cycle_001",
+    "group": "mid_cycle",
+    "number": 1,
+    "text": "If she has energy for something she values, offering practical support could give her more room for it."
+  },
+  {
+    "id": "mid_cycle_002",
+    "group": "mid_cycle",
+    "number": 2,
+    "text": "If she wants time to herself, taking care of an agreed shared task may help protect it."
+  },
+  {
+    "id": "mid_cycle_003",
+    "group": "mid_cycle",
+    "number": 3,
+    "text": "Making time for an activity she enjoys can be a meaningful form of support."
+  },
+  {
+    "id": "mid_cycle_004",
+    "group": "mid_cycle",
+    "number": 4,
+    "text": "Respecting her chosen personal time can be a practical expression of care."
+  },
+  {
+    "id": "mid_cycle_005",
+    "group": "mid_cycle",
+    "number": 5,
+    "text": "If she is working on a personal goal, offering to gather information she requests could help."
+  },
+  {
+    "id": "mid_cycle_006",
+    "group": "mid_cycle",
+    "number": 6,
+    "text": "If shared plans are being considered, flexible timing may give her more choice in how to spend her day."
+  },
+  {
+    "id": "mid_cycle_007",
+    "group": "mid_cycle",
+    "number": 7,
+    "text": "If she asks for company with an activity, her preferences can guide what you offer."
+  },
+  {
+    "id": "mid_cycle_008",
+    "group": "mid_cycle",
+    "number": 8,
+    "text": "If she changes her plans, adjusting your own arrangements can be a way to respect her choice."
+  },
+  {
+    "id": "mid_cycle_009",
+    "group": "mid_cycle",
+    "number": 9,
+    "text": "If she wants to share a personal achievement, offering help only at her request preserves her choice."
+  },
+  {
+    "id": "mid_cycle_010",
+    "group": "mid_cycle",
+    "number": 10,
+    "text": "If she has a group activity in mind, helping with practical arrangements may make it easier to attend."
+  },
+  {
+    "id": "mid_cycle_011",
+    "group": "mid_cycle",
+    "number": 11,
+    "text": "If she wants physical activity, helping make time for it at her preferred intensity could be useful."
+  },
+  {
+    "id": "mid_cycle_012",
+    "group": "mid_cycle",
+    "number": 12,
+    "text": "If she wants time alone, using that time for your own responsibilities may be helpful to both of you."
+  },
+  {
+    "id": "mid_cycle_013",
+    "group": "mid_cycle",
+    "number": 13,
+    "text": "Taking care of a routine task could give her an unhurried evening for whatever she chooses."
+  },
+  {
+    "id": "mid_cycle_014",
+    "group": "mid_cycle",
+    "number": 14,
+    "text": "If she would like to pursue a personal interest, offering to handle a meal or chore may free up time."
+  },
+  {
+    "id": "mid_cycle_015",
+    "group": "mid_cycle",
+    "number": 15,
+    "text": "If she shares something she cares about, making room to listen without distractions may be encouraging."
+  },
+  {
+    "id": "mid_cycle_016",
+    "group": "mid_cycle",
+    "number": 16,
+    "text": "If she changes what she feels up to, making practical adjustments may ease the transition."
+  },
+  {
+    "id": "luteal_001",
+    "group": "luteal",
+    "number": 1,
+    "text": "Before her expected period, checking agreed shared supplies or offering to restock them could help."
+  },
+  {
+    "id": "luteal_002",
+    "group": "luteal",
+    "number": 2,
+    "text": "Preparing an agreed meal ahead of time may make the evening less rushed."
+  },
+  {
+    "id": "luteal_003",
+    "group": "luteal",
+    "number": 3,
+    "text": "If she wants a lighter schedule, offering to handle one practical rearrangement could be useful."
+  },
+  {
+    "id": "luteal_004",
+    "group": "luteal",
+    "number": 4,
+    "text": "Looking after your share of upcoming chores may leave her more flexibility, whatever her energy level."
+  },
+  {
+    "id": "luteal_005",
+    "group": "luteal",
+    "number": 5,
+    "text": "If supplies are still needed before her expected period, an offer to buy her preferred products may help."
+  },
+  {
+    "id": "luteal_006",
+    "group": "luteal",
+    "number": 6,
+    "text": "If she would like fewer errands, offering to combine agreed stops could free some time."
+  },
+  {
+    "id": "luteal_007",
+    "group": "luteal",
+    "number": 7,
+    "text": "Flexible plans before her expected period may be helpful if she wants more room to rest."
+  },
+  {
+    "id": "luteal_008",
+    "group": "luteal",
+    "number": 8,
+    "text": "If noise bothers her, headphones for your own audio could make the room more comfortable."
+  },
+  {
+    "id": "luteal_009",
+    "group": "luteal",
+    "number": 9,
+    "text": "If she wants an easier morning, preparing shared breakfast supplies in advance might help."
+  },
+  {
+    "id": "luteal_010",
+    "group": "luteal",
+    "number": 10,
+    "text": "If her expected period overlaps with travel, flexible arrangements may be useful if she prefers them."
+  },
+  {
+    "id": "luteal_011",
+    "group": "luteal",
+    "number": 11,
+    "text": "If decisions feel tiring to her, an offer to handle one agreed household choice could be welcome."
+  },
+  {
+    "id": "luteal_012",
+    "group": "luteal",
+    "number": 12,
+    "text": "If she feels well, supporting the activity she has chosen can be just as thoughtful as offering rest."
+  },
+  {
+    "id": "luteal_013",
+    "group": "luteal",
+    "number": 13,
+    "text": "Taking care of the evening cleanup might give her more time to unwind if she wants."
+  },
+  {
+    "id": "luteal_014",
+    "group": "luteal",
+    "number": 14,
+    "text": "If you're considering inviting someone over, checking what suits both of you could preserve a peaceful evening."
+  },
+  {
+    "id": "luteal_015",
+    "group": "luteal",
+    "number": 15,
+    "text": "If plans need to change, making them easier to reschedule can leave room for her actual needs."
+  },
+  {
+    "id": "luteal_016",
+    "group": "luteal",
+    "number": 16,
+    "text": "If she would like extra comfort, offering familiar bedding or comfortable clothes could be a small gesture."
+  },
+  {
+    "id": "reminders_001",
+    "group": "reminders",
+    "number": 1,
+    "text": "Listening can be enough; advice may be welcome when she asks for it."
+  },
+  {
+    "id": "reminders_002",
+    "group": "reminders",
+    "number": 2,
+    "text": "How she feels matters more than the estimate."
+  },
+  {
+    "id": "reminders_003",
+    "group": "reminders",
+    "number": 3,
+    "text": "A little curiosity about what would help can be more useful than guessing."
+  },
+  {
+    "id": "reminders_004",
+    "group": "reminders",
+    "number": 4,
+    "text": "Her period is private. Friends are not entitled to that information, even as a joke or hint."
+  },
+  {
+    "id": "reminders_005",
+    "group": "reminders",
+    "number": 5,
+    "text": "A sincere thank-you for something thoughtful she did can be meaningful."
+  },
+  {
+    "id": "reminders_006",
+    "group": "reminders",
+    "number": 6,
+    "text": "A specific thank-you for something you appreciated recently can mean a great deal."
+  },
+  {
+    "id": "reminders_007",
+    "group": "reminders",
+    "number": 7,
+    "text": "Genuine interest can make a check-in feel like care rather than a checklist."
+  },
+  {
+    "id": "reminders_008",
+    "group": "reminders",
+    "number": 8,
+    "text": "Small chores finished completely speak louder than big offers."
+  },
+  {
+    "id": "reminders_009",
+    "group": "reminders",
+    "number": 9,
+    "text": "Her preferred pace today can be a useful guide if you're doing something together."
+  },
+  {
+    "id": "reminders_010",
+    "group": "reminders",
+    "number": 10,
+    "text": "Care can feel easier to receive when she doesn't have to manage the effort behind it."
+  },
+  {
+    "id": "reminders_011",
+    "group": "reminders",
+    "number": 11,
+    "text": "Her time to rest is just as valuable as time set aside for other commitments."
+  },
+  {
+    "id": "reminders_012",
+    "group": "reminders",
+    "number": 12,
+    "text": "An offer can leave her free to say “not now” without needing to explain."
+  }
+]

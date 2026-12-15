@@ -11,3 +11,9 @@ export const EDUCATION_SOURCES = [
 ] as const;
 
 export function getCycleEducation(language: SupportedLanguage) { return education[language]; }
+
+export const READING_SOURCES = [
+  { provider:'Endotext', title:'hormones', url:'https://ncbi.nlm.nih.gov/sites/books/NBK279054/' },
+  { provider:'NHS', title:'PMDD', url:'https://www.nhs.uk/conditions/pmdd-premenstrual-dysphoric-disorder/' },
+  { provider:'PubMed', title:'testosterone', url:'https://pubmed.ncbi.nlm.nih.gov/19088162/' },
+] as const;

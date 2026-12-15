@@ -2,6 +2,8 @@ import { CONTENT_VERSION } from '../../config/constants';
 import type { CycleSettings } from '../cycle/cycleEngine';
 import type { DateOnly } from '../cycle/dateOnly';
 
+import { CHOICE_VERSION, choiceCatalog, choiceEnabled } from './choice';
+import { choosePackage } from './choiceSelection';
 import { getCatalog } from './contentRepository';
 import type { CueMetadata, SelectionStore } from './types';
 
@@ -30,6 +32,11 @@ export async function selectDailyCue(options: {
   const existing = history.find((item) => item.date === options.date);
   if (existing) return existing.cueId;
 
+  if (options.catalog === choiceCatalog || (!options.catalog && choiceEnabled())) {
+    const cueId = choosePackage(options.date,options.phase,options.settings,history,stableHash(options.date + ':' + fingerprint));
+    await options.store.writeAll([...history,{ date: options.date, cueId, cycleFingerprint: fingerprint, contentVersion: CHOICE_VERSION }]);
+    return cueId;
+  }
   const catalog = options.catalog ?? getCatalog();
   // Never attach a phase-specific cue to an overdue, unconfirmed calendar
   // projection. Only the authored all-phase entries remain eligible.

@@ -1,0 +1,321 @@
+{
+  "testDate": "2026-12-15",
+  "testBase": "69862a5bdd01c3415b7c095699552f7ab59a5d30",
+  "engine": "Chromium headless WebGL / ANGLE SwiftShader; not iOS or Android native evidence",
+  "rendererFrames": 104,
+  "renderExceptions": 0,
+  "glErrors": 0,
+  "readbackWarnings": 4,
+  "screenEstimates": [
+    {
+      "width": 375,
+      "height": 667,
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "ru",
+        "uk",
+        "hi",
+        "zh-Hans",
+        "ms",
+        "mbf"
+      ],
+      "packagesPerLanguage": 170,
+      "layoutEstimateMinRemainingPx": [
+        156,
+        260,
+        253,
+        182,
+        251,
+        130
+      ],
+      "screens": [
+        "date",
+        "context",
+        "lengths",
+        "preview",
+        "reminders",
+        "today"
+      ],
+      "rendererFrames": 26
+    },
+    {
+      "width": 393,
+      "height": 852,
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "ru",
+        "uk",
+        "hi",
+        "zh-Hans",
+        "ms",
+        "mbf"
+      ],
+      "packagesPerLanguage": 170,
+      "layoutEstimateMinRemainingPx": [
+        237,
+        330,
+        343,
+        258,
+        340,
+        214
+      ],
+      "screens": [
+        "date",
+        "context",
+        "lengths",
+        "preview",
+        "reminders",
+        "today"
+      ],
+      "rendererFrames": 26
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "ru",
+        "uk",
+        "hi",
+        "zh-Hans",
+        "ms",
+        "mbf"
+      ],
+      "packagesPerLanguage": 170,
+      "layoutEstimateMinRemainingPx": [
+        261,
+        346,
+        358,
+        268,
+        356,
+        243
+      ],
+      "screens": [
+        "date",
+        "context",
+        "lengths",
+        "preview",
+        "reminders",
+        "today"
+      ],
+      "rendererFrames": 26
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "languages": [
+        "en",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "ru",
+        "uk",
+        "hi",
+        "zh-Hans",
+        "ms",
+        "mbf"
+      ],
+      "packagesPerLanguage": 170,
+      "layoutEstimateMinRemainingPx": [
+        339,
+        432,
+        445,
+        381,
+        442,
+        337
+      ],
+      "screens": [
+        "date",
+        "context",
+        "lengths",
+        "preview",
+        "reminders",
+        "today"
+      ],
+      "rendererFrames": 26
+    }
+  ],
+  "sampleFrames": [
+    {
+      "file": "iphone-se-09000.png",
+      "ms": 9000,
+      "width": 375,
+      "height": 667,
+      "sha256": "60a6dc58d68383170d16a9ade7ed2db596afa5aac16d8cac04598069f7876b9a"
+    },
+    {
+      "file": "android-compact-09360.png",
+      "ms": 9360,
+      "width": 360,
+      "height": 800,
+      "sha256": "b3eb7934dc582b17feaac1d979a61d27885b17bf25ea3c61bff939f9aff7c987"
+    }
+  ],
+  "rendererSources": {
+    "src/intro/sphereHtml.ts": "2a7c81a628ae6ffa0bd812299a71896806a6f0ad9f18ad0b47a21c7f7b8bc70e",
+    "src/intro/timeline.ts": "20de443e222558f4e1fa7ad9aab952abf05b1c2054950bfe00b642dcf8a50eaf",
+    "src/intro/sceneRuntime.generated.ts": "ac700a2e5274f5651444924e8f1be6f239f5b07256b9072739f64d79b7e6d4c2",
+    "src/intro/v4Shaders.generated.ts": "ba777d69d0b7dc8af9fefef3328f0dc95ab86e89bc14b0b8e9403ba3b4b3823a",
+    "src/intro/brand.generated.ts": "0c619eecd599903ef02568c10ffbc0492ec24392fe5ed906f6cdb33561c851e5",
+    "src/intro/brandTexture.generated.ts": "56706ef4e4b2b8be5b2f2017e71580af9c89a4ce718f0b098cccf872057e74fe",
+    "src/intro/brandBackground.generated.ts": "7e468afb668edf6a74f0b512e98c3c5c6d4e57ac0ce36bb0aaee983da2b34ebd",
+    "src/intro/introPresentation.ts": "fb1fb2796e624e5920c28f43254a3a79e2a5639ef79b54389956e47004f00d35",
+    "src/intro/ApprovedOpening.tsx": "fac94344ae61a251c0184c9553ffa89429376a9558acc8fd2641b37838d0b2fd",
+    "src/intro/GlobalLaunch.tsx": "09360a7be285e29bfb3d0d236eb6906db89ae555c2604cab1c714e537cfc9097",
+    "src/intro/SphereIntroSurface.tsx": "332a80176a481d2d0c344498b7d7a32652d9eeedfad00aa0b4135b37f10f1a27",
+    "src/intro/nativeSplashGate.ts": "49e4b45ef7352f94547d5b5a27c5442f63432b4232132a3d1a527254984aa737",
+    "assets/launch/approved-opening.png": "dfce7d014d6107bdad02a54886dba3bbb8e5f216065774dc7b7c34e7e3da1c58",
+    "assets/brand/reference/founder-approved-premium-v5-20261114.png": "dfce7d014d6107bdad02a54886dba3bbb8e5f216065774dc7b7c34e7e3da1c58",
+    "assets/tune_into_her_sphere_source_clean.png": "50e988dde8cdd04b945883a1404fd95881b55ad86087274a5a5b594063f0509c",
+    "src/intro/spherePulse.ts": "a4690c9fec47e4a55ecdc4bf08fe54769b64c0dee1b1956fcaea25451af88e27"
+  },
+  "v4Comparison": {
+    "baselineCommit": "71504ac77a33f888fe65a49c60069a27153f1bea",
+    "method": "Exact raw straight-color RGBA readPixels: current test-only straightReference versus untouched historical production, preserving the original V4 calculation guard; no background pixels",
+    "matches": [
+      {
+        "label": "iphone-se",
+        "width": 375,
+        "height": 667,
+        "ms": 9000,
+        "sha256": "822dfd02ae54a0d6227767626c39898c6e34a5f51be6a6d05a2432e6a543ca90"
+      },
+      {
+        "label": "iphone-se",
+        "width": 375,
+        "height": 667,
+        "ms": 9360,
+        "sha256": "e7fe52d594befd2c94bf2f729bd2dbae5b52e6026b8c88cda5cf8c7adddb5cea"
+      },
+      {
+        "label": "iphone-tall",
+        "width": 393,
+        "height": 852,
+        "ms": 9000,
+        "sha256": "7416ae64141d4503723d1d8d00aa6c27bcb22d21f68f63cc4bda9e145bd6fd48"
+      },
+      {
+        "label": "iphone-tall",
+        "width": 393,
+        "height": 852,
+        "ms": 9360,
+        "sha256": "1aafc6b21173c3bbbac142fb6c3c163041d09e11c70ff61b28aea0a4cc86c352"
+      },
+      {
+        "label": "android-compact",
+        "width": 360,
+        "height": 800,
+        "ms": 9000,
+        "sha256": "95ac1d363987de318efd1645d4d34ad4f2b3defc593dd4b0fcadab6a8a430e96"
+      },
+      {
+        "label": "android-compact",
+        "width": 360,
+        "height": 800,
+        "ms": 9360,
+        "sha256": "2af77eab27ba8dcd0f00dccb078b5b9baae73136317019c9937181ea524a00d0"
+      },
+      {
+        "label": "android-tall",
+        "width": 412,
+        "height": 915,
+        "ms": 9000,
+        "sha256": "67be1f198cf9081534dd0ee73462386c40c830d8ca48ee574be7c0c8d1f5bd19"
+      },
+      {
+        "label": "android-tall",
+        "width": 412,
+        "height": 915,
+        "ms": 9360,
+        "sha256": "999e79cb2ee00f55a4af221a8d4e030a19b0195a1ef763c111a715cae53a5854"
+      }
+    ]
+  },
+  "associatedPresentationComparison": {
+    "baselineCommit": "71504ac77a33f888fe65a49c60069a27153f1bea",
+    "method": "Exact associated RGBA readPixels: current production versus historical production with only the same final associated-alpha presentation adapter; no V4 or timeline calculation changes",
+    "matches": [
+      {
+        "label": "iphone-se",
+        "width": 375,
+        "height": 667,
+        "ms": 9000,
+        "sha256": "a4f707742250f8861e64742b1c5ff3428d574cb3210a50b3a4cc3eb555ef3473"
+      },
+      {
+        "label": "iphone-se",
+        "width": 375,
+        "height": 667,
+        "ms": 9360,
+        "sha256": "1e03bd25fcec57491a640d8726584661eb93a4384e9180257a56740739d2c0a3"
+      },
+      {
+        "label": "iphone-tall",
+        "width": 393,
+        "height": 852,
+        "ms": 9000,
+        "sha256": "947a416ccd3fb8c935d1cb6522160632e1fdb2c0b326f7cf3dd9fb7d21a6a174"
+      },
+      {
+        "label": "iphone-tall",
+        "width": 393,
+        "height": 852,
+        "ms": 9360,
+        "sha256": "8c27a3cedbdbebe7c2e1670a74bc6d8964ccd0597edcf8ecaf9c9545ffc51249"
+      },
+      {
+        "label": "android-compact",
+        "width": 360,
+        "height": 800,
+        "ms": 9000,
+        "sha256": "a1b7f5a9f83621f312de35402421e7645e7e940d8b0172f799095a685b045507"
+      },
+      {
+        "label": "android-compact",
+        "width": 360,
+        "height": 800,
+        "ms": 9360,
+        "sha256": "a6547be646b23005556d7d761e44a91f33658cb0409b5a14ab0d61d8fad05071"
+      },
+      {
+        "label": "android-tall",
+        "width": 412,
+        "height": 915,
+        "ms": 9000,
+        "sha256": "d122b823d22f2b4777cb6d2250056ee3348c76f56f0d4e3fb2491706dfbf912f"
+      },
+      {
+        "label": "android-tall",
+        "width": 412,
+        "height": 915,
+        "ms": 9360,
+        "sha256": "1f55639b822c7120a9e1876c58e33bc9401e6585810a0b278e28dcf758621026"
+      }
+    ]
+  },
+  "hermesOfflineExports": [
+    {
+      "platform": "ios",
+      "bytes": 9297980,
+      "sha256": "6c6c7dce6c6ca5735fa4d396304cb76370988496de8656e9013c31136a270bcc"
+    },
+    {
+      "platform": "android",
+      "bytes": 9513148,
+      "sha256": "d12e98f7d3bdf21dda8745ef392d019b06a2b7d3c3207ba04144720d6790721a"
+    }
+  ]
+}

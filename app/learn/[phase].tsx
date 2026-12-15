@@ -6,8 +6,10 @@ import { AppText as Text } from '../../src/components/AppText';
 import { Header } from '../../src/components/Header';
 import { Screen } from '../../src/components/Screen';
 import { useApp } from '../../src/context/AppContext';
+import { choiceEnabled, phrase } from '../../src/domain/content/choice';
 import type { CyclePhase } from '../../src/domain/cycle/cycleEngine';
-import { EDUCATION_PHASES, EDUCATION_SOURCES, getCycleEducation } from '../../src/education/cycleEducation';
+import { EDUCATION_PHASES, EDUCATION_SOURCES, getCycleEducation, READING_SOURCES } from '../../src/education/cycleEducation';
+import rhythms from '../../src/education/rhythms.json';
 import { radius, spacing, type Palette } from '../../src/theme';
 import { useTheme } from '../../src/theme/useTheme';
 
@@ -20,8 +22,10 @@ export default function LearnScreen() {
   const phase: CyclePhase = EDUCATION_PHASES.includes(params.phase as CyclePhase)
     ? params.phase as CyclePhase : 'menstrual';
   const page = copy.phases[phase];
+  const extra = choiceEnabled() ? rhythms[preferences.language] : null;
+  const support = {menstrual:'support_023',follicular:'support_031',mid_cycle:'support_089',luteal:'support_099'};
   const [linkError, setLinkError] = useState(false);
-  const openSource = async (url: (typeof EDUCATION_SOURCES)[number]['url']) => {
+  const openSource = async (url: (typeof EDUCATION_SOURCES | typeof READING_SOURCES)[number]['url']) => {
     setLinkError(false);
     try { await Linking.openURL(url); } catch { setLinkError(true); }
   };
@@ -40,19 +44,29 @@ export default function LearnScreen() {
       <Text accessibilityRole="header" style={styles.heading}>{page.title}</Text>
       {(['timing', 'physical', 'energy', 'support'] as const).map(section => <View key={section} style={styles.section}>
         <Text accessibilityRole="header" style={styles.label}>{copy[section]}</Text>
-        <Text style={styles.body}>{page[section]}</Text>
+        <Text style={styles.body}>{extra && section === 'support' ? phrase(preferences.language,support[phase]) : page[section]}</Text>
       </View>)}
       <View style={styles.section}>
         <Text accessibilityRole="header" style={styles.label}>{copy.variation}</Text>
-        <Text style={styles.body}>{copy.variationBody}</Text>
+        <Text style={styles.body}>{extra ? phrase(preferences.language,'context_001') : copy.variationBody}</Text>
       </View>
     </View>
+    {extra && <View style={styles.card} testID="learn-hormone-variation">
+      <Text accessibilityRole="header" style={styles.heading}>{extra.title}</Text>
+      <Text style={styles.body}>{extra.cycle}</Text>
+      <Text style={styles.body}>{extra.symptoms}</Text>
+      <Text style={styles.body}>{extra.daily}</Text>
+    </View>}
     <View style={styles.sources}>
       <Text accessibilityRole="header" style={styles.label}>{copy.sources}</Text>
       <Text style={styles.context}>{copy.sourceLanguage}</Text>
       {EDUCATION_SOURCES.map((source, index) => <Pressable key={source.url} accessibilityRole="link"
         testID={`learn-source-${index}`} onPress={() => { void openSource(source.url); }} style={styles.sourceLink}>
         <Text style={styles.link}>{source.provider} · {copy.sourceNames[index]} ↗</Text>
+      </Pressable>)}
+      {extra && READING_SOURCES.map(source => <Pressable key={source.url} accessibilityRole="link"
+        onPress={() => { void openSource(source.url); }} style={styles.sourceLink}>
+        <Text style={styles.link}>{source.provider} · {source.title==='PMDD' ? 'PMDD' : extra[source.title]} ↗</Text>
       </Pressable>)}
       {linkError ? <Text accessibilityRole="alert" style={styles.context}>{copy.sourceError}</Text> : null}
     </View>
