@@ -1,6 +1,6 @@
 import DateTimePicker from '@react-native-community/datetimepicker';
 import { router, useLocalSearchParams } from 'expo-router';
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Alert, Platform, Pressable, StyleSheet, Switch, useWindowDimensions, View } from 'react-native';
 
@@ -15,15 +15,18 @@ import { NumberStepper } from '../src/components/NumberStepper';
 import { Screen } from '../src/components/Screen';
 import { acceleratedDemoEnabled } from '../src/config/acceleratedDemo';
 import { useApp, notificationScheduler } from '../src/context/AppContext';
+import { choiceEnabled } from '../src/domain/content/choice';
 import { getCatalog, getLocalizedCue } from '../src/domain/content/contentRepository';
+import { selectDailyCue } from '../src/domain/content/dailyCueService';
 import { cycleDraftFromSaved, cycleSettingsFromDraft } from '../src/domain/cycle/cycleDraft';
 import { estimateCycle } from '../src/domain/cycle/cycleEngine';
+import { cycleToday } from '../src/domain/cycle/cycleToday';
 import { toDateOnly, type DateOnly } from '../src/domain/cycle/dateOnly';
 import { getDemoCopy } from '../src/i18n/acceleratedDemo';
 import { localeForLanguage } from '../src/i18n/locale';
 import releaseCopy from '../src/i18n/releaseCopy.json';
-import { buildSuffix, internalBuild } from '../src/storage/testBuild';
 import { DestinationSphere } from '../src/intro/LaunchPresentation';
+import { buildSuffix, internalBuild } from '../src/storage/testBuild';
 import { type Palette } from '../src/theme';
 import { typographyForLanguage } from '../src/theme/typography';
 import { useTheme } from '../src/theme/useTheme';
@@ -35,10 +38,11 @@ export default function OnboardingScreenRoute() {
 
 function OnboardingScreen() {
   const { colors, dark } = useTheme();
-  const { preferences, updatePreferences, setCycleSettings, now, qaActive, hasAccess } = useApp();
-  const styles = makeStyles(colors);
+  const { preferences, updatePreferences, setCycleSettings, now, qaActive, hasAccess, selectionStore } = useApp();
+  const {height,width,fontScale} = useWindowDimensions();
+  const compact = height < 740 || width < 365;
+  const styles = makeStyles(colors,compact);
   const type = typographyForLanguage(preferences.language);
-  const { fontScale } = useWindowDimensions();
   const [orbSize, setOrbSize] = useState(88);
   const { t } = useTranslation();
   const params = useLocalSearchParams<{ preview?: string }>();
@@ -63,13 +67,28 @@ function OnboardingScreen() {
     lastKnownPeriodStart: date, typicalCycleLength: cycleLength, typicalPeriodLength: periodLength,
   }, toDateOnly(now())) : null, [date, cycleLength, periodLength, now]);
   const estimate = useMemo(() => settings ? estimateCycle({ ...settings, currentLocalDate: toDateOnly(now()) }) : null, [settings, now]);
-  const previewId = estimate ? getCatalog().find(item => estimate.requiresPeriodConfirmation
+  const [choicePreview,setChoicePreview] = useState<string|null>(null);
+  useEffect(() => {
+    if (!choiceEnabled() || !settings || step !== 4) return;
+    let active = true;
+    const {adviceDate,guidanceEstimate} = cycleToday(settings,now());
+    if (!guidanceEstimate) return;
+    // Use the actual selection function with a read-only store. No trial or history side effects.
+    void selectDailyCue({date:adviceDate,settings,
+      phase:guidanceEstimate.requiresPeriodConfirmation ? 'unconfirmed' : guidanceEstimate.estimatedPhase,
+      store:{readAll:()=>selectionStore.readAll(),writeAll:async()=>{}}})
+      .then(id => {if (active) setChoicePreview(id);})
+      .catch(()=>{if (active) Alert.alert(t('cycle.saveError'));});
+    return () => {active=false;};
+  },[settings,step,now,selectionStore,t]);
+  const previewId = choiceEnabled() ? choicePreview : estimate ? getCatalog().find(item => estimate.requiresPeriodConfirmation
     ? item.phases.length === 4 : item.phases.includes(estimate.estimatedPhase))?.id : null;
   const previewCue = previewId ? getLocalizedCue(preferences.language, previewId) : null;
 
   const next = async () => {
     if (step === 2 && !acknowledged) { Alert.alert(t('onboarding.required')); return; }
     if (!settings) return;
+    if (step === 3) setChoicePreview(null);
     if (step === 4 && !preview) await setCycleSettings(settings);
     setStep(current => Math.min(5, current + 1));
   };
@@ -158,30 +177,30 @@ function OnboardingScreen() {
     </View> : null}
   </Screen>;
 }
-const makeStyles = (colors: Palette) => StyleSheet.create({
+const makeStyles = (colors: Palette, compact:boolean) => StyleSheet.create({
   progressHeader: { marginTop: 0, marginBottom: 6, gap: 4 },
   progressLabel: { color: colors.secondary, textAlign: 'center', fontSize: 13, lineHeight: 18, letterSpacing: 1.2 },
   progressTrack: { height: 2, backgroundColor: colors.border, overflow: 'hidden', borderRadius: 2 },
   progressFill: { height: 2, backgroundColor: colors.primary },
   center: { flexGrow: 1, justifyContent: 'center', alignItems: 'stretch', gap: 8, paddingVertical: 4 },
-  stack: { flexGrow: 1, justifyContent: 'center', gap: 10, paddingVertical: 6 },
+  stack: { flexGrow: 1, justifyContent: 'center', gap: compact ? 6 : 10, paddingVertical: 4 },
   preview: { flexGrow: 1, justifyContent: 'center', gap: 8, paddingVertical: 4 },
-  sphere: { alignItems: 'center', justifyContent: 'center', flexGrow: 1, flexBasis: 68, minHeight: 68, maxHeight: 150, position: 'relative' },
-  hero: { color: colors.text, fontSize: 28, lineHeight: 33, textAlign: 'center' },
-  subtitle: { color: colors.secondary, fontSize: 17, lineHeight: 22, textAlign: 'center' },
-  body: { color: colors.secondary, fontSize: 16, lineHeight: 22, textAlign: 'center' },
+  sphere: { alignItems: 'center', justifyContent: 'center', flexGrow: 1, flexBasis: compact ? 54 : 78, minHeight: compact ? 54 : 78, maxHeight: compact ? 116 : 164, position: 'relative' },
+  hero: { color: colors.text, fontSize: compact ? 23 : 27, lineHeight: compact ? 27 : 32, textAlign: 'center' },
+  subtitle: { color: colors.secondary, fontSize: compact ? 15 : 16, lineHeight: compact ? 19 : 21, textAlign: 'center' },
+  body: { color: colors.secondary, fontSize: compact ? 15 : 16, lineHeight: compact ? 19 : 21, textAlign: 'center' },
   language: { alignSelf: 'stretch' },
   note: { borderTopWidth: StyleSheet.hairlineWidth, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: colors.border, paddingVertical: 8 },
-  noteText: { color: colors.secondary, fontSize: 16, lineHeight: 24, textAlign: 'center' },
+  noteText: { color: colors.secondary, fontSize: 15, lineHeight: compact ? 19 : 21, textAlign: 'center' },
   checkRow: { minHeight: 56, flexDirection: 'row', alignItems: 'center', gap: 14, paddingVertical: 8 },
   checkbox: { width: 26, height: 26, borderRadius: 7, borderWidth: 1, borderColor: colors.primary, justifyContent: 'center', alignItems: 'center' },
   checked: { backgroundColor: colors.button, borderColor: colors.button },
   checkmark: { color: colors.buttonText, fontSize: 17 },
-  checkLabel: { flex: 1, color: colors.text, fontSize: 16, lineHeight: 24 },
+  checkLabel: { flex: 1, color: colors.text, fontSize: 15, lineHeight: compact ? 19 : 21 },
   picker: { borderTopWidth: StyleSheet.hairlineWidth, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: colors.border, paddingVertical: 5, alignItems: 'center' },
   cardLabel: { color: colors.secondary, fontSize: 14, lineHeight: 20, textAlign: 'center' },
   switchRow: { minHeight: 48, flexDirection: 'row', alignItems: 'center', gap: 16, borderBottomWidth: StyleSheet.hairlineWidth, borderColor: colors.border, paddingVertical: 5 },
-  switchLabel: { color: colors.text, fontSize: 16, lineHeight: 22, flex: 1 },
+  switchLabel: { color: colors.text, fontSize: compact ? 15 : 16, lineHeight: compact ? 19 : 21, flex: 1 },
   footer: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 4 },
   stackedFooter: { flexDirection: 'column', alignItems: 'stretch' },
   backButton: { minHeight: 44, paddingVertical: 6, paddingHorizontal: 10 },

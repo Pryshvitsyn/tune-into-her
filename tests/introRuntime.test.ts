@@ -107,10 +107,10 @@ describe('V5 intro presentation boundaries', () => {
     const materialMs = () => Number(runtime.values.u_phase) * 8000 / (2 * Math.PI);
     runtime.command({ type: 'pulse' }); runtime.command({ type: 'pulse' });
     runtime.step(250);
-    expect(materialMs()).toBeCloseTo(250 + 0.65 * 125);
+    expect(materialMs()).toBeCloseTo(250 + 0.8 * 125);
     const atPeak = materialMs();
     runtime.step(400);
-    expect(materialMs() - atPeak).toBeCloseTo(400 * 1.65);
+    expect(materialMs() - atPeak).toBeCloseTo(400 * 1.8);
     runtime.step(1850);
     const atRest = materialMs();
     runtime.step(100);

@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 
 import { SUPPORTED_LANGUAGES } from '../src/config/constants';
-import { EDUCATION_PHASES, EDUCATION_SOURCES, getCycleEducation } from '../src/education/cycleEducation';
+import { EDUCATION_PHASES, EDUCATION_SOURCES, READING_SOURCES, getCycleEducation } from '../src/education/cycleEducation';
+import rhythms from '../src/education/rhythms.json';
 import education from '../src/i18n/education.json';
 
 describe('cycle education without a diagnostic or cycle-engine role', () => {
@@ -29,6 +30,20 @@ describe('cycle education without a diagnostic or cycle-engine role', () => {
         expect(copy.phases[phase][section]).not.toBe(education.en.phases[phase][section]);
       }
     }
+  });
+  it('keeps the new Learn more material localized with its study size and direct links', () => {
+    expect(Object.keys(rhythms).sort()).toEqual([...SUPPORTED_LANGUAGES].sort());
+    for (const lang of SUPPORTED_LANGUAGES) {
+      const entry = rhythms[lang];
+      expect(entry.daily).toMatch(/66|६६/);
+      expect(entry.symptoms).toMatch(/PMDD|TDPM|PMDS|ПМДР/);
+      for (const key of ['cycle', 'symptoms', 'daily'] as const) {
+        if (lang !== 'en') expect(entry[key]).not.toBe(rhythms.en[key]);
+      }
+    }
+    expect(READING_SOURCES.map(s => new URL(s.url).pathname)).toEqual([
+      '/sites/books/NBK279054/', '/conditions/pmdd-premenstrual-dysphoric-disorder/', '/19088162/',
+    ]);
   });
   it('links only reviewed HTTPS institutional pages, not third-party tracking or generated references', () => {
     expect(EDUCATION_SOURCES.map(source => source.url)).toEqual([

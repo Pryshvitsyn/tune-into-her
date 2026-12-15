@@ -1,6 +1,8 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
+import { choiceContent } from './choice-content.mjs';
+
 const root = process.cwd();
 const { codes: languages } = JSON.parse(await readFile(path.join(root, 'src/config/languages.json'), 'utf8'));
 const phases = ['menstrual', 'follicular', 'mid_cycle', 'luteal'];
@@ -61,3 +63,4 @@ const reviews = JSON.parse(await readFile(path.join(root, 'release/content-revie
 if (Object.keys(reviews.locales).sort().join() !== [...languages].sort().join()) problems.push('Language review coverage differs.');
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 console.log(JSON.stringify({ bundles: catalog.length, locales: languages.length, eligibleBundlesPerPhase: totals, minimumReserveDays: 90, editorialTextsPerLocale: 318, uniqueFullBundles: true, constituentReserveDays: 90, nativeLanguageReview: 'PENDING' }, null, 2));
+await choiceContent(languages);

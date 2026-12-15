@@ -1,5 +1,11 @@
 # DECISIONS
 
+## 15 December 2026 · Internal editorial version
+
+The internal candidate has a separate explicit content switch and distribution flag. The selected billing environment cannot opt anyone into an editorial experiment. The candidate preserves the founder’s English records. All later editorial changes require a separately reviewed diff.
+
+Saved days retain their package IDs, including the historical 17-item fixture. The local offer response is optional. Missing answers close the offer for follow-up purposes. A predicted new cycle never authorizes a bleeding follow-up. Cooldowns are trial product settings documented in the [candidate notes](release/evidence/choice-v1/README.md).
+
 ## 2026-12-04 — thirty days before a voluntary subscription
 
 The owner extended the card-free app trial to 30 consecutive days from its original explicit start. The invitation opens Today directly. The month and year plans are voluntary store purchases. Center the invitation and paywall using the existing app typography and themes.

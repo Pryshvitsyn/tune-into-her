@@ -5,5 +5,5 @@ export const SPHERE_PULSE_SOURCE = `function extraSphereTime(ageMs) {
   const rise = Math.min(t, 250);
   const hold = Math.max(0, Math.min(t - 250, 400));
   const fall = Math.max(0, t - 650);
-  return 0.65 * (rise * rise / 500 + hold + fall - fall * fall / 3700);
+  return 0.8 * (rise * rise / 500 + hold + fall - fall * fall / 3700);
 }`;

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { StyleSheet, useWindowDimensions, View } from 'react-native';
 
 import { useApp } from '../context/AppContext';
 import { gratitudeForCue } from '../domain/content/dailyGuidance';
@@ -10,18 +10,20 @@ import { useTheme } from '../theme/useTheme';
 import { AppText as Text } from './AppText';
 
 export function AdviceBlocks({ advice, cueId, sphere }: { advice: LocalizedCue; cueId: string; sphere?: ReactNode }) {
+  const {height,width} = useWindowDimensions();
+  const small = height < 740 || width < 365;
   const copy = useInterface();
   const { preferences } = useApp();
   const { colors } = useTheme();
-  return <View style={styles.blocks}>
+  return <View style={[styles.blocks, small && {gap:5}]}>
     {[[copy.mind, advice.context], [copy.support, advice.support], [copy.do, advice.cue]].map(([label, body], index) => (
       <View key={label}>
         <Text style={[styles.label, { color: colors.secondary }]}>{label}</Text>
-        <Text style={[styles.body, { color: colors.text }]}>{body}</Text>
+        <Text style={[styles.body, small && {fontSize:15,lineHeight:19}, { color: colors.text }]}>{body}</Text>
         {index === 0 && sphere ? <View accessible={false} style={styles.sphere}>{sphere}</View> : null}
       </View>
     ))}
-    <Text style={[styles.thanks, { color: colors.secondary }]}>{gratitudeForCue(cueId, preferences.language)}</Text>
+    <Text style={[styles.thanks, small && {lineHeight:18}, { color: colors.secondary }]}>{gratitudeForCue(cueId, preferences.language)}</Text>
   </View>;
 }
 
